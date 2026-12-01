@@ -1,0 +1,375 @@
+From noreply at release.debian.org  Tue Dec  1 04:39:27 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Tue, 01 Dec 2026 04:39:27 +0000
+Subject: [R-pkg-team] r-cran-party REMOVED from testing
+Message-ID: <E1xYFeJ-00000008rkq-1gGI@respighi.debian.org>
+
+FYI: The status of the r-cran-party source package
+in Debian's testing distribution has changed.
+
+  Previous version: 1.3-20-1
+  Current version:  (not in testing)
+  Hint: <https://release.debian.org/britney/hints/auto-removals>
+    # 1151044
+
+The script that generates this mail tries to extract removal
+reasons from comments in the britney hint files. Those comments
+were not originally meant to be machine readable, so if the
+reason for removing your package seems to be nonsense, it is
+probably the reporting script that got confused. Please check the
+actual hints file before you complain about meaningless removals.
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From noreply at release.debian.org  Tue Dec  1 04:39:27 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Tue, 01 Dec 2026 04:39:27 +0000
+Subject: [R-pkg-team] r-cran-yardstick 1.5.0-1 MIGRATED to testing
+Message-ID: <E1xYFeJ-00000008rl2-2xCX@respighi.debian.org>
+
+FYI: The status of the r-cran-yardstick source package
+in Debian's testing distribution has changed.
+
+  Previous version: 1.4.0-1
+  Current version:  1.5.0-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From noreply at release.debian.org  Tue Dec  1 04:39:27 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Tue, 01 Dec 2026 04:39:27 +0000
+Subject: [R-pkg-team] r-cran-yulab.utils 0.2.7-1 MIGRATED to testing
+Message-ID: <E1xYFeJ-00000008rl6-39Pj@respighi.debian.org>
+
+FYI: The status of the r-cran-yulab.utils source package
+in Debian's testing distribution has changed.
+
+  Previous version: 0.2.5-1
+  Current version:  0.2.7-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From noreply at release.debian.org  Tue Dec  1 04:39:27 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Tue, 01 Dec 2026 04:39:27 +0000
+Subject: [R-pkg-team] r-cran-stablelearner REMOVED from testing
+Message-ID: <E1xYFeJ-00000008rkw-2aSF@respighi.debian.org>
+
+FYI: The status of the r-cran-stablelearner source package
+in Debian's testing distribution has changed.
+
+  Previous version: 0.1-8+dfsg-1
+  Current version:  (not in testing)
+  Hint: <https://release.debian.org/britney/hints/auto-removals>
+    # 1151044 in r-cran-party
+
+The script that generates this mail tries to extract removal
+reasons from comments in the britney hint files. Those comments
+were not originally meant to be machine readable, so if the
+reason for removing your package seems to be nonsense, it is
+probably the reporting script that got confused. Please check the
+actual hints file before you complain about meaningless removals.
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From owner at bugs.debian.org  Tue Dec  1 15:55:02 2026
+From: owner at bugs.debian.org (Debian Bug Tracking System)
+Date: Tue, 01 Dec 2026 15:55:02 +0000
+Subject: [R-pkg-team] Processed: Bug#1136928 marked as pending in
+ r-cran-gprofiler2
+References: <6b0eed92ac625_16519d1068149a1@godard.mail>
+ <E1wOZ31-000t9o-1c@paradis.debian.org>
+Message-ID: <handler.s.U1136928.17961404381004351.transcript@bugs.debian.org>
+
+Processing control commands:
+
+> tag -1 pending
+Bug #1136928 [src:r-cran-gprofiler2] r-cran-gprofiler2: FTBFS: Detected bibliography in YAML (gprofiler2.md) but the rbibutils package is unavailable.
+Added tag(s) pending.
+
+-- 
+1136928: https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1136928
+Debian Bug Tracking System
+Contact owner at bugs.debian.org with problems
+
+
+From noreply at salsa.debian.org  Tue Dec  1 15:53:54 2026
+From: noreply at salsa.debian.org (Andreas Tille)
+Date: Tue, 01 Dec 2026 15:53:54 +0000
+Subject: [R-pkg-team] Bug#1136928: marked as pending in r-cran-gprofiler2
+References: <E1wOZ31-000t9o-1c@paradis.debian.org>
+Message-ID: <6b0eed92ac625_16519d1068149a1@godard.mail>
+
+Control: tag -1 pending
+
+Hello,
+
+Bug #1136928 in r-cran-gprofiler2 reported by you has been fixed in the
+Git repository and is awaiting an upload. You can see the commit
+message below and you can check the diff of the fix at:
+
+https://salsa.debian.org/r-pkg-team/r-cran-gprofiler2/-/commit/4f1621388cd8798ab99f5fb7011075d21aa4f816
+
+------------------------------------------------------------------------
+Use YAML boolean instead of yes in vignette header Closes: #1136928
+------------------------------------------------------------------------
+
+(this message was generated automatically)
+-- 
+Greetings
+
+https://bugs.debian.org/1136928
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec  1 16:01:31 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 01 Dec 2026 16:01:31 +0000
+Subject: [R-pkg-team] Processing of r-cran-litedown_1.0-1_source.changes
+Message-ID: <d6535b2663b67197837e5e22df22a991@usper.debian.org>
+
+r-cran-litedown_1.0-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-cran-litedown_1.0-1.dsc
+  r-cran-litedown_1.0.orig.tar.gz
+  r-cran-litedown_1.0-1.debian.tar.xz
+  r-cran-litedown_1.0-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec  1 16:05:05 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 01 Dec 2026 16:05:05 +0000
+Subject: [R-pkg-team] r-cran-litedown_1.0-1_source.changes ACCEPTED into
+ unstable
+Message-ID: <179614110591.3220474.1957409792771527861@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 01 Dec 2026 16:09:29 +0100
+Source: r-cran-litedown
+Architecture: source
+Version: 1.0-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-cran-litedown (1.0-1) unstable; urgency=medium
+ .
+   * Team upload.
+   * New upstream version
+   * Force Depends on r-cran-rbibutils (better fix for bug #1136928 where
+     rbibutils is missing)
+   * New version is Architecture: any
+   * d/copyright: No need to exclude files
+Checksums-Sha1:
+ c1ec6ac844fa72cc5b8a06ddf0e1181853aa2926 2236 r-cran-litedown_1.0-1.dsc
+ 32174ca8e4523c28b46819554e923de2f3aac01d 302411 r-cran-litedown_1.0.orig.tar.gz
+ 8eb35b9afcd23a5e4c8ae4c8740d8a0227363e62 3044 r-cran-litedown_1.0-1.debian.tar.xz
+ fd4b30a65d0d8bf2e80bd3013264d7d9a6282411 11641 r-cran-litedown_1.0-1_amd64.buildinfo
+Checksums-Sha256:
+ 5a734f41469f1eff190824c37cff5ea850dc80186d895db13bd99f411ac8202b 2236 r-cran-litedown_1.0-1.dsc
+ 9261b3fe6a92adc04aa4c2fa99e240a8981ee4a077ce29deaf00717c7daa32f0 302411 r-cran-litedown_1.0.orig.tar.gz
+ 02c4b6aa19b208e3276ca57fb59d528180c9ea83601fb0a4ba9f1f59d611db26 3044 r-cran-litedown_1.0-1.debian.tar.xz
+ 1a90ab7280cbf351d528a0dbed817b06e38a98c39abccde053ef01d78d478e2d 11641 r-cran-litedown_1.0-1_amd64.buildinfo
+Files:
+ 8bd718887de317a13c1d35e445304927 2236 gnu-r optional r-cran-litedown_1.0-1.dsc
+ b232b14ae798884872f294bc369fa12b 302411 gnu-r optional r-cran-litedown_1.0.orig.tar.gz
+ 489e4ff9110b0e686dc26cee69adaff6 3044 gnu-r optional r-cran-litedown_1.0-1.debian.tar.xz
+ 691d91bce67acdebcdb9c8a554a5c6dc 11641 gnu-r optional r-cran-litedown_1.0-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmsO7bkRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtFOKg/+P7QvNB2ULXzdUMNc5EqMM1SPSD48u6Of
+DP8cfDo5FtqFJF4UijivQX9221lkqN4HydXtmMHvyFoC44iD8hJecJxkLlx+KwPS
+aqitnaR0XdG2qfXB4D3VhoyOgd75cHjEgNGdfWZIWG5HC+DZAhBWvhhnzPiT72cM
+OJHTq0v+01fBOp5luJ8X5z48p4wPFaEi5TOe0gu4Jcn3Yy4qM1zyrngfeXpRfFVA
+PT5JtD1MxekbBmxkC6vR3DeQTOfKJzNxc1nSS8QagXbS1LJzbEnv+9esqp6MBFYW
+x8ZGS4TmogWrWU7FkxTauHhcYvetdAIzL7oSzxju+fnm3El1Ta7AnoKYxnXxo7VD
+2GIPIb9Ge5/+0yPTz01Cb1P6hxtHhanmYdV3LR2Pcfhrlxh3IHeQtfwzDaNO+mOP
+YCWZozGjC2PCo8g88fV24vVrPlKcMm96mPa7LrmrHnrrpdHbt4pBUrPTFWhBkWqr
+/Cm2hdp864H6SVbam+TjvZvI4u39Hip/Ju2USGchWXM5e/H0H5Q+CCpm1aopAcr+
+HX6Y1hHbqbUj1pFNwfgiFWMfnRDMJsRM/BXy3AHRTUTfkJon5YERrV9r7VmqTAwa
+vTYB57B7q8oVUbYc7kKqS8ZRNm1+G2xeci8bT4J2mtJXAvzIVjNbKYETr9Wc1L0R
+zr4p1qbM5T4=
+=gY1L
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261201/6d09b654/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec  1 16:37:10 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 01 Dec 2026 16:37:10 +0000
+Subject: [R-pkg-team] Processing of
+ r-cran-gprofiler2_0.2.4+dfsg-2_source.changes
+Message-ID: <af00adaa3a3a129ac6580ca513d7a6f8@usper.debian.org>
+
+r-cran-gprofiler2_0.2.4+dfsg-2_source.changes uploaded successfully to localhost
+along with the files:
+  r-cran-gprofiler2_0.2.4+dfsg-2.dsc
+  r-cran-gprofiler2_0.2.4+dfsg-2.debian.tar.xz
+  r-cran-gprofiler2_0.2.4+dfsg-2_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec  1 16:50:43 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 01 Dec 2026 16:50:43 +0000
+Subject: [R-pkg-team] r-cran-gprofiler2_0.2.4+dfsg-2_source.changes ACCEPTED
+ into unstable
+Message-ID: <179614384384.3248439.15346908451954077686@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 01 Dec 2026 17:23:26 +0100
+Source: r-cran-gprofiler2
+Architecture: source
+Version: 0.2.4+dfsg-2
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Closes: 1136928
+Changes:
+ r-cran-gprofiler2 (0.2.4+dfsg-2) unstable; urgency=medium
+ .
+   * Use uscan v5 $template template. (routine-update)
+   * Standards-Version: 4.7.4 (routine-update)
+   * Reflow Uploaders field (cme)
+   * Remove Priority field (cme)
+   * Use YAML boolean instead of yes in vignette header
+     Closes: #1136928
+Checksums-Sha1:
+ a5352bfb6cbd8a45de5dfab33f6dd81cd061f3aa 2366 r-cran-gprofiler2_0.2.4+dfsg-2.dsc
+ dfed9e3692c411ef3fffa28560e5904da787876c 9172 r-cran-gprofiler2_0.2.4+dfsg-2.debian.tar.xz
+ 2ee74f182f9450218d6bd067a0b6c94d5a89f069 14980 r-cran-gprofiler2_0.2.4+dfsg-2_amd64.buildinfo
+Checksums-Sha256:
+ 6aafa357c75087d1c2804fde6c983dddfe9415991bdfebda1c52f17a62e9b01b 2366 r-cran-gprofiler2_0.2.4+dfsg-2.dsc
+ 8953bfadbc233ce761bff17decfccdc94ef0093f77fb6181dd67e2633b729e40 9172 r-cran-gprofiler2_0.2.4+dfsg-2.debian.tar.xz
+ 06833dabe856673d5698d61b2dd9791ff74dc3dc193fe9e84cb464ae16a9e4a6 14980 r-cran-gprofiler2_0.2.4+dfsg-2_amd64.buildinfo
+Files:
+ e41e4289a5df560c654ab286f6459c0b 2366 gnu-r optional r-cran-gprofiler2_0.2.4+dfsg-2.dsc
+ 35d8fca1e715a806406bb99c4eb7440f 9172 gnu-r optional r-cran-gprofiler2_0.2.4+dfsg-2.debian.tar.xz
+ 568903ecd2d7c6c9dbcf7575b0eb4e61 14980 gnu-r optional r-cran-gprofiler2_0.2.4+dfsg-2_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmsO9c4RHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtGQURAAgGMNbwXZ77kPnWq7vc2ceQsQxMDGiEva
+aRNiaSON4HB/DWaEiueUKqJo4PIkyM8OonIIaJznxkH1v30wHazV5iR67J8X6q14
+7Fu6KwXprEW+Uqx6BYlWxMBnDq9bsoPBzLIfLQQRrlClEqyRJEd4JPMYnCwMcFN5
+UlQTVO9s2kRnSv2gyghCzHRsAgwvxldjWqI/UaOtOX+WlmWa/f6klsOiZSrinI5X
+weIQGGB5kAMak1CqgUxH3s7rp07Te7WCuDVcJzKlJwb6rlj+bYJ/sc4WzCFtdVna
+b3/gTkyrTD3d1zj/1/kP4m3ZtQanuBibrugdsOzXtg+ip9Sm6xh/lQuA0zl8co3g
+FcXOeF6zydelT5gSfw5UEa9PVsX/Hcy5UD6efNhdcMH+/7tNANX+scMs9w20DDzm
+Qd9ZaP97xXgSmsgoCl+zN79iDATcTpmQKChWemILkSQnQKdBqxjUGlLa2BC6m6B6
+ozJekuaIzi2qLM1hWjURUDMSPzswSZJVLQd/UafseKI8tw7691eOr3JCJ4LNuHrZ
+NUD4FIz6qyQP2QQW/UWLhLggyXQt2nzDy+dVsqnE75AbYmhgN6AsVzkI5r9U8zJ6
+JYYBZnD42ru9VZjbwLtTBOMEMRkW3PrLnMEuCBAZ6U+ujFMPg9sFYcHDJh+gfTa3
+fnjmghocXOs=
+=9iKP
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261201/75af6de4/attachment.sig>
+
+From owner at bugs.debian.org  Tue Dec  1 16:53:01 2026
+From: owner at bugs.debian.org (Debian Bug Tracking System)
+Date: Tue, 01 Dec 2026 16:53:01 +0000
+Subject: [R-pkg-team] Bug#1136928: marked as done (r-cran-gprofiler2: FTBFS:
+ Detected bibliography in YAML (gprofiler2.md) but the rbibutils package is
+ unavailable.)
+References: <179614384393.3248439.735971154866268141@fasolo.debian.org>
+ <E1wOZ31-000t9o-1c@paradis.debian.org>
+Message-ID: <handler.1136928.D1136928.17961438461034256.ackdone@bugs.debian.org>
+
+Your message dated Tue, 01 Dec 2026 16:50:43 +0000
+with message-id <179614384393.3248439.735971154866268141 at fasolo.debian.org>
+and subject line Bug#1136928: fixed in r-cran-gprofiler2 0.2.4+dfsg-2
+has caused the Debian Bug report #1136928,
+regarding r-cran-gprofiler2: FTBFS: Detected bibliography in YAML (gprofiler2.md) but the rbibutils package is unavailable.
+to be marked as done.
+
+This means that you claim that the problem has been dealt with.
+If this is not the case it is now your responsibility to reopen the
+Bug report if necessary, and/or fix the problem forthwith.
+
+(NB: If you are a system administrator and have no idea what this
+message is talking about, this may indicate a serious mail system
+misconfiguration somewhere. Please contact owner at bugs.debian.org
+immediately.)
+
+
+-- 
+1136928: https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1136928
+Debian Bug Tracking System
+Contact owner at bugs.debian.org with problems
+-------------- next part --------------
+An embedded message was scrubbed...
+From: Santiago Vila <sanvila at debian.org>
+Subject: r-cran-gprofiler2: FTBFS: Detected bibliography in YAML (gprofiler2.md) but the rbibutils package is unavailable.
+Date: Sun, 17 May 2026 10:48:39 +0000
+Size: 6874
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261201/94329446/attachment-0002.eml>
+-------------- next part --------------
+An embedded message was scrubbed...
+From: Debian FTP Masters <ftpmaster at ftp-master.debian.org>
+Subject: Bug#1136928: fixed in r-cran-gprofiler2 0.2.4+dfsg-2
+Date: Tue, 01 Dec 2026 16:50:43 +0000
+Size: 7024
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261201/94329446/attachment-0003.eml>
+
