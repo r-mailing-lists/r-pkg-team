@@ -373,3 +373,201 @@ Date: Tue, 01 Dec 2026 16:50:43 +0000
 Size: 7024
 URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261201/94329446/attachment-0003.eml>
 
+From marinalva.karkle at refrex.com.br  Wed Dec  2 09:46:57 2026
+From: marinalva.karkle at refrex.com.br (Cesar Ortega Uribe)
+Date: Wed, 2 Dec 2026 04:46:57 -0500
+Subject: [R-pkg-team] =?utf-8?q?Directorio_Empresarial?=
+Message-ID: <4A8C46D1-5CF1-404B-BFF4-EE8AE02271BA@refrex.com.br>
+
+An HTML attachment was scrubbed...
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261202/c633f05e/attachment.htm>
+
+From ftpmaster at ftp-master.debian.org  Wed Dec  2 15:59:45 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Wed, 02 Dec 2026 15:59:45 +0000
+Subject: [R-pkg-team] Processing of r-cran-matchit_4.8.2-1_source.changes
+Message-ID: <99b7b4e2683e7e08aa7d527ab245f474@usper.debian.org>
+
+r-cran-matchit_4.8.2-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-cran-matchit_4.8.2-1.dsc
+  r-cran-matchit_4.8.2.orig.tar.gz
+  r-cran-matchit_4.8.2-1.debian.tar.xz
+  r-cran-matchit_4.8.2-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Wed Dec  2 16:08:35 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Wed, 02 Dec 2026 16:08:35 +0000
+Subject: [R-pkg-team] r-cran-matchit_4.8.2-1_source.changes ACCEPTED into
+ unstable
+Message-ID: <179622771590.57917.11991206641345091263@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Wed, 02 Dec 2026 16:34:41 +0100
+Source: r-cran-matchit
+Architecture: source
+Version: 4.8.2-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Closes: 1151586
+Changes:
+ r-cran-matchit (4.8.2-1) unstable; urgency=medium
+ .
+   * Team upload.
+   * New upstream version
+   * Skip tests that need Suggests not packaged for Debian
+     Closes: #1151586
+Checksums-Sha1:
+ c0bb4175e5948d6f81cd2698025c495df3837ff5 2483 r-cran-matchit_4.8.2-1.dsc
+ 7bba8d462d200f0f068107f7706550fe4821029a 1764392 r-cran-matchit_4.8.2.orig.tar.gz
+ 5c49bcaecf54676141fbcc39e3d72308528f77ad 5976 r-cran-matchit_4.8.2-1.debian.tar.xz
+ 9e01bd9e2c2c3b806276e94906e5ebf177912a60 11739 r-cran-matchit_4.8.2-1_amd64.buildinfo
+Checksums-Sha256:
+ e6a6d6d79e9502b2afc74473d449a6be65c92c0c12d03b13756328d382f77828 2483 r-cran-matchit_4.8.2-1.dsc
+ 7e23548ed4c1250a2965b0b44e18d2e2c9885c3884778b0b7b936e8107da6c8a 1764392 r-cran-matchit_4.8.2.orig.tar.gz
+ 4ea16bce3880b80eb08b1de073e13138caeb3e14b9b3a9af6e24088ac5417ad9 5976 r-cran-matchit_4.8.2-1.debian.tar.xz
+ 9116c0bb63e903a21051cf4c2bd65c86cf432d65f9121057c6571589ec036749 11739 r-cran-matchit_4.8.2-1_amd64.buildinfo
+Files:
+ 61677b0f19736ba4f5bb31d0027d2a25 2483 gnu-r optional r-cran-matchit_4.8.2-1.dsc
+ 99b05a812d5b1250f51697a9e57fae1a 1764392 gnu-r optional r-cran-matchit_4.8.2.orig.tar.gz
+ c0682fd8dca0975e1a8fbcc587f0fd15 5976 gnu-r optional r-cran-matchit_4.8.2-1.debian.tar.xz
+ 5a4ca398431c8873567d1c52de0a0a93 11739 gnu-r optional r-cran-matchit_4.8.2-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmsQPTQRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtEHag//aoztg+Q+SoFKCqkTLEtywQcUqUGC+Odw
+hRxmEJZT9Biyga3tvSxf403aZrsetyM9izlntImNA5NsTOZwgDyTXAOgAmr4SeoN
+k22QxQuLerPTS8YqPvnb93YLMBFRbQTPx+BzBNgsEyuKP3dZ5cb+F5iFz1x0Ez8O
+F6HvWyqck9IKVdUauGMlKh4qNJnoHdEO0sG1AhYH2mSBIh0AODH+cFkfdg9StW3n
+46EjHI+2CVA47t4kolqx565qEU40iyj9L+UX/DtAPVC07xh7fpAN/ZZHBKNhOhle
+HeF6PQRiM1xhtHQMEqC7EZAjnjuc5tb2fFyx9irxkbuQFSpG9Gr3K5bohVHv/nnx
+9qhctTAH/jYZgObKh+ZuFhYbbdnkMqRlvGHA7iPHwCBC1m5XRZ1IQt43jKV+w0I/
+Z93wtPjAChrvEsCxsaNz/tmkYPnENV24G1RISU/mR4afEDD1gNmKfsJGQDbXYs+Y
+L95LZviWjhweUdRuzP1DWyDFdLJ1ns9ztuk/ABw4NF4O5mx1qtoAcc+7KRlhkZe4
+A3j8fz9BFwYfYw2P4QjGJ4CZ4/oTSgr2trzMqV6+dqvpip5svGiU+K497NHFaL+I
+bLwdC7hXZqNjihaMv4OGlFXVCDN4eAyk4tM/vSX0Vn3YvybyT8eof4GVZNoL00f0
+DQWqEZCTXl0=
+=j4gV
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261202/bff23fc5/attachment.sig>
+
+From owner at bugs.debian.org  Wed Dec  2 16:11:01 2026
+From: owner at bugs.debian.org (Debian Bug Tracking System)
+Date: Wed, 02 Dec 2026 16:11:01 +0000
+Subject: [R-pkg-team] Bug#1151586: marked as done (r-cran-matchit:
+ autopkgtest regression)
+References: <179622771599.57917.13674158700760152904@fasolo.debian.org>
+ <179262381454.3058435.761956881431362397.reportbug@localhost>
+Message-ID: <handler.1151586.D1151586.17962277172567035.ackdone@bugs.debian.org>
+
+Your message dated Wed, 02 Dec 2026 16:08:35 +0000
+with message-id <179622771599.57917.13674158700760152904 at fasolo.debian.org>
+and subject line Bug#1151586: fixed in r-cran-matchit 4.8.2-1
+has caused the Debian Bug report #1151586,
+regarding r-cran-matchit: autopkgtest regression
+to be marked as done.
+
+This means that you claim that the problem has been dealt with.
+If this is not the case it is now your responsibility to reopen the
+Bug report if necessary, and/or fix the problem forthwith.
+
+(NB: If you are a system administrator and have no idea what this
+message is talking about, this may indicate a serious mail system
+misconfiguration somewhere. Please contact owner at bugs.debian.org
+immediately.)
+
+
+-- 
+1151586: https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1151586
+Debian Bug Tracking System
+Contact owner at bugs.debian.org with problems
+-------------- next part --------------
+An embedded message was scrubbed...
+From: Adrian Bunk <bunk at debian.org>
+Subject: r-cran-matchit: autopkgtest regression
+Date: Thu, 22 Oct 2026 02:03:34 +0300
+Size: 3717
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261202/e679477a/attachment.eml>
+-------------- next part --------------
+An embedded message was scrubbed...
+From: Debian FTP Masters <ftpmaster at ftp-master.debian.org>
+Subject: Bug#1151586: fixed in r-cran-matchit 4.8.2-1
+Date: Wed, 02 Dec 2026 16:08:35 +0000
+Size: 7020
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261202/e679477a/attachment-0001.eml>
+
+From ftpmaster at ftp-master.debian.org  Wed Dec  2 18:29:23 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Wed, 02 Dec 2026 18:29:23 +0000
+Subject: [R-pkg-team] Processing of r-cran-rscopus_0.9.0-1_amd64.changes
+Message-ID: <c89bbd60ebc9dbc9b99257b674cceb69@usper.debian.org>
+
+r-cran-rscopus_0.9.0-1_amd64.changes uploaded successfully to localhost
+along with the files:
+  r-cran-rscopus_0.9.0-1.dsc
+  r-cran-rscopus_0.9.0.orig.tar.gz
+  r-cran-rscopus_0.9.0-1.debian.tar.xz
+  r-cran-rscopus_0.9.0-1_all.deb
+  r-cran-rscopus_0.9.0-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Wed Dec  2 18:53:22 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Wed, 02 Dec 2026 18:53:22 +0000
+Subject: [R-pkg-team] r-cran-rscopus_0.9.0-1_amd64.changes is NEW
+Message-ID: <179623760281.147920.6420174874440431419@fasolo.debian.org>
+
+binary:r-cran-rscopus is NEW.
+binary:r-cran-rscopus is NEW.
+source:r-cran-rscopus is NEW.
+
+Your package has been put into the NEW queue, which requires manual action
+from the ftpteam to process. The upload was otherwise valid (it had a good
+OpenPGP signature and file hashes are valid), so please be patient.
+
+Packages are routinely processed through to the archive, and do feel
+free to browse the NEW queue[1].
+
+If there is an issue with the upload, you will receive an email from a
+member of the ftpteam.
+
+If you have any questions, you may reply to this email.
+
+[1]: https://ftp-master.debian.org/new.html
+     or https://ftp-master.debian.org/backports-new.html for *-backports
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261202/6b0ff44e/attachment-0001.sig>
+
