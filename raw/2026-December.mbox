@@ -2975,3 +2975,320 @@ Size: 228 bytes
 Desc: not available
 URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261207/bf5c42ee/attachment.sig>
 
+From ftpmaster at ftp-master.debian.org  Mon Dec  7 19:44:50 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Mon, 07 Dec 2026 19:44:50 +0000
+Subject: [R-pkg-team] Processing of r-cran-bbmle_1.0.26-2_source.changes
+Message-ID: <bbe24b1f56c816b4893d73aff6bf8b19@usper.debian.org>
+
+r-cran-bbmle_1.0.26-2_source.changes uploaded successfully to localhost
+along with the files:
+  r-cran-bbmle_1.0.26-2.dsc
+  r-cran-bbmle_1.0.26-2.debian.tar.xz
+  r-cran-bbmle_1.0.26-2_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Mon Dec  7 19:49:24 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Mon, 07 Dec 2026 19:49:24 +0000
+Subject: [R-pkg-team] r-cran-bbmle_1.0.26-2_source.changes ACCEPTED into
+ unstable
+Message-ID: <179667296446.1194649.18184924560127084630@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Mon, 07 Dec 2026 19:30:00 +0100
+Source: r-cran-bbmle
+Architecture: source
+Version: 1.0.26-2
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Closes: 1071667
+Changes:
+ r-cran-bbmle (1.0.26-2) unstable; urgency=medium
+ .
+   * Run the upstream tests with R CMD BATCH and compare their output with the
+     saved reference using R's own diff, which honours the IGNORE_RDIFF markers
+     used by upstream.
+   * Suppress a spurious optimizer warning in the profbound test so that its
+     output is identical on ppc64el. (Closes: #1071667)
+Checksums-Sha1:
+ a52f37ce4b124128cfe60932620e5b928b52311e 2356 r-cran-bbmle_1.0.26-2.dsc
+ 0498ee5c4488c731048675724fee77ba919cfa28 5124 r-cran-bbmle_1.0.26-2.debian.tar.xz
+ 56998bc6eb9be23fa10e3e945ac406d3dcd47833 11376 r-cran-bbmle_1.0.26-2_amd64.buildinfo
+Checksums-Sha256:
+ 97c8e56b2d66c880f6f0677c6fd5cce33e4334d01d0c7e56a63b0661172bc167 2356 r-cran-bbmle_1.0.26-2.dsc
+ ef9efaf029332fdab5024d3fcbbc05ded3f15cc55c31281487b79897a6109917 5124 r-cran-bbmle_1.0.26-2.debian.tar.xz
+ 48f1f24732d2bc229243d6e2aa7c2c94bef5559e9b4caaea3b00e9d74500360c 11376 r-cran-bbmle_1.0.26-2_amd64.buildinfo
+Files:
+ c869a5e1f8616c986b1146d592f638d5 2356 gnu-r optional r-cran-bbmle_1.0.26-2.dsc
+ 646b815bfa1ff8aa45a742e45e91f0e4 5124 gnu-r optional r-cran-bbmle_1.0.26-2.debian.tar.xz
+ c0e3ab310904ef5659bcb4b88d290815 11376 gnu-r optional r-cran-bbmle_1.0.26-2_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmsXCaMRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtF5qg/+Myvu+UT7OCWsKwLzQmEPAkGpK/ruoqio
+yzfuHm50J3PQWpVxlbgJCOC+8WHUuJMW16fqnS1ec5lBOc2+Uk7XQpxsbsacaNef
+kk7qe9eS8zjYvQN2z40qLpHTePZ03z63sOqjFnJu9qlTRtiRjCAJGjIV6zAR9N9o
+jIBmg5M65WqMYLV6Yar0S3RdBelNjAR4BmNU9xIcOwYBaikA/vjX86tFm+3E+FPu
+Z0hJh4GkltnA5FQonsLeTDL83sb+Gbf9C6AvJNefqOnuNROI5CmpFF9xMq4q0W1E
+Mdy8uZBr+6ZsXZ+D7nqiF6yzdvKiG8ta+LojET4+gbFO1jzGn7r48DZnk+ir9COs
+KpyMHyzlZzNLDl1iHCoSMrTGuqtsBXLhmNqi+j9y53SiudBuiz1bLQBUjDpI0y/M
+t0PL1yX0Y+d8724zZLhZ5Gfhnym1EABtx0ieMMdQ9t5C/g7VDIZ4AFJjeIpjHq5J
+nY5jVwykdGzRwyzkIkIBnQsEh/t/fI3G+3MRkkIRjJVGuzDVbxXVF84TJT0wKsvI
+iYGQPJsRGa6MFAC+CfHsAfBxZV60kqJdUn3NqupV9mJYeaY4G8fD8gMNcHizmlWN
+LI8DIrPUHC92dJTncyVNVG64Coog0oTBWWorqS8zY/M445PO2vHEhjHhTJRc4zL8
+IB8krwJZdqQ=
+=ReQZ
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261207/eac2e7ef/attachment.sig>
+
+From owner at bugs.debian.org  Mon Dec  7 19:53:03 2026
+From: owner at bugs.debian.org (Debian Bug Tracking System)
+Date: Mon, 07 Dec 2026 19:53:03 +0000
+Subject: [R-pkg-team] Bug#1071667: marked as done (r-cran-bbmle: autopkgtest
+ regression on ppc64el)
+References: <179667296455.1194649.11252733490376422774@fasolo.debian.org>
+ <CAM8zJQuOej_oi1Ubdvg=KUj3mkGNhLrMNK6YKE9iSb11AkS3jw@mail.gmail.com>
+Message-ID: <handler.1071667.D1071667.17966729663380507.ackdone@bugs.debian.org>
+
+Your message dated Mon, 07 Dec 2026 19:49:24 +0000
+with message-id <179667296455.1194649.11252733490376422774 at fasolo.debian.org>
+and subject line Bug#1071667: fixed in r-cran-bbmle 1.0.26-2
+has caused the Debian Bug report #1071667,
+regarding r-cran-bbmle: autopkgtest regression on ppc64el
+to be marked as done.
+
+This means that you claim that the problem has been dealt with.
+If this is not the case it is now your responsibility to reopen the
+Bug report if necessary, and/or fix the problem forthwith.
+
+(NB: If you are a system administrator and have no idea what this
+message is talking about, this may indicate a serious mail system
+misconfiguration somewhere. Please contact owner at bugs.debian.org
+immediately.)
+
+
+-- 
+1071667: https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1071667
+Debian Bug Tracking System
+Contact owner at bugs.debian.org with problems
+-------------- next part --------------
+An embedded message was scrubbed...
+From: Graham Inggs <ginggs at debian.org>
+Subject: r-cran-bbmle: autopkgtest regression on ppc64el
+Date: Thu, 23 May 2024 13:09:15 +0000
+Size: 4473
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261207/a6d15cc6/attachment.eml>
+-------------- next part --------------
+An embedded message was scrubbed...
+From: Debian FTP Masters <ftpmaster at ftp-master.debian.org>
+Subject: Bug#1071667: fixed in r-cran-bbmle 1.0.26-2
+Date: Mon, 07 Dec 2026 19:49:24 +0000
+Size: 6907
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261207/a6d15cc6/attachment-0001.eml>
+
+From 407_40158 at bp-school.ac.th  Tue Dec  8 05:38:39 2026
+From: 407_40158 at bp-school.ac.th (Dr Leonard Valentinovic Blavatnik.)
+Date: Tue, 8 Dec 2026 05:38:39 +0000
+Subject: [R-pkg-team] =?iso-8859-1?q?Mate_dar_ve_vysi_dvou_milionu_peti_s?=
+ =?iso-8859-1?q?et_tis=C3=ADc_eur?=
+Message-ID: <wt10J8WdYxx1UiQ5CmKDWtBEp2lrSgKLqUfv2Jbo@TINY-A5AE4369>
+
+An HTML attachment was scrubbed...
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261208/5c5dd821/attachment-0001.htm>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec  8 09:00:30 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 08 Dec 2026 09:00:30 +0000
+Subject: [R-pkg-team] r-cran-websocket_1.4.4+dfsg-1_amd64.changes ACCEPTED
+ into unstable
+Message-ID: <179672043003.1830035.3312131509644394979@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Sat, 21 Nov 2026 14:36:21 +0100
+Source: r-cran-websocket
+Binary: r-cran-websocket r-cran-websocket-dbgsym
+Architecture: source amd64
+Version: 1.4.4+dfsg-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Joenio Marques da Costa <joenio at joenio.me>
+Description:
+ r-cran-websocket - 'WebSocket' Client Library
+Closes: 1154820
+Changes:
+ r-cran-websocket (1.4.4+dfsg-1) unstable; urgency=medium
+ .
+   * Initial release (closes: #1154820)
+Checksums-Sha1:
+ 88a24afe28f39cf58c854a44df0a9c15a93f8869 2308 r-cran-websocket_1.4.4+dfsg-1.dsc
+ f2ce4acad3cdea94eb4601188efcbfcd9508f45b 37412 r-cran-websocket_1.4.4+dfsg.orig.tar.xz
+ 49bd24f72ebc2f4cef8f2ea2766c000af845a6c4 6528 r-cran-websocket_1.4.4+dfsg-1.debian.tar.xz
+ b1919085dbfb0d4555d4908bbe7b5ad868b25f3f 4496064 r-cran-websocket-dbgsym_1.4.4+dfsg-1_amd64.deb
+ ba1e92f274aa7a2590bd4bb2cae883adcef471d2 11919 r-cran-websocket_1.4.4+dfsg-1_amd64.buildinfo
+ 423e2706cfbf51cfad77137c8ac5a396812d4e66 399484 r-cran-websocket_1.4.4+dfsg-1_amd64.deb
+Checksums-Sha256:
+ e2ec708f783cd4019c7164b728a1b437c4f108ba9c1aab68a22897a662d4d103 2308 r-cran-websocket_1.4.4+dfsg-1.dsc
+ f89958f615d7f0592da9d9a3003f241c0f7003f31865b73edaa656123e57eaa8 37412 r-cran-websocket_1.4.4+dfsg.orig.tar.xz
+ 76b7e0d99bcf1413325a3ceab57b0e6867ab97863226ab3b76d4c6cb97b9002e 6528 r-cran-websocket_1.4.4+dfsg-1.debian.tar.xz
+ aa3a87cbbedc7ce44c80f302bc550e4a857db2d8248374d438a79c30e9f84429 4496064 r-cran-websocket-dbgsym_1.4.4+dfsg-1_amd64.deb
+ 97bf8151285b3869ff2de739b69a554565033b44c97e8a7c50a7bcae6f2a59f1 11919 r-cran-websocket_1.4.4+dfsg-1_amd64.buildinfo
+ 168c839df4e647dfe902f5b1241a90b7296c3087e468d437f701378af778fe4d 399484 r-cran-websocket_1.4.4+dfsg-1_amd64.deb
+Files:
+ 0033b2f60b7f23c2d7f8a576babd6691 2308 gnu-r optional r-cran-websocket_1.4.4+dfsg-1.dsc
+ f84b6b8e657fc03c651c9a8a9bfc2d7c 37412 gnu-r optional r-cran-websocket_1.4.4+dfsg.orig.tar.xz
+ 585caa752c86e39848123989b1fe31ad 6528 gnu-r optional r-cran-websocket_1.4.4+dfsg-1.debian.tar.xz
+ 380e929cf045d68ccff1241d52329b66 4496064 debug optional r-cran-websocket-dbgsym_1.4.4+dfsg-1_amd64.deb
+ 6fe53e4a05c58028e44eda848eb78497 11919 gnu-r optional r-cran-websocket_1.4.4+dfsg-1_amd64.buildinfo
+ 7461f5e31ded72fa6986cc2958ce8876 399484 gnu-r optional r-cran-websocket_1.4.4+dfsg-1_amd64.deb
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmsWXy0RHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtGxpw/+Ojx329f3ySB9NG366xMyg08tO1Hzmbv7
+tsaJiipK54fxnGMV1sd2KqNuHpNkARi0/BHgFZUuVUfKn+4sXoSjoH7crcvTD4r2
+kgqRJp9D7oLqRbhfbX/YBr4jxSXKgF9GLRzaB1SCwKKL8jCWL6v7dXIu4KlMiJez
+77eFvAMjoXYtkDS83i+c7P9jEKYLd5lwnDKM3TcMFbNGUostPGKEfFsn1GolXxiA
+BA2VhQuQm96JqzKe/3AspGEPFfjADJpjdqKXSOgWgA6bQF9u60z4R0yrwYHGhQXF
+wi64ozLXGeHScGGTD6P7UdrEaDK7iGJXssrOfgJCPJR6uymUfnKfGXlWxtJCdHp7
+5NeD1C46z9zjx+xRJBTJhoeI2KCYWOCkKXZ7JMU2ALRxxhQNAsYC5eTzfuQUx60s
+BWNZMUwRCD7ZOtlpMpeYlecHvDEoleak6BJN634VFisvGHsew6qC2BxVNAaq4NiN
+pDAHex2N7jgHJEoNybVFnkd+3qePaTYLIIF5yM3JQYDi7HhAkIP0jADs/8OHpCJ/
+WiFHZMnivoUBoWcuV/phd5s7pRRgUbogrFuBLRmklvv6NxO4lgJW/NVjzRKJqhPI
+8sXD/wTrQvo3kWrU9qTDE5EBQ7j8WpSj/XSHIAAbEJ6nxHJKb9kRaUQIVcuBErVe
+sATsxeagu4o=
+=/yK9
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261208/50601de1/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec  8 09:04:03 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 08 Dec 2026 09:04:03 +0000
+Subject: [R-pkg-team] Processing of
+ r-bioc-biocgenerics_0.60.1-1_source.changes
+Message-ID: <d111767165a45706a562a906e1af55f4@usper.debian.org>
+
+r-bioc-biocgenerics_0.60.1-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-biocgenerics_0.60.1-1.dsc
+  r-bioc-biocgenerics_0.60.1.orig.tar.gz
+  r-bioc-biocgenerics_0.60.1-1.debian.tar.xz
+  r-bioc-biocgenerics_0.60.1-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec  8 09:06:35 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 08 Dec 2026 09:06:35 +0000
+Subject: [R-pkg-team] r-bioc-biocgenerics_0.60.1-1_source.changes ACCEPTED
+ into unstable
+Message-ID: <179672079530.1833246.12118023124622625923@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 08 Dec 2026 16:56:59 +0900
+Source: r-bioc-biocgenerics
+Architecture: source
+Version: 0.60.1-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Charles Plessy <plessy at debian.org>
+Changes:
+ r-bioc-biocgenerics (0.60.1-1) unstable; urgency=medium
+ .
+   * Team upload.
+   * New upstream version
+Checksums-Sha1:
+ e634aaf59ed0319240edf87c064715e340cc5543 2164 r-bioc-biocgenerics_0.60.1-1.dsc
+ 5308723a97fa48ddea6c4ea795c4854320879b7f 62572 r-bioc-biocgenerics_0.60.1.orig.tar.gz
+ 7b3f0179c006aa058ec47d5e0bdddd70e08cd5c1 7344 r-bioc-biocgenerics_0.60.1-1.debian.tar.xz
+ 344e36b86f5ce17022eee0bb2110dc2bad693dbb 11151 r-bioc-biocgenerics_0.60.1-1_amd64.buildinfo
+Checksums-Sha256:
+ 1a6a7c4b91c9a92436f186bdef29d13b059bda209f68db8f2ed62e4a5b574c07 2164 r-bioc-biocgenerics_0.60.1-1.dsc
+ 6f9e65bbb2fc2b95d5fcf303065b958f9a69d31ad9417c5132e403dc6b4ea983 62572 r-bioc-biocgenerics_0.60.1.orig.tar.gz
+ 729119ed8053364cebfc24179c9fe7a14754c1d86e4768361ebcb6746a8b4d52 7344 r-bioc-biocgenerics_0.60.1-1.debian.tar.xz
+ 138ae9229cff214a2791e2646f47ede9cad07fda31b612cc5b26178c4c188d10 11151 r-bioc-biocgenerics_0.60.1-1_amd64.buildinfo
+Files:
+ e6b6d13aae5efc6c65acc3cfbbb76544 2164 gnu-r optional r-bioc-biocgenerics_0.60.1-1.dsc
+ 203ca0ce6dbf90e95a1d529f7a1f04c5 62572 gnu-r optional r-bioc-biocgenerics_0.60.1.orig.tar.gz
+ 9507f96f95f7aafc056cac4c6ebb62a3 7344 gnu-r optional r-bioc-biocgenerics_0.60.1-1.debian.tar.xz
+ 332f103e5b1e847eb8b82e52874bc242 11151 gnu-r optional r-bioc-biocgenerics_0.60.1-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJGBAEBCgAwFiEEc0cUmcxg7Z7ugFlGxb1sjyKV1QIFAmsXxR0SHHBsZXNzeUBk
+ZWJpYW4ub3JnAAoJEMW9bI8ildUC2NYP/0V7s6APZJWoWtVxMqEzU9RaSVrmpowc
+f2WosbdW7coi/mNmPv7rG11p6/dccYa7Q5tVntPJ8fVmk4zp+tyruvJSxpcUT1Jl
+WCHr8rZSNJwkOEbtEE0WTe9eZGmHD1W9yZ2xZjx8vBfKIsvY1WNtW6fYeEW+rJYD
+oAhZJvn5FnKf2pr4Is1zsXB0pMQRFoC5HNJGZXjGKnpdzeQZHR/03HHIp6E6nQt9
+re53H3P7ijzk+vorgk2TMaxrqXW0du+qbgFjkL7lmWgMSGM4VUeJlso/NHjsaZBs
+MkZwLg9TGRSM4K1w3uEZv2lQvULMruZnfguQ9BrQh/SRnps3ALY43qxElyZ/E29a
+5MVinVxg4aWGw+KiXkbho4z4I8DV6KRdz4qiDP73nZMHI497efhTHcML5Bm1oyaH
+aWxn8lniU6hVVXY52kxiQ7+Yu9vPEFOCOjUDG2ApP24cAOcp7UAanct+Ui46Zsja
+3gzjT5/ZHbOgTrcss3x0VfAIF/LaQ2k5USXRwt5svHIdoyKEiSG+W29WBCOcX0tH
+0aXAn/cUuPDDMYp0oWKJrObUibzNxz6aUEh//5eOEkllzSSWVXqZrzH7me3RaR00
+8lOWYYTj3tq2zoXAxV2HdcgSOfRECcLXW8caoewdHgPMylOuYRIFMc71f653eqNn
+kddlam+n6ZIK
+=2QXE
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261208/8b4501d7/attachment.sig>
+
