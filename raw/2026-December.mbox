@@ -4205,3 +4205,290 @@ Size: 228 bytes
 Desc: not available
 URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261209/216176a8/attachment.sig>
 
+From edd at debian.org  Wed Dec  9 13:08:22 2026
+From: edd at debian.org (Dirk Eddelbuettel)
+Date: Wed, 9 Dec 2026 07:08:22 -0600
+Subject: [R-pkg-team] Bug#1072630: r-cran-dplyr: autopkgtest regression in
+ testing
+In-Reply-To: <axkZVhZZJ5Gdjgnz@kumo.plessy.net>
+References: <axjdEZqec1oZnt6H@an3as.eu> <axkZVhZZJ5Gdjgnz@kumo.plessy.net>
+ <CAM8zJQty7fUU0RrGiycZZBA4O+j7Dy4TJb0w8jEK-xz=+bq_zQ@mail.gmail.com>
+Message-ID: <27417.21190.244670.787778@paul.eddelbuettel.com>
+
+
+On 9 December 2026 at 18:03, Charles Plessy wrote:
+| Le Wed, Dec 09, 2026 at 05:46:09AM +0100, Andreas Tille a ?crit :
+| > 
+| > I try to understand the status of this bug.  It seems the test suite is not
+| > deactivated (any more) and it is passing.  Can we close this bug now?
+| 
+| Hi Andreas,
+| 
+| running the CRAN package tests is desactivated everywhere except amd64.
+| 
+| https://sources.debian.org/src/r-cran-dplyr/1.2.1-2/debian/tests/control
+| 
+| However, it seems that the test that just tries to load the package and do
+| nothing else still run, but fortunately they pass.
+
+1) I once knew where to find these, but right now I do not. Which page are
+you looking at that shows the launches and 'empty passes' for dplyr?
+
+2) When I look at https://tracker.debian.org/pkg/r-cran-dplyr and related pages
+   only https://ci.debian.net/packages/r/r-cran-dplyr/ has a bit of red in
+   older runs such as
+   https://ci.debian.net/packages/r/r-cran-dplyr/testing/amd64/78228604/
+   but doesn't that look like a misconfiguraiton?
+ 
+| If there is no answer to my email on -devel, or if the answer is not
+| solving the issue with riscv64, I will remove it from the architectures
+| that we support for the team-maintained packages.
+
+What you tried in tests/control is elegant, but could you not equally call
+`uname -m` in debian/tests/run-unit-test and in there explicitly override
+what we want based on the platform -- i.e. a skipping of tests of riscv64
+because the uncovered NA behavior, and normal tests everywhere else ?
+
+Dirk
+ 
+| Have a nice day,
+| 
+| Charles
+| 
+| -- 
+| Charles Plessy                         Nagahama, Yomitan, Okinawa, Japan
+| Debian Med packaging team         http://www.debian.org/devel/debian-med
+| Tooting from home                  https://framapiaf.org/@charles_plessy
+| - You  do not have  my permission  to use  this email  to train  an AI -
+| 
+
+-- 
+dirk.eddelbuettel.com | @eddelbuettel | edd at debian.org
+
+
+From edd at debian.org  Wed Dec  9 13:56:43 2026
+From: edd at debian.org (Dirk Eddelbuettel)
+Date: Wed, 9 Dec 2026 07:56:43 -0600
+Subject: [R-pkg-team] Bug#1072630: r-cran-dplyr: autopkgtest regression in
+ testing
+In-Reply-To: <27417.21190.244670.787778@paul.eddelbuettel.com>
+References: <axjdEZqec1oZnt6H@an3as.eu> <axkZVhZZJ5Gdjgnz@kumo.plessy.net>
+ <27417.21190.244670.787778@paul.eddelbuettel.com>
+ <CAM8zJQty7fUU0RrGiycZZBA4O+j7Dy4TJb0w8jEK-xz=+bq_zQ@mail.gmail.com>
+Message-ID: <27417.24091.95653.133389@paul.eddelbuettel.com>
+
+
+On 9 December 2026 at 07:08, Dirk Eddelbuettel wrote:
+| 
+| On 9 December 2026 at 18:03, Charles Plessy wrote:
+| | Le Wed, Dec 09, 2026 at 05:46:09AM +0100, Andreas Tille a ?crit :
+| | > 
+| | > I try to understand the status of this bug.  It seems the test suite is not
+| | > deactivated (any more) and it is passing.  Can we close this bug now?
+| | 
+| | Hi Andreas,
+| | 
+| | running the CRAN package tests is desactivated everywhere except amd64.
+| | 
+| | https://sources.debian.org/src/r-cran-dplyr/1.2.1-2/debian/tests/control
+| | 
+| | However, it seems that the test that just tries to load the package and do
+| | nothing else still run, but fortunately they pass.
+| 
+| 1) I once knew where to find these, but right now I do not. Which page are
+| you looking at that shows the launches and 'empty passes' for dplyr?
+| 
+| 2) When I look at https://tracker.debian.org/pkg/r-cran-dplyr and related pages
+|    only https://ci.debian.net/packages/r/r-cran-dplyr/ has a bit of red in
+|    older runs such as
+|    https://ci.debian.net/packages/r/r-cran-dplyr/testing/amd64/78228604/
+|    but doesn't that look like a misconfiguraiton?
+
+Equivalently this could go into a Debian-only patch in the test caller, ie
+tests/testthat.R (or tests/tinytest.R).  Maybe a more natural / obvious place.
+
+Dirk
+  
+| | If there is no answer to my email on -devel, or if the answer is not
+| | solving the issue with riscv64, I will remove it from the architectures
+| | that we support for the team-maintained packages.
+| 
+| What you tried in tests/control is elegant, but could you not equally call
+| `uname -m` in debian/tests/run-unit-test and in there explicitly override
+| what we want based on the platform -- i.e. a skipping of tests of riscv64
+| because the uncovered NA behavior, and normal tests everywhere else ?
+| 
+| Dirk
+|  
+| | Have a nice day,
+| | 
+| | Charles
+| | 
+| | -- 
+| | Charles Plessy                         Nagahama, Yomitan, Okinawa, Japan
+| | Debian Med packaging team         http://www.debian.org/devel/debian-med
+| | Tooting from home                  https://framapiaf.org/@charles_plessy
+| | - You  do not have  my permission  to use  this email  to train  an AI -
+| | 
+| 
+| -- 
+| dirk.eddelbuettel.com | @eddelbuettel | edd at debian.org
+| 
+
+-- 
+dirk.eddelbuettel.com | @eddelbuettel | edd at debian.org
+
+
+From ftpmaster at ftp-master.debian.org  Wed Dec  9 17:29:02 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Wed, 09 Dec 2026 17:29:02 +0000
+Subject: [R-pkg-team] Processing of r-cran-gt_1.4.0-1_amd64.changes
+Message-ID: <1a056ba6117a8a0292365c48dde6f03a@usper.debian.org>
+
+r-cran-gt_1.4.0-1_amd64.changes uploaded successfully to localhost
+along with the files:
+  r-cran-gt_1.4.0-1.dsc
+  r-cran-gt_1.4.0.orig.tar.gz
+  r-cran-gt_1.4.0-1.debian.tar.xz
+  r-cran-gt_1.4.0-1_all.deb
+  r-cran-gt_1.4.0-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Wed Dec  9 17:39:36 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Wed, 09 Dec 2026 17:39:36 +0000
+Subject: [R-pkg-team] r-cran-gt_1.4.0-1_amd64.changes REJECTED
+Message-ID: <179683797606.3244120.18112687728947343941@fasolo.debian.org>
+
+
+r-cran-gt_1.4.0-1.dsc: Does not match file already existing in the pool.
+
+
+binary:r-cran-gt is NEW.
+binary:r-cran-gt is NEW.
+source:r-cran-gt is NEW.
+r-cran-gt_1.4.0.orig.tar.gz is only available in NEW.
+r-cran-gt_1.4.0.orig.tar.gz is only available in NEW.
+
+===
+
+Please feel free to respond to this email if you don't understand why
+your files were rejected, or if you upload new files which address our
+concerns.
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261209/c2c9f6fd/attachment.sig>
+
+From dfsg-team at debian.org  Wed Dec  9 18:00:34 2026
+From: dfsg-team at debian.org (DFSG, Licensing & New Packages Team)
+Date: Wed, 09 Dec 2026 18:00:34 +0000
+Subject: [R-pkg-team] r-cran-gt_1.4.0-1_amd64.changes REJECTED
+Message-ID: <179683923468.3261548.11260456496803885562@fasolo.debian.org>
+
+
+The uploader rejected this upload in response to the automated (LLM) review of it, so that they can fix the problems it found and upload again.
+
+The uploader said:
+
+I'll fix the two blockers in a new upload.
+
+Further information may be found at:
+   https://dfsg-new-queue.debian.org/reviews/r-cran-gt
+
+What to do next:
+
+Unless the review says otherwise, this is a request for changes to this
+upload and not a rejection of the package itself. Please fix the points
+raised and upload again in the usual way, saying in the changelog what
+has changed. The reviewer is told when a package they have reviewed is
+uploaded again, and will normally look at it ahead of the rest of their
+queue.
+
+If anything in the review is unclear, or you believe it is mistaken,
+please reply to this email. Your reply goes to the reviewer, and that is
+the normal first step.
+
+Questions about uploading again:
+   https://dfsg-new-queue.debian.org/docs/FAQ#resubmit
+Common reasons for rejection:
+   https://dfsg-new-queue.debian.org/docs/FAQ/REJECT
+
+Regards,
+The DFSG, Licensing & New Packages Team
+
+
+
+===
+
+Please feel free to respond to this email if you don't understand why
+your files were rejected, or if you upload new files which address our
+concerns.
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261209/386d540e/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Thu Dec 10 12:04:03 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Thu, 10 Dec 2026 12:04:03 +0000
+Subject: [R-pkg-team] Processing of r-cran-gt_1.4.0-1_amd64.changes
+Message-ID: <c577e0fe57206240202f2f94c52fac9d@usper.debian.org>
+
+r-cran-gt_1.4.0-1_amd64.changes uploaded successfully to localhost
+along with the files:
+  r-cran-gt_1.4.0-1.dsc
+  r-cran-gt_1.4.0.orig.tar.gz
+  r-cran-gt_1.4.0-1.debian.tar.xz
+  r-cran-gt_1.4.0-1_all.deb
+  r-cran-gt_1.4.0-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Thu Dec 10 12:07:10 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Thu, 10 Dec 2026 12:07:10 +0000
+Subject: [R-pkg-team] r-cran-gt_1.4.0-1_amd64.changes is NEW
+Message-ID: <179690443069.4062067.9783189844739227113@fasolo.debian.org>
+
+binary:r-cran-gt is NEW.
+binary:r-cran-gt is NEW.
+source:r-cran-gt is NEW.
+
+Your package has been put into the NEW queue, which requires manual action
+from the ftpteam to process. The upload was otherwise valid (it had a good
+OpenPGP signature and file hashes are valid), so please be patient.
+
+Packages are routinely processed through to the archive, and do feel
+free to browse the NEW queue[1].
+
+If there is an issue with the upload, you will receive an email from a
+member of the ftpteam.
+
+If you have any questions, you may reply to this email.
+
+[1]: https://ftp-master.debian.org/new.html
+     or https://ftp-master.debian.org/backports-new.html for *-backports
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261210/9e176b0b/attachment.sig>
+

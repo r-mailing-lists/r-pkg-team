@@ -1961,6 +1961,127 @@
       "thread_id": "thread-da81599c9413",
       "thread_depth": 0,
       "month": "2026-12"
+    },
+    {
+      "id": "msg-0cbe098d0c08",
+      "message_id": "<27417.21190.244670.787778@paul.eddelbuettel.com>",
+      "from_name": "Dirk Eddelbuettel",
+      "from_email_hash": "447d8de83a7b9c5d61116890bacb6dc0c76aee31b3011a41fb7d3c62dac9042f",
+      "date": "2026-12-09T13:08:22Z",
+      "subject": "[R-pkg-team] Bug#1072630: r-cran-dplyr: autopkgtest regression in testing",
+      "subject_clean": "[R-pkg-team] Bug#1072630: r-cran-dplyr: autopkgtest regression in testing",
+      "in_reply_to": "<axkZVhZZJ5Gdjgnz@kumo.plessy.net>",
+      "references": [
+        "<axjdEZqec1oZnt6H@an3as.eu>",
+        "<axkZVhZZJ5Gdjgnz@kumo.plessy.net>",
+        "<CAM8zJQty7fUU0RrGiycZZBA4O+j7Dy4TJb0w8jEK-xz=+bq_zQ@mail.gmail.com>"
+      ],
+      "body_plain": "On 9 December 2026 at 18:03, Charles Plessy wrote:\n| Le Wed, Dec 09, 2026 at 05:46:09AM +0100, Andreas Tille a ?crit :\n| > \n| > I try to understand the status of this bug.  It seems the test suite is not\n| > deactivated (any more) and it is passing.  Can we close this bug now?\n| \n| Hi Andreas,\n| \n| running the CRAN package tests is desactivated everywhere except amd64.\n| \n| https://sources.debian.org/src/r-cran-dplyr/1.2.1-2/debian/tests/control\n| \n| However, it seems that the test that just tries to load the package and do\n| nothing else still run, but fortunately they pass.\n\n1) I once knew where to find these, but right now I do not. Which page are\nyou looking at that shows the launches and 'empty passes' for dplyr?\n\n2) When I look at https://tracker.debian.org/pkg/r-cran-dplyr and related pages\n   only https://ci.debian.net/packages/r/r-cran-dplyr/ has a bit of red in\n   older runs such as\n   https://ci.debian.net/packages/r/r-cran-dplyr/testing/amd64/78228604/\n   but doesn't that look like a misconfiguraiton?\n \n| If there is no answer to my email on -devel, or if the answer is not\n| solving the issue with riscv64, I will remove it from the architectures\n| that we support for the team-maintained packages.\n\nWhat you tried in tests/control is elegant, but could you not equally call\n`uname -m` in debian/tests/run-unit-test and in there explicitly override\nwhat we want based on the platform -- i.e. a skipping of tests of riscv64\nbecause the uncovered NA behavior, and normal tests everywhere else ?\n\nDirk\n \n| Have a nice day,\n| \n| Charles\n| \n| -- \n| Charles Plessy                         Nagahama, Yomitan, Okinawa, Japan\n| Debian Med packaging team         http://www.debian.org/devel/debian-med\n| Tooting from home                  https://framapiaf.org/@charles_plessy\n| - You  do not have  my permission  to use  this email  to train  an AI -\n| \n\n-- \ndirk.eddelbuettel.com | @eddelbuettel | edd at debian.org",
+      "body_snippet": "On 9 December 2026 at 18:03, Charles Plessy wrote:\n| Le Wed, Dec 09, 2026 at 05:46:09AM +0100, Andreas Tille a ?crit :\n| > \n| > I try to understand the status of this bug.  It seems the test suite is ",
+      "thread_id": "thread-196774a61f8e",
+      "thread_depth": 2,
+      "month": "2026-12"
+    },
+    {
+      "id": "msg-2a39a06f762b",
+      "message_id": "<27417.24091.95653.133389@paul.eddelbuettel.com>",
+      "from_name": "Dirk Eddelbuettel",
+      "from_email_hash": "447d8de83a7b9c5d61116890bacb6dc0c76aee31b3011a41fb7d3c62dac9042f",
+      "date": "2026-12-09T13:56:43Z",
+      "subject": "[R-pkg-team] Bug#1072630: r-cran-dplyr: autopkgtest regression in testing",
+      "subject_clean": "[R-pkg-team] Bug#1072630: r-cran-dplyr: autopkgtest regression in testing",
+      "in_reply_to": "<27417.21190.244670.787778@paul.eddelbuettel.com>",
+      "references": [
+        "<axjdEZqec1oZnt6H@an3as.eu>",
+        "<axkZVhZZJ5Gdjgnz@kumo.plessy.net>",
+        "<27417.21190.244670.787778@paul.eddelbuettel.com>",
+        "<CAM8zJQty7fUU0RrGiycZZBA4O+j7Dy4TJb0w8jEK-xz=+bq_zQ@mail.gmail.com>"
+      ],
+      "body_plain": "On 9 December 2026 at 07:08, Dirk Eddelbuettel wrote:\n| \n| On 9 December 2026 at 18:03, Charles Plessy wrote:\n| | Le Wed, Dec 09, 2026 at 05:46:09AM +0100, Andreas Tille a ?crit :\n| | > \n| | > I try to understand the status of this bug.  It seems the test suite is not\n| | > deactivated (any more) and it is passing.  Can we close this bug now?\n| | \n| | Hi Andreas,\n| | \n| | running the CRAN package tests is desactivated everywhere except amd64.\n| | \n| | https://sources.debian.org/src/r-cran-dplyr/1.2.1-2/debian/tests/control\n| | \n| | However, it seems that the test that just tries to load the package and do\n| | nothing else still run, but fortunately they pass.\n| \n| 1) I once knew where to find these, but right now I do not. Which page are\n| you looking at that shows the launches and 'empty passes' for dplyr?\n| \n| 2) When I look at https://tracker.debian.org/pkg/r-cran-dplyr and related pages\n|    only https://ci.debian.net/packages/r/r-cran-dplyr/ has a bit of red in\n|    older runs such as\n|    https://ci.debian.net/packages/r/r-cran-dplyr/testing/amd64/78228604/\n|    but doesn't that look like a misconfiguraiton?\n\nEquivalently this could go into a Debian-only patch in the test caller, ie\ntests/testthat.R (or tests/tinytest.R).  Maybe a more natural / obvious place.\n\nDirk\n  \n| | If there is no answer to my email on -devel, or if the answer is not\n| | solving the issue with riscv64, I will remove it from the architectures\n| | that we support for the team-maintained packages.\n| \n| What you tried in tests/control is elegant, but could you not equally call\n| `uname -m` in debian/tests/run-unit-test and in there explicitly override\n| what we want based on the platform -- i.e. a skipping of tests of riscv64\n| because the uncovered NA behavior, and normal tests everywhere else ?\n| \n| Dirk\n|  \n| | Have a nice day,\n| | \n| | Charles\n| | \n| | -- \n| | Charles Plessy                         Nagahama, Yomitan, Okinawa, Japan\n| | Debian Med packaging team         http://www.debian.org/devel/debian-med\n| | Tooting from home                  https://framapiaf.org/@charles_plessy\n| | - You  do not have  my permission  to use  this email  to train  an AI -\n| | \n| \n| -- \n| dirk.eddelbuettel.com | @eddelbuettel | edd at debian.org\n| \n\n-- \ndirk.eddelbuettel.com | @eddelbuettel | edd at debian.org",
+      "body_snippet": "On 9 December 2026 at 07:08, Dirk Eddelbuettel wrote:\n| \n| On 9 December 2026 at 18:03, Charles Plessy wrote:\n| | Le Wed, Dec 09, 2026 at 05:46:09AM +0100, Andreas Tille a ?crit :\n| | > \n| | > I try t",
+      "thread_id": "thread-196774a61f8e",
+      "thread_depth": 3,
+      "month": "2026-12"
+    },
+    {
+      "id": "msg-c1de579bd6b1",
+      "message_id": "<1a056ba6117a8a0292365c48dde6f03a@usper.debian.org>",
+      "from_name": "Debian FTP Masters",
+      "from_email_hash": "0aa57d4ccb965fdaec87288efe8a1b920f90abe49463addcaf3770ac56938312",
+      "date": "2026-12-09T17:29:02Z",
+      "subject": "[R-pkg-team] Processing of r-cran-gt_1.4.0-1_amd64.changes",
+      "subject_clean": "[R-pkg-team] Processing of r-cran-gt_1.4.0-1_amd64.changes",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "r-cran-gt_1.4.0-1_amd64.changes uploaded successfully to localhost\nalong with the files:\n  r-cran-gt_1.4.0-1.dsc\n  r-cran-gt_1.4.0.orig.tar.gz\n  r-cran-gt_1.4.0-1.debian.tar.xz\n  r-cran-gt_1.4.0-1_all.deb\n  r-cran-gt_1.4.0-1_amd64.buildinfo\n\nGreetings,\n\n\tYour Debian queue daemon (running on host usper.debian.org)",
+      "body_snippet": "r-cran-gt_1.4.0-1_amd64.changes uploaded successfully to localhost\nalong with the files:\n  r-cran-gt_1.4.0-1.dsc\n  r-cran-gt_1.4.0.orig.tar.gz\n  r-cran-gt_1.4.0-1.debian.tar.xz\n  r-cran-gt_1.4.0-1_all",
+      "thread_id": "thread-c1de579bd6b1",
+      "thread_depth": 0,
+      "month": "2026-12"
+    },
+    {
+      "id": "msg-dc885d18361d",
+      "message_id": "<179683797606.3244120.18112687728947343941@fasolo.debian.org>",
+      "from_name": "Debian FTP Masters",
+      "from_email_hash": "0aa57d4ccb965fdaec87288efe8a1b920f90abe49463addcaf3770ac56938312",
+      "date": "2026-12-09T17:39:36Z",
+      "subject": "[R-pkg-team] r-cran-gt_1.4.0-1_amd64.changes REJECTED",
+      "subject_clean": "[R-pkg-team] r-cran-gt_1.4.0-1_amd64.changes REJECTED",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "r-cran-gt_1.4.0-1.dsc: Does not match file already existing in the pool.\n\n\nbinary:r-cran-gt is NEW.\nbinary:r-cran-gt is NEW.\nsource:r-cran-gt is NEW.\nr-cran-gt_1.4.0.orig.tar.gz is only available in NEW.\nr-cran-gt_1.4.0.orig.tar.gz is only available in NEW.\n\n===\n\nPlease feel free to respond to this email if you don't understand why\nyour files were rejected, or if you upload new files which address our\nconcerns.\n\n-------------- next part --------------\nA non-text attachment was scrubbed...\nName: not available\nType: application/pgp-signature\nSize: 228 bytes\nDesc: not available\nURL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261209/c2c9f6fd/attachment.sig>",
+      "body_snippet": "r-cran-gt_1.4.0-1.dsc: Does not match file already existing in the pool.\n\n\nbinary:r-cran-gt is NEW.\nbinary:r-cran-gt is NEW.\nsource:r-cran-gt is NEW.\nr-cran-gt_1.4.0.orig.tar.gz is only available in N",
+      "thread_id": "thread-dc885d18361d",
+      "thread_depth": 0,
+      "month": "2026-12"
+    },
+    {
+      "id": "msg-6ca45eda0922",
+      "message_id": "<179683923468.3261548.11260456496803885562@fasolo.debian.org>",
+      "from_name": "DFSG, Licensing & New Packages Team",
+      "from_email_hash": "2e200826d35d3dac084a4fa27a61386775eb2c722bf7e4d1765548637c1c5c40",
+      "date": "2026-12-09T18:00:34Z",
+      "subject": "[R-pkg-team] r-cran-gt_1.4.0-1_amd64.changes REJECTED",
+      "subject_clean": "[R-pkg-team] r-cran-gt_1.4.0-1_amd64.changes REJECTED",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "The uploader rejected this upload in response to the automated (LLM) review of it, so that they can fix the problems it found and upload again.\n\nThe uploader said:\n\nI'll fix the two blockers in a new upload.\n\nFurther information may be found at:\n   https://dfsg-new-queue.debian.org/reviews/r-cran-gt\n\nWhat to do next:\n\nUnless the review says otherwise, this is a request for changes to this\nupload and not a rejection of the package itself. Please fix the points\nraised and upload again in the usual way, saying in the changelog what\nhas changed. The reviewer is told when a package they have reviewed is\nuploaded again, and will normally look at it ahead of the rest of their\nqueue.\n\nIf anything in the review is unclear, or you believe it is mistaken,\nplease reply to this email. Your reply goes to the reviewer, and that is\nthe normal first step.\n\nQuestions about uploading again:\n   https://dfsg-new-queue.debian.org/docs/FAQ#resubmit\nCommon reasons for rejection:\n   https://dfsg-new-queue.debian.org/docs/FAQ/REJECT\n\nRegards,\nThe DFSG, Licensing & New Packages Team\n\n\n\n===\n\nPlease feel free to respond to this email if you don't understand why\nyour files were rejected, or if you upload new files which address our\nconcerns.\n\n-------------- next part --------------\nA non-text attachment was scrubbed...\nName: not available\nType: application/pgp-signature\nSize: 228 bytes\nDesc: not available\nURL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261209/386d540e/attachment.sig>",
+      "body_snippet": "The uploader rejected this upload in response to the automated (LLM) review of it, so that they can fix the problems it found and upload again.\n\nThe uploader said:\n\nI'll fix the two blockers in a new ",
+      "thread_id": "thread-6ca45eda0922",
+      "thread_depth": 0,
+      "month": "2026-12"
+    },
+    {
+      "id": "msg-352e4e8a4311",
+      "message_id": "<c577e0fe57206240202f2f94c52fac9d@usper.debian.org>",
+      "from_name": "Debian FTP Masters",
+      "from_email_hash": "0aa57d4ccb965fdaec87288efe8a1b920f90abe49463addcaf3770ac56938312",
+      "date": "2026-12-10T12:04:03Z",
+      "subject": "[R-pkg-team] Processing of r-cran-gt_1.4.0-1_amd64.changes",
+      "subject_clean": "[R-pkg-team] Processing of r-cran-gt_1.4.0-1_amd64.changes",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "r-cran-gt_1.4.0-1_amd64.changes uploaded successfully to localhost\nalong with the files:\n  r-cran-gt_1.4.0-1.dsc\n  r-cran-gt_1.4.0.orig.tar.gz\n  r-cran-gt_1.4.0-1.debian.tar.xz\n  r-cran-gt_1.4.0-1_all.deb\n  r-cran-gt_1.4.0-1_amd64.buildinfo\n\nGreetings,\n\n\tYour Debian queue daemon (running on host usper.debian.org)",
+      "body_snippet": "r-cran-gt_1.4.0-1_amd64.changes uploaded successfully to localhost\nalong with the files:\n  r-cran-gt_1.4.0-1.dsc\n  r-cran-gt_1.4.0.orig.tar.gz\n  r-cran-gt_1.4.0-1.debian.tar.xz\n  r-cran-gt_1.4.0-1_all",
+      "thread_id": "thread-352e4e8a4311",
+      "thread_depth": 0,
+      "month": "2026-12"
+    },
+    {
+      "id": "msg-d2e2318c0268",
+      "message_id": "<179690443069.4062067.9783189844739227113@fasolo.debian.org>",
+      "from_name": "Debian FTP Masters",
+      "from_email_hash": "0aa57d4ccb965fdaec87288efe8a1b920f90abe49463addcaf3770ac56938312",
+      "date": "2026-12-10T12:07:10Z",
+      "subject": "[R-pkg-team] r-cran-gt_1.4.0-1_amd64.changes is NEW",
+      "subject_clean": "[R-pkg-team] r-cran-gt_1.4.0-1_amd64.changes is NEW",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "binary:r-cran-gt is NEW.\nbinary:r-cran-gt is NEW.\nsource:r-cran-gt is NEW.\n\nYour package has been put into the NEW queue, which requires manual action\nfrom the ftpteam to process. The upload was otherwise valid (it had a good\nOpenPGP signature and file hashes are valid), so please be patient.\n\nPackages are routinely processed through to the archive, and do feel\nfree to browse the NEW queue[1].\n\nIf there is an issue with the upload, you will receive an email from a\nmember of the ftpteam.\n\nIf you have any questions, you may reply to this email.\n\n[1]: https://ftp-master.debian.org/new.html\n     or https://ftp-master.debian.org/backports-new.html for *-backports\n-------------- next part --------------\nA non-text attachment was scrubbed...\nName: not available\nType: application/pgp-signature\nSize: 228 bytes\nDesc: not available\nURL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261210/9e176b0b/attachment.sig>",
+      "body_snippet": "binary:r-cran-gt is NEW.\nbinary:r-cran-gt is NEW.\nsource:r-cran-gt is NEW.\n\nYour package has been put into the NEW queue, which requires manual action\nfrom the ftpteam to process. The upload was other",
+      "thread_id": "thread-d2e2318c0268",
+      "thread_depth": 0,
+      "month": "2026-12"
     }
   ],
   "threads": [
@@ -3035,13 +3156,14 @@
     {
       "id": "thread-196774a61f8e",
       "subject": "[R-pkg-team] Bug#1072630: r-cran-dplyr: autopkgtest regression in testing",
-      "message_count": 2,
+      "message_count": 4,
       "participants": [
         "Andreas Tille",
-        "Charles Plessy"
+        "Charles Plessy",
+        "Dirk Eddelbuettel"
       ],
       "started": "2026-12-09T04:46:09Z",
-      "last_reply": "2026-12-09T09:03:18Z",
+      "last_reply": "2026-12-09T13:56:43Z",
       "root_message_id": "msg-196774a61f8e"
     },
     {
@@ -3252,6 +3374,61 @@
       "started": "2026-12-09T10:00:16Z",
       "last_reply": "2026-12-09T10:00:16Z",
       "root_message_id": "msg-da81599c9413"
+    },
+    {
+      "id": "thread-c1de579bd6b1",
+      "subject": "[R-pkg-team] Processing of r-cran-gt_1.4.0-1_amd64.changes",
+      "message_count": 1,
+      "participants": [
+        "Debian FTP Masters"
+      ],
+      "started": "2026-12-09T17:29:02Z",
+      "last_reply": "2026-12-09T17:29:02Z",
+      "root_message_id": "msg-c1de579bd6b1"
+    },
+    {
+      "id": "thread-dc885d18361d",
+      "subject": "[R-pkg-team] r-cran-gt_1.4.0-1_amd64.changes REJECTED",
+      "message_count": 1,
+      "participants": [
+        "Debian FTP Masters"
+      ],
+      "started": "2026-12-09T17:39:36Z",
+      "last_reply": "2026-12-09T17:39:36Z",
+      "root_message_id": "msg-dc885d18361d"
+    },
+    {
+      "id": "thread-6ca45eda0922",
+      "subject": "[R-pkg-team] r-cran-gt_1.4.0-1_amd64.changes REJECTED",
+      "message_count": 1,
+      "participants": [
+        "DFSG, Licensing & New Packages Team"
+      ],
+      "started": "2026-12-09T18:00:34Z",
+      "last_reply": "2026-12-09T18:00:34Z",
+      "root_message_id": "msg-6ca45eda0922"
+    },
+    {
+      "id": "thread-352e4e8a4311",
+      "subject": "[R-pkg-team] Processing of r-cran-gt_1.4.0-1_amd64.changes",
+      "message_count": 1,
+      "participants": [
+        "Debian FTP Masters"
+      ],
+      "started": "2026-12-10T12:04:03Z",
+      "last_reply": "2026-12-10T12:04:03Z",
+      "root_message_id": "msg-352e4e8a4311"
+    },
+    {
+      "id": "thread-d2e2318c0268",
+      "subject": "[R-pkg-team] r-cran-gt_1.4.0-1_amd64.changes is NEW",
+      "message_count": 1,
+      "participants": [
+        "Debian FTP Masters"
+      ],
+      "started": "2026-12-10T12:07:10Z",
+      "last_reply": "2026-12-10T12:07:10Z",
+      "root_message_id": "msg-d2e2318c0268"
     }
   ]
 }
