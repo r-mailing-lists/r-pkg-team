@@ -2461,6 +2461,124 @@
       "thread_id": "thread-9e285e0544c6",
       "thread_depth": 0,
       "month": "2026-12"
+    },
+    {
+      "id": "msg-ae7494d1f150",
+      "message_id": "<645f1eb506f8e6ab10f0590ca4a879ef@usper.debian.org>",
+      "from_name": "Debian FTP Masters",
+      "from_email_hash": "0aa57d4ccb965fdaec87288efe8a1b920f90abe49463addcaf3770ac56938312",
+      "date": "2026-12-11T16:33:02Z",
+      "subject": "[R-pkg-team] Processing of r-cran-filelock_1.0.3-3_source.changes",
+      "subject_clean": "[R-pkg-team] Processing of r-cran-filelock_1.0.3-3_source.changes",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "r-cran-filelock_1.0.3-3_source.changes uploaded successfully to localhost\nalong with the files:\n  r-cran-filelock_1.0.3-3.dsc\n  r-cran-filelock_1.0.3-3.debian.tar.xz\n  r-cran-filelock_1.0.3-3_amd64.buildinfo\n\nGreetings,\n\n\tYour Debian queue daemon (running on host usper.debian.org)",
+      "body_snippet": "r-cran-filelock_1.0.3-3_source.changes uploaded successfully to localhost\nalong with the files:\n  r-cran-filelock_1.0.3-3.dsc\n  r-cran-filelock_1.0.3-3.debian.tar.xz\n  r-cran-filelock_1.0.3-3_amd64.bu",
+      "thread_id": "thread-ae7494d1f150",
+      "thread_depth": 0,
+      "month": "2026-12"
+    },
+    {
+      "id": "msg-b2d9ea4b0596",
+      "message_id": "<179700691976.1112717.10253345044424289460@fasolo.debian.org>",
+      "from_name": "Debian FTP Masters",
+      "from_email_hash": "0aa57d4ccb965fdaec87288efe8a1b920f90abe49463addcaf3770ac56938312",
+      "date": "2026-12-11T16:35:19Z",
+      "subject": "[R-pkg-team] r-cran-filelock_1.0.3-3_source.changes ACCEPTED into unstable",
+      "subject_clean": "[R-pkg-team] r-cran-filelock_1.0.3-3_source.changes ACCEPTED into unstable",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Thank you for your contribution to Debian.\n\n\n\nAccepted:\n\n-----BEGIN PGP SIGNED MESSAGE-----\nHash: SHA512\n\nFormat: 1.8\nDate: Fri, 11 Dec 2026 17:18:29 +0100\nSource: r-cran-filelock\nArchitecture: source\nVersion: 1.0.3-3\nDistribution: unstable\nUrgency: medium\nMaintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>\nChanged-By: Andreas Tille <tille at debian.org>\nCloses: 1105658\nChanges:\n r-cran-filelock (1.0.3-3) unstable; urgency=medium\n .\n   * Fix FTBFS with make --shuffle=reverse (Closes: #1105658)\n   * Use uscan v5 $template template. (routine-update)\n   * Standards-Version: 4.7.4 (routine-update)\n   * Disable i386 build in debian/salsa-ci.yml (routine-update)\n   * Drop 'Rules-Requires-Root: no' from d/control (routine-update)\nChecksums-Sha1:\n e6b49e253cefbd881044c744b0195190458fe873 2193 r-cran-filelock_1.0.3-3.dsc\n 472f59af6671692ecef2c8efdd8fab9cdbacf3dc 3504 r-cran-filelock_1.0.3-3.debian.tar.xz\n 94fb9966f5f4bf1ad6d6360bd57c5739015d805f 11310 r-cran-filelock_1.0.3-3_amd64.buildinfo\nChecksums-Sha256:\n 044c79755c6934d2cff6e28cf72f325df547501ab521a74fd85cfb18fa81ca37 2193 r-cran-filelock_1.0.3-3.dsc\n 1437ec059cfcba8bfd9a2483f950d3a7e63d00fd73392adf74fc639ee5334912 3504 r-cran-filelock_1.0.3-3.debian.tar.xz\n 5e076d519dc018db2d5971759a4443dff39adc8988b8eab44ef64eb364948c4e 11310 r-cran-filelock_1.0.3-3_amd64.buildinfo\nFiles:\n 147e980988c97d68c6472d154a9414f8 2193 gnu-r optional r-cran-filelock_1.0.3-3.dsc\n 52c4b1b44faa54e748b0b12f0841900a 3504 gnu-r optional r-cran-filelock_1.0.3-3.debian.tar.xz\n a8a3957dd97628fec7b53e19a42fb68e 11310 gnu-r optional r-cran-filelock_1.0.3-3_amd64.buildinfo\n\n-----BEGIN PGP SIGNATURE-----\n\niQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmscI5URHHRpbGxlQGRl\nYmlhbi5vcmcACgkQV4oElNHGRtHmpg/9FK8KxjEVgMYhqy3gjOszbmKOO3vuEM/u\n39RNqAHLQr8MPqCh6X7s8HvenwpxjX4GV9rQEO4b9phPp1QgHZwsR1WFutV7KUGj\nTKXOYOfMCKTG4Zb77EQT9+PrljJLLge/xVqzSa9elLkmbgDOCoHpsv9ACGW5IpT3\nb87zjZPBdIzXyYo/186NMscqqFd/Szp2uZ3i2sNkt+kVoPOhiK8/LC4y4uJd+UeD\nEKuKyNlnVZVsBgNZOZTkRIVK+8LhY3tupCM2ZWdzDzXE/Cw4BEKRuVEquuoJxKN9\n4KiwGhzuR6brQjg/mFxmO0GeqyOiMh33fDKyu6o3PVI8afhjihgvF7w9kGnl+1sZ\nUYiK8K+XOi0dyOJq1u/MQhnnPhzn8K1iVbGx0bQw+fkfietUuPyfukvIJUV+c4yg\nNmPRsXGW08c8ATKnniwIbVeT6nhG5bf8E3lpKiArbXEQXEp1wcCKGuioGptPi4s5\ndt+ryn+76iPZKiDsRKy39hZr6Jq3qdf4qsC7ZSM4gSJD7y9thD3dDIceEWYTK2SJ\nN8IU4Q7L59pCAJmOVv91jA7lWljWhQCYTd+X0vBa7wOYWod9S2fqYmMEBoZgbnic\nWbWA3M+ibb7Y0ZtSjP+xW8x1bFF3/ldkD3oJeDZtStKMZP62mGllIyMSSFL/xWjS\nipKcg7JjBxs=\n=P9Zl\n-----END PGP SIGNATURE-----\n\n-------------- next part --------------\nA non-text attachment was scrubbed...\nName: not available\nType: application/pgp-signature\nSize: 228 bytes\nDesc: not available\nURL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261211/ab2f5d70/attachment.sig>",
+      "body_snippet": "Thank you for your contribution to Debian.\n\n\n\nAccepted:\n\n-----BEGIN PGP SIGNED MESSAGE-----\nHash: SHA512\n\nFormat: 1.8\nDate: Fri, 11 Dec 2026 17:18:29 +0100\nSource: r-cran-filelock\nArchitecture: source",
+      "thread_id": "thread-b2d9ea4b0596",
+      "thread_depth": 0,
+      "month": "2026-12"
+    },
+    {
+      "id": "msg-7ee0dde1d1df",
+      "message_id": "<handler.1105658.D1105658.17970069221529399.ackdone@bugs.debian.org>",
+      "from_name": "Debian Bug Tracking System",
+      "from_email_hash": "2d46c3e23dc44cd4de45c3b79dcde354bfb3c6b52facbc8a1c8114050146e8aa",
+      "date": "2026-12-11T16:37:02Z",
+      "subject": "[R-pkg-team] Bug#1105658: marked as done (r-cran-filelock: FTBFS with make --shuffle=reverse: make: *** [debian/rules:4: binary] Error 25 shuffle=reverse)",
+      "subject_clean": "[R-pkg-team] Bug#1105658: marked as done (r-cran-filelock: FTBFS with make --shuffle=reverse: make: *** [debian/rules:4: binary] Error 25 shuffle=reverse)",
+      "in_reply_to": null,
+      "references": [
+        "<179700691984.1112717.13987327754209332140@fasolo.debian.org>",
+        "<aCOZ7fiNFTEooU_x@grub.nussbaum.fr>"
+      ],
+      "body_plain": "Your message dated Fri, 11 Dec 2026 16:35:19 +0000\nwith message-id <179700691984.1112717.13987327754209332140 at fasolo.debian.org>\nand subject line Bug#1105658: fixed in r-cran-filelock 1.0.3-3\nhas caused the Debian Bug report #1105658,\nregarding r-cran-filelock: FTBFS with make --shuffle=reverse: make: *** [debian/rules:4: binary] Error 25 shuffle=reverse\nto be marked as done.\n\nThis means that you claim that the problem has been dealt with.\nIf this is not the case it is now your responsibility to reopen the\nBug report if necessary, and/or fix the problem forthwith.\n\n(NB: If you are a system administrator and have no idea what this\nmessage is talking about, this may indicate a serious mail system\nmisconfiguration somewhere. Please contact owner at bugs.debian.org\nimmediately.)\n\n\n-- \n1105658: https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1105658\nDebian Bug Tracking System\nContact owner at bugs.debian.org with problems\n-------------- next part --------------\nAn embedded message was scrubbed...\nFrom: Lucas Nussbaum <lucas at debian.org>\nSubject: r-cran-filelock: FTBFS with make --shuffle=reverse: make: *** [debian/rules:4: binary] Error 25 shuffle=reverse\nDate: Tue, 13 May 2025 21:13:49 +0200\nSize: 4836\nURL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261211/f46204f2/attachment.eml>\n-------------- next part --------------\nAn embedded message was scrubbed...\nFrom: Debian FTP Masters <ftpmaster at ftp-master.debian.org>\nSubject: Bug#1105658: fixed in r-cran-filelock 1.0.3-3\nDate: Fri, 11 Dec 2026 16:35:19 +0000\nSize: 6956\nURL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261211/f46204f2/attachment-0001.eml>",
+      "body_snippet": "Your message dated Fri, 11 Dec 2026 16:35:19 +0000\nwith message-id <179700691984.1112717.13987327754209332140 at fasolo.debian.org>\nand subject line Bug#1105658: fixed in r-cran-filelock 1.0.3-3\nhas c",
+      "thread_id": "thread-7ee0dde1d1df",
+      "thread_depth": 0,
+      "month": "2026-12"
+    },
+    {
+      "id": "msg-20e3946b9824",
+      "message_id": "<179704801907.1623276.7873523776505818928@fasolo.debian.org>",
+      "from_name": "Debian FTP Masters",
+      "from_email_hash": "0aa57d4ccb965fdaec87288efe8a1b920f90abe49463addcaf3770ac56938312",
+      "date": "2026-12-12T04:00:19Z",
+      "subject": "[R-pkg-team] dh-r-data_20261210_amd64.changes ACCEPTED into unstable",
+      "subject_clean": "[R-pkg-team] dh-r-data_20261210_amd64.changes ACCEPTED into unstable",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Thank you for your contribution to Debian.\n\n\n\nAccepted:\n\n-----BEGIN PGP SIGNED MESSAGE-----\nHash: SHA512\n\nFormat: 1.8\nDate: Thu, 10 Dec 2026 21:30:33 +0100\nSource: dh-r-data\nBinary: dh-r-data\nArchitecture: source all\nVersion: 20261210\nDistribution: unstable\nUrgency: medium\nMaintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>\nChanged-By: Andreas Tille <tille at debian.org>\nDescription:\n dh-r-data  - snapshot of the R packages in Debian for dh-r\nCloses: 1157016\nChanges:\n dh-r-data (20261210) unstable; urgency=medium\n .\n   * Initial release (Closes: #1157016)\nChecksums-Sha1:\n d74db5fbec8505de628fa0eefd3dfb6d1e12ce05 1696 dh-r-data_20261210.dsc\n b93e13ede539fbcdd52e098873b8fb94b441fd6e 14000 dh-r-data_20261210.tar.xz\n c6d743c0d8c5a956552859dfb30e73abb054e9cc 12476 dh-r-data_20261210_all.deb\n b1772ab1febe9d573d6e249967251bf33db8fcc6 5582 dh-r-data_20261210_amd64.buildinfo\nChecksums-Sha256:\n fbdb287fd62b5384e222a2e45c56e2509e8d90bd78a46a2bbf6f3de6f8775f54 1696 dh-r-data_20261210.dsc\n 8d7224a8aa0a57c48408ed7a3d7f9da9a4482658bc3df3fee782e80d28bc8fdf 14000 dh-r-data_20261210.tar.xz\n a2d6a721fc884d1c9a1c2fb8aeb10c0e0325c4ade7872390c70d8ad7b2067f72 12476 dh-r-data_20261210_all.deb\n 862ecbaa123890358d6d4a60a1e1238590fe19ad9512ae48e18348f2209ec221 5582 dh-r-data_20261210_amd64.buildinfo\nFiles:\n fbe4bbf25b5a84aced1718ad8f4fb14f 1696 science optional dh-r-data_20261210.dsc\n be776666e980b4d422bff7cd44bf369d 14000 science optional dh-r-data_20261210.tar.xz\n c75cacdc5e5d215a7522e9ac24c4f804 12476 science optional dh-r-data_20261210_all.deb\n 3f411d8b7fa3cf13aec4d122aed5b383 5582 science optional dh-r-data_20261210_amd64.buildinfo\n\n-----BEGIN PGP SIGNATURE-----\n\niQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmsbwbgRHHRpbGxlQGRl\nYmlhbi5vcmcACgkQV4oElNHGRtEiSQ//dGeDFiwxOxgSFVyjTypQ1pG5qnkNx15O\nlJ54bj5nwJY0BkdZGpIlITbm95kaga7h1adZ90p/CHj+dlMnb7rF9kSV3jML0w1+\nSFc1neJVeuDQ48xcD2Nwzoc6q4ggIE5mrzNd3nM9uHuNgh3xY4+U4lZT1DI95I2r\n7cBhHrkhm0r09MCQFRm9dXdsvRqvxDiZUf2CyXNqHEWOP3DX85EwgfoR9GuzGsq/\nTHAWdomrbp5b/1d9Iudrd4a+09mP9KewY1j+j5IQRr6aZ0uNPJbHHxwlbzbU+Ens\nWI1hIomT2UYu3LItmtp54qGlpIQDm3qbTZy6uZXP3YqM+BOHfN9FIxCKXfIUSKJl\n/0eLDJa0DXEvOzeVmL38kGKC3y0yqdaK9l1u0d1RzvmM/Sp+1GNg8aAM4vDEnney\naBSf2gkqUFaYQFpqE0/yn+CCBj0hxVyDmovMXRhW9gK3IoPSuFMqgHYJe1IWb7id\nbLIiVKkdkxc6P5B1NucnXC00ihKhDv28+6lZCbQU8Sj4UapryzxsGmPLA4tyRkmN\nkuekP2lubcXpg5KgxwVApUCjXRDTzo3gngRgl+yI9RBz/VxxPtasBxyMGe0gH7qW\nXA3ptUYnUgZlDCK7sDPeusS+O5cSbCXSmUs5bw3ObMEPOIuED+ZiUf9TGXhp1cXd\nvKqYVtz/8K8=\n=VZ+k\n-----END PGP SIGNATURE-----\n\n-------------- next part --------------\nA non-text attachment was scrubbed...\nName: not available\nType: application/pgp-signature\nSize: 228 bytes\nDesc: not available\nURL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261212/776bcf9e/attachment.sig>",
+      "body_snippet": "Thank you for your contribution to Debian.\n\n\n\nAccepted:\n\n-----BEGIN PGP SIGNED MESSAGE-----\nHash: SHA512\n\nFormat: 1.8\nDate: Thu, 10 Dec 2026 21:30:33 +0100\nSource: dh-r-data\nBinary: dh-r-data\nArchitec",
+      "thread_id": "thread-20e3946b9824",
+      "thread_depth": 0,
+      "month": "2026-12"
+    },
+    {
+      "id": "msg-984068ff04bb",
+      "message_id": "<e6e0608c05c78101f10e1989d9e157ab@usper.debian.org>",
+      "from_name": "Debian FTP Masters",
+      "from_email_hash": "0aa57d4ccb965fdaec87288efe8a1b920f90abe49463addcaf3770ac56938312",
+      "date": "2026-12-12T07:02:42Z",
+      "subject": "[R-pkg-team] Processing of r-cran-gdtools_0.6.0-1_source.changes",
+      "subject_clean": "[R-pkg-team] Processing of r-cran-gdtools_0.6.0-1_source.changes",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "r-cran-gdtools_0.6.0-1_source.changes uploaded successfully to localhost\nalong with the files:\n  r-cran-gdtools_0.6.0-1.dsc\n  r-cran-gdtools_0.6.0.orig.tar.gz\n  r-cran-gdtools_0.6.0-1.debian.tar.xz\n  r-cran-gdtools_0.6.0-1_amd64.buildinfo\n\nGreetings,\n\n\tYour Debian queue daemon (running on host usper.debian.org)",
+      "body_snippet": "r-cran-gdtools_0.6.0-1_source.changes uploaded successfully to localhost\nalong with the files:\n  r-cran-gdtools_0.6.0-1.dsc\n  r-cran-gdtools_0.6.0.orig.tar.gz\n  r-cran-gdtools_0.6.0-1.debian.tar.xz\n  ",
+      "thread_id": "thread-984068ff04bb",
+      "thread_depth": 0,
+      "month": "2026-12"
+    },
+    {
+      "id": "msg-62b40817b284",
+      "message_id": "<179705915537.1735264.1660314927308288998@fasolo.debian.org>",
+      "from_name": "Debian FTP Masters",
+      "from_email_hash": "0aa57d4ccb965fdaec87288efe8a1b920f90abe49463addcaf3770ac56938312",
+      "date": "2026-12-12T07:05:55Z",
+      "subject": "[R-pkg-team] r-cran-gdtools_0.6.0-1_source.changes ACCEPTED into unstable",
+      "subject_clean": "[R-pkg-team] r-cran-gdtools_0.6.0-1_source.changes ACCEPTED into unstable",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Thank you for your contribution to Debian.\n\n\n\nAccepted:\n\n-----BEGIN PGP SIGNED MESSAGE-----\nHash: SHA512\n\nFormat: 1.8\nDate: Sat, 12 Dec 2026 07:27:01 +0100\nSource: r-cran-gdtools\nArchitecture: source\nVersion: 0.6.0-1\nDistribution: unstable\nUrgency: medium\nMaintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>\nChanged-By: Andreas Tille <tille at debian.org>\nCloses: 1105568\nChanges:\n r-cran-gdtools (0.6.0-1) unstable; urgency=medium\n .\n   * New upstream version\n     Closes: #1105568\n   * Disable i386 build in debian/salsa-ci.yml (routine-update)\n   * d/copyright: Mention OFL-1.1 license\nChecksums-Sha1:\n fccbbd2e460acbb59375faf76588cfc8647c2fc8 2281 r-cran-gdtools_0.6.0-1.dsc\n 381dfe47dd32efd88933aff379340a59ba60a88b 759619 r-cran-gdtools_0.6.0.orig.tar.gz\n 188cb5235f2a4ac041309d7c4a75d80002aa0f23 3328 r-cran-gdtools_0.6.0-1.debian.tar.xz\n b9169fdc1f9b671706c8666873eebb9f5a82bacd 11971 r-cran-gdtools_0.6.0-1_amd64.buildinfo\nChecksums-Sha256:\n 06b5c27e1c262dc6d209ab518f8ff516e7a3ab79849ac6c0e0c4ac7abb77e56e 2281 r-cran-gdtools_0.6.0-1.dsc\n 9c80a7098d7af0019d5325d0d94d78d7fdac214a93d784ea2c4d4807cc826c9a 759619 r-cran-gdtools_0.6.0.orig.tar.gz\n 8f2733be68ad172f16f70eb2a9760888297fad019d3f8ae726c0d90e8034d44c 3328 r-cran-gdtools_0.6.0-1.debian.tar.xz\n 6f7d71249d26fbb0400a0d0c47db40583622bf588e0c8967686395283e64aca6 11971 r-cran-gdtools_0.6.0-1_amd64.buildinfo\nFiles:\n 4bfc3dd60ffc112fc7db919d49546a53 2281 gnu-r optional r-cran-gdtools_0.6.0-1.dsc\n a13f49fbca3517c2a82f5f9a7f0b18db 759619 gnu-r optional r-cran-gdtools_0.6.0.orig.tar.gz\n 48b5c1e806b00e66ba8757c0caec5e74 3328 gnu-r optional r-cran-gdtools_0.6.0-1.debian.tar.xz\n c0671d7ccbbbc6633918eca098b09dcf 11971 gnu-r optional r-cran-gdtools_0.6.0-1_amd64.buildinfo\n\n-----BEGIN PGP SIGNATURE-----\n\niQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmsc7ysRHHRpbGxlQGRl\nYmlhbi5vcmcACgkQV4oElNHGRtEvug//fUseGMRmuORNUSRIMciSZOO2veZnFb9t\n2+4bZO4ML/jgzF0ZDFHKjFwE4uJory5CxUsnqBCPdm3Qk8bnj4IEy+X6OvQ8eSm7\nnFaxSxmYd4COFPfambF6IIY9feM+Y12hDvWBAktq7VqWWWeO5Y8b6SNPNKY8KWcD\nhpHwOsF4vug4tAO6oAs2ygWvsvEEZl1maH8op2MZtf8txetdjZqATcoAhZq4SofO\nUvoIYaQUAqXr6sNF1hm0RJUmvs36NrelRk++irRqs85ddPdi78smNnyMklqZu+9M\n4xPdfObOGMAMCZIxKMXugkBInIBwg6PEx4aRHGTXIvshP/hgNLeMnsI6reqnurpN\nO7ByHJjU40wF1+yxzMYpABu0tchWmDJN/d+d+W+J/I3UF3HaIwJ3DjZKF7KtDSf5\nqmkAzPANCMHoqe80zqKwl6RuxFRyRbsFHMFrkF/X0CdVXNWPM/5LiRKS1oGRwstN\nCSlmdrKh7m6EBVhdfRHmgBMLPnf0YUeQF4Dll+F0Zi+kVOwW/n4Qp1XCYzc8wWRM\nXX30NgOjxNpV2s+aFqzu35VsEmmKUA3UBiU6USgLuENM2j7ypGf+lDvhWzrF6Ngl\npIIxSBOUk5us6DQvZQLg1wiGEF5IS9Zv4soFMRiK1Vv8vlSq7ug4Fj7dzULSKA5s\ng6fuBvCc0iM=\n=+L28\n-----END PGP SIGNATURE-----\n\n-------------- next part --------------\nA non-text attachment was scrubbed...\nName: not available\nType: application/pgp-signature\nSize: 228 bytes\nDesc: not available\nURL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261212/cb4129c0/attachment.sig>",
+      "body_snippet": "Thank you for your contribution to Debian.\n\n\n\nAccepted:\n\n-----BEGIN PGP SIGNED MESSAGE-----\nHash: SHA512\n\nFormat: 1.8\nDate: Sat, 12 Dec 2026 07:27:01 +0100\nSource: r-cran-gdtools\nArchitecture: source\n",
+      "thread_id": "thread-62b40817b284",
+      "thread_depth": 0,
+      "month": "2026-12"
+    },
+    {
+      "id": "msg-03980369dce3",
+      "message_id": "<handler.1105568.D1105568.17970591582029176.ackdone@bugs.debian.org>",
+      "from_name": "Debian Bug Tracking System",
+      "from_email_hash": "2d46c3e23dc44cd4de45c3b79dcde354bfb3c6b52facbc8a1c8114050146e8aa",
+      "date": "2026-12-12T07:07:01Z",
+      "subject": "[R-pkg-team] Bug#1105568: marked as done (r-cran-gdtools: FTBFS with make --shuffle=reverse: make: *** [debian/rules:4: binary] Error 25 shuffle=reverse)",
+      "subject_clean": "[R-pkg-team] Bug#1105568: marked as done (r-cran-gdtools: FTBFS with make --shuffle=reverse: make: *** [debian/rules:4: binary] Error 25 shuffle=reverse)",
+      "in_reply_to": null,
+      "references": [
+        "<179705915545.1735264.6336446129999396679@fasolo.debian.org>",
+        "<aCOZ729T64oJaH8B@grub.nussbaum.fr>"
+      ],
+      "body_plain": "Your message dated Sat, 12 Dec 2026 07:05:55 +0000\nwith message-id <179705915545.1735264.6336446129999396679 at fasolo.debian.org>\nand subject line Bug#1105568: fixed in r-cran-gdtools 0.6.0-1\nhas caused the Debian Bug report #1105568,\nregarding r-cran-gdtools: FTBFS with make --shuffle=reverse: make: *** [debian/rules:4: binary] Error 25 shuffle=reverse\nto be marked as done.\n\nThis means that you claim that the problem has been dealt with.\nIf this is not the case it is now your responsibility to reopen the\nBug report if necessary, and/or fix the problem forthwith.\n\n(NB: If you are a system administrator and have no idea what this\nmessage is talking about, this may indicate a serious mail system\nmisconfiguration somewhere. Please contact owner at bugs.debian.org\nimmediately.)\n\n\n-- \n1105568: https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1105568\nDebian Bug Tracking System\nContact owner at bugs.debian.org with problems\n-------------- next part --------------\nAn embedded message was scrubbed...\nFrom: Lucas Nussbaum <lucas at debian.org>\nSubject: r-cran-gdtools: FTBFS with make --shuffle=reverse: make: *** [debian/rules:4: binary] Error 25 shuffle=reverse\nDate: Tue, 13 May 2025 21:13:51 +0200\nSize: 4874\nURL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261212/d5545f11/attachment.eml>\n-------------- next part --------------\nAn embedded message was scrubbed...\nFrom: Debian FTP Masters <ftpmaster at ftp-master.debian.org>\nSubject: Bug#1105568: fixed in r-cran-gdtools 0.6.0-1\nDate: Sat, 12 Dec 2026 07:05:55 +0000\nSize: 7093\nURL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261212/d5545f11/attachment-0001.eml>",
+      "body_snippet": "Your message dated Sat, 12 Dec 2026 07:05:55 +0000\nwith message-id <179705915545.1735264.6336446129999396679 at fasolo.debian.org>\nand subject line Bug#1105568: fixed in r-cran-gdtools 0.6.0-1\nhas cau",
+      "thread_id": "thread-03980369dce3",
+      "thread_depth": 0,
+      "month": "2026-12"
     }
   ],
   "threads": [
@@ -4061,6 +4179,83 @@
       "started": "2026-12-11T11:15:03Z",
       "last_reply": "2026-12-11T11:15:03Z",
       "root_message_id": "msg-9e285e0544c6"
+    },
+    {
+      "id": "thread-ae7494d1f150",
+      "subject": "[R-pkg-team] Processing of r-cran-filelock_1.0.3-3_source.changes",
+      "message_count": 1,
+      "participants": [
+        "Debian FTP Masters"
+      ],
+      "started": "2026-12-11T16:33:02Z",
+      "last_reply": "2026-12-11T16:33:02Z",
+      "root_message_id": "msg-ae7494d1f150"
+    },
+    {
+      "id": "thread-b2d9ea4b0596",
+      "subject": "[R-pkg-team] r-cran-filelock_1.0.3-3_source.changes ACCEPTED into unstable",
+      "message_count": 1,
+      "participants": [
+        "Debian FTP Masters"
+      ],
+      "started": "2026-12-11T16:35:19Z",
+      "last_reply": "2026-12-11T16:35:19Z",
+      "root_message_id": "msg-b2d9ea4b0596"
+    },
+    {
+      "id": "thread-7ee0dde1d1df",
+      "subject": "[R-pkg-team] Bug#1105658: marked as done (r-cran-filelock: FTBFS with make --shuffle=reverse: make: *** [debian/rules:4: binary] Error 25 shuffle=reverse)",
+      "message_count": 1,
+      "participants": [
+        "Debian Bug Tracking System"
+      ],
+      "started": "2026-12-11T16:37:02Z",
+      "last_reply": "2026-12-11T16:37:02Z",
+      "root_message_id": "msg-7ee0dde1d1df"
+    },
+    {
+      "id": "thread-20e3946b9824",
+      "subject": "[R-pkg-team] dh-r-data_20261210_amd64.changes ACCEPTED into unstable",
+      "message_count": 1,
+      "participants": [
+        "Debian FTP Masters"
+      ],
+      "started": "2026-12-12T04:00:19Z",
+      "last_reply": "2026-12-12T04:00:19Z",
+      "root_message_id": "msg-20e3946b9824"
+    },
+    {
+      "id": "thread-984068ff04bb",
+      "subject": "[R-pkg-team] Processing of r-cran-gdtools_0.6.0-1_source.changes",
+      "message_count": 1,
+      "participants": [
+        "Debian FTP Masters"
+      ],
+      "started": "2026-12-12T07:02:42Z",
+      "last_reply": "2026-12-12T07:02:42Z",
+      "root_message_id": "msg-984068ff04bb"
+    },
+    {
+      "id": "thread-62b40817b284",
+      "subject": "[R-pkg-team] r-cran-gdtools_0.6.0-1_source.changes ACCEPTED into unstable",
+      "message_count": 1,
+      "participants": [
+        "Debian FTP Masters"
+      ],
+      "started": "2026-12-12T07:05:55Z",
+      "last_reply": "2026-12-12T07:05:55Z",
+      "root_message_id": "msg-62b40817b284"
+    },
+    {
+      "id": "thread-03980369dce3",
+      "subject": "[R-pkg-team] Bug#1105568: marked as done (r-cran-gdtools: FTBFS with make --shuffle=reverse: make: *** [debian/rules:4: binary] Error 25 shuffle=reverse)",
+      "message_count": 1,
+      "participants": [
+        "Debian Bug Tracking System"
+      ],
+      "started": "2026-12-12T07:07:01Z",
+      "last_reply": "2026-12-12T07:07:01Z",
+      "root_message_id": "msg-03980369dce3"
     }
   ]
 }
