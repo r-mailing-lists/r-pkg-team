@@ -7665,3 +7665,3121 @@ Greetings,
 	Your Debian queue daemon (running on host usper.debian.org)
 
 
+From ftpmaster at ftp-master.debian.org  Mon Dec 14 15:53:58 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Mon, 14 Dec 2026 15:53:58 +0000
+Subject: [R-pkg-team] r-cran-gfonts_0.2.1-3_source.changes ACCEPTED into
+ unstable
+Message-ID: <179726363852.69048.8581268333283165173@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Mon, 14 Dec 2026 16:22:26 +0100
+Source: r-cran-gfonts
+Architecture: source
+Version: 0.2.1-3
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-cran-gfonts (0.2.1-3) unstable; urgency=medium
+ .
+   * Disable i386 build in debian/salsa-ci.yml (routine-update)
+   * Prevent autopkgtest on 32-bit and s390x architectures where test
+     dependencies are unavailable (routine-update)
+Checksums-Sha1:
+ f8e3e71aaac35f6e8f9b1e813b323e209d00686f 2271 r-cran-gfonts_0.2.1-3.dsc
+ 1b424c27c635124d3cb6ad4c891f77634a154065 6624 r-cran-gfonts_0.2.1-3.debian.tar.xz
+ 1bc70c4ca9c9218f90da62567cb4c6ba87bcd89d 13144 r-cran-gfonts_0.2.1-3_amd64.buildinfo
+Checksums-Sha256:
+ 71f3b6dfbef4d109c46e6da712b5d63f78f529b2fb6c74d69d826f7900e2cc47 2271 r-cran-gfonts_0.2.1-3.dsc
+ 402f3773bda3e7a66099dcf2742ad25f36779e0cfc7067d341993b7579d7b067 6624 r-cran-gfonts_0.2.1-3.debian.tar.xz
+ 628d5dd6d7fd8627d5f48d44829ee40caecb24d0de35ba4ef14d663250f34fab 13144 r-cran-gfonts_0.2.1-3_amd64.buildinfo
+Files:
+ 9804b9ccf6a9cb562a17cdd85ec26f8e 2271 gnu-r optional r-cran-gfonts_0.2.1-3.dsc
+ 30b3a211d32a9effbbfdd5e3b03df313 6624 gnu-r optional r-cran-gfonts_0.2.1-3.debian.tar.xz
+ d48cab720240376cf78b09464be17c89 13144 gnu-r optional r-cran-gfonts_0.2.1-3_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmsgCqcRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtExag//a+3/RgFYb5SHqTTwwSIBxjKrDY1QODCC
+K41k8xZhQKWI1yWmt3boKq9QUXq1S4tHpO1grr+SnnTgccLwnzKT9ztDJDVDDXZo
+y8o15OV4ppHxQqGFCFL6ZPeMqAbaAHqFqnbfOa/J6CftpjNqdpkhKR4J6yDjnvaV
+1M7Fe2W7nYXXNdAGozs3i1g/Z/qDexM4Y7uDDl68F+aW/hPsYdQ92uz5q/gMmBND
+pgmpBZ8TZHCFpgIzqy9K54QHjjupTb1uPaIkAKgn6ekcQC2rbRXZTsluwdHwNFFc
+ihO1UmJBqtgsQOCKTxOJCXh7UYzzzyNohBxmZq9QUYGj0ZWK0MwvuDnHHXAkeNqJ
+YidDhqKLwi/eV+CME9WkDT4OTDgTHu26JrFerJDAE++fdwhbeRObjodb7qVzjKvC
+qJmrT3DkbrLKCJ4pWLO5fC1tgDEOl297VJFMPjQZREmHUTlqD1rVv6xYmyLqTgAn
+jAVyP7h7gEOCC5bod20SyQF7wze7FvfqcplzYiPkTIrwI0BwNF6OJKcfkFCQmg6V
+tUORTOaOHtJuo0rPrsib4ZRnon+x42LcV+hHcJ3fHYsX2odC79TTpkTi5FfJ4q+B
++SPhHS2lSIwyWrsF8CbmDXlSK1aq39+ap1yB+K63nsqPv3diGEER3x+KflYCcxsB
+jjnorukYdXM=
+=OFrA
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261214/42356b37/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Mon Dec 14 16:26:04 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Mon, 14 Dec 2026 16:26:04 +0000
+Subject: [R-pkg-team] Processing of r-cran-maxlik_1.6-10-2_source.changes
+Message-ID: <3690e8082925a0b49775dd872a92afc4@usper.debian.org>
+
+r-cran-maxlik_1.6-10-2_source.changes uploaded successfully to localhost
+along with the files:
+  r-cran-maxlik_1.6-10-2.dsc
+  r-cran-maxlik_1.6-10-2.debian.tar.xz
+  r-cran-maxlik_1.6-10-2_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Mon Dec 14 16:36:51 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Mon, 14 Dec 2026 16:36:51 +0000
+Subject: [R-pkg-team] r-cran-maxlik_1.6-10-2_source.changes ACCEPTED into
+ unstable
+Message-ID: <179726621119.99819.11285518361973358726@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Mon, 14 Dec 2026 17:10:25 +0100
+Source: r-cran-maxlik
+Architecture: source
+Version: 1.6-10-2
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-cran-maxlik (1.6-10-2) unstable; urgency=medium
+ .
+   * Fix autopkgtest: only compare tests that ship a .Rout.save reference
+     file (upstream 1.6-10 added tests/libs.R without one) and report diff
+     failures correctly.
+Checksums-Sha1:
+ 311e7e1b41431fe9303b4fbf0c9a7287cb65a7d4 2249 r-cran-maxlik_1.6-10-2.dsc
+ 9328fc810bbca3dd445d108373bf84bfeb00c866 4012 r-cran-maxlik_1.6-10-2.debian.tar.xz
+ 47670449a58acd4cb062793b091484e97f3e35d4 11394 r-cran-maxlik_1.6-10-2_amd64.buildinfo
+Checksums-Sha256:
+ 7231813e67692fa8eca14eb9b47367046bae8d58921b6bf37bc77f71feb92f0c 2249 r-cran-maxlik_1.6-10-2.dsc
+ 785bed5fafe6ff4200d29016c6739aa7daa88d553ffe7477e6eb3112d09e71ff 4012 r-cran-maxlik_1.6-10-2.debian.tar.xz
+ c9ab32c48952d3fd89ed8e9ca41065cd3579e3eff2a60aefda241f90e2ccada1 11394 r-cran-maxlik_1.6-10-2_amd64.buildinfo
+Files:
+ b5041fd4aa9711bb42e46a377c3d4135 2249 gnu-r optional r-cran-maxlik_1.6-10-2.dsc
+ 67ee4870a564c71e9fd4a675c7be8a6f 4012 gnu-r optional r-cran-maxlik_1.6-10-2.debian.tar.xz
+ 9d574bfe36c764d551b13a5d7caa5378 11394 gnu-r optional r-cran-maxlik_1.6-10-2_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmsgFYQRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtHVZw/+Ij5DT4cWIZMko2hl9QRBx9x6qfqb3fq3
+KSXn8fkhisjD/9GoPGXTTbKvEFstULQIjsRz+DqLHqVfDMhIe8tTCggKZKwMy1M4
+wOcgp+Lu4o7uUXMVxoNPb45ZVOlk9Ob/AXPEp/G7Be727d1JCHa+yqH0A7LgKIog
+KjRVeS4GA+LHePl5IANRQ5ChJUzExcvAwhGlxJEbjdt604kjPmqEdvA0srjudttr
++sSsct9zScSo7dO/MMEnLoNPMWp3xgUiZQmmltOrmWTKTxFEOC87mw7pV4sp2FSv
+EIfr+zKOu6VOYDQ2CoYOF5k3ItI76oHqpB40tfimFsDWNlJflPPHbzOTvKqyoyyV
+zm7B91NjPXtRerjOvKPkmKJ4PDdo9St5o8G3IpSb6l7dxIO8eFaSblvik3zjBm3V
+pALVL8CBvb3IJDuLnkBOu4BgYiTQPkYW8tgAwg2xPd4c199fPI1EDJeCBiIOpbLR
+w/0WxI7oDgPy4sY8KtF+55F0/P4NwHCLbJIMG2dwD27rQifNJlybKaYc1pIBqgzV
+ueR2sNbUaX4rN1M4gRYbvFP+ctJ4STUk+lcrB641KFy9RKgodoQ1eZ4LY5ylNLM9
+6lvaHhEY/ChoIc8eKBAGOEiQaFaYs7Q0wTuK231KGe8v60teJkRQ2nu+1noD6okN
+cv88jJ2+f1c=
+=yoNK
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261214/6cc3257d/attachment-0001.sig>
+
+From ftpmaster at ftp-master.debian.org  Mon Dec 14 16:46:52 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Mon, 14 Dec 2026 16:46:52 +0000
+Subject: [R-pkg-team] Processing of r-bioc-affxparser_1.86.0-1_source.changes
+Message-ID: <5b20006d0f9db054cc21c3a119a5881f@usper.debian.org>
+
+r-bioc-affxparser_1.86.0-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-affxparser_1.86.0-1.dsc
+  r-bioc-affxparser_1.86.0.orig.tar.gz
+  r-bioc-affxparser_1.86.0-1.debian.tar.xz
+  r-bioc-affxparser_1.86.0-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Mon Dec 14 16:46:53 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Mon, 14 Dec 2026 16:46:53 +0000
+Subject: [R-pkg-team] Processing of
+ r-bioc-aroma.light_3.44.0-1_source.changes
+Message-ID: <a2e8ebf898621a4877aab1a10f4fb4eb@usper.debian.org>
+
+r-bioc-aroma.light_3.44.0-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-aroma.light_3.44.0-1.dsc
+  r-bioc-aroma.light_3.44.0.orig.tar.gz
+  r-bioc-aroma.light_3.44.0-1.debian.tar.xz
+  r-bioc-aroma.light_3.44.0-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Mon Dec 14 17:01:56 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Mon, 14 Dec 2026 17:01:56 +0000
+Subject: [R-pkg-team] Processing of r-cran-memuse_4.2-3-2_source.changes
+Message-ID: <7eb644a12b4ed77179a76a32c7ab11a8@usper.debian.org>
+
+r-cran-memuse_4.2-3-2_source.changes uploaded successfully to localhost
+along with the files:
+  r-cran-memuse_4.2-3-2.dsc
+  r-cran-memuse_4.2-3-2.debian.tar.xz
+  r-cran-memuse_4.2-3-2_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Mon Dec 14 17:23:23 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Mon, 14 Dec 2026 17:23:23 +0000
+Subject: [R-pkg-team] r-bioc-affxparser_1.86.0-1_source.changes ACCEPTED
+ into unstable
+Message-ID: <179726900372.121488.155723982980386976@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Mon, 14 Dec 2026 17:32:58 +0100
+Source: r-bioc-affxparser
+Architecture: source
+Version: 1.86.0-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-affxparser (1.86.0-1) unstable; urgency=medium
+ .
+   * Team upload.
+   * New upstream version
+   * Add missings to d/copyright, add lrc.config
+   * d/rules: Use execute_after_dh_auto_install
+Checksums-Sha1:
+ 5aea0ab53081f1306f220df0bdf15a464f2facce 2130 r-bioc-affxparser_1.86.0-1.dsc
+ 63aa8072bac457d536e56d4265471282d9d9c6fc 801613 r-bioc-affxparser_1.86.0.orig.tar.gz
+ 88e7a419c8a30bc963c2ead62364a8616e073931 3304 r-bioc-affxparser_1.86.0-1.debian.tar.xz
+ 14a8c4b736430ce9a778e026f1b70a8c2db81a3a 11582 r-bioc-affxparser_1.86.0-1_amd64.buildinfo
+Checksums-Sha256:
+ 5a4bb8ce2ec40a21ee790a40947636729b45c989699c3ce92ab40fc84ca6a876 2130 r-bioc-affxparser_1.86.0-1.dsc
+ 7d3e53b1d2fb93c24ea3e9824e5066e5e0491b5921882f30e7b0d499e4e68775 801613 r-bioc-affxparser_1.86.0.orig.tar.gz
+ de9c9b878954838c45d26f3e5b6a7687282eba1f71c79533547e0ed9a40eae98 3304 r-bioc-affxparser_1.86.0-1.debian.tar.xz
+ 65747540c3a99031fe7197a88b51c1cd1cf9c943e1966d24b41efb8fe3551235 11582 r-bioc-affxparser_1.86.0-1_amd64.buildinfo
+Files:
+ 059ce166cc7148d2bb451f795abaeaf1 2130 gnu-r optional r-bioc-affxparser_1.86.0-1.dsc
+ b404ec43577f6f66273fe648c998018c 801613 gnu-r optional r-bioc-affxparser_1.86.0.orig.tar.gz
+ 99eff6d3e0e32cb4538ee6b1aff9a7f8 3304 gnu-r optional r-bioc-affxparser_1.86.0-1.debian.tar.xz
+ 0232339592daa281a946d839ca169474 11582 gnu-r optional r-bioc-affxparser_1.86.0-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmsgG4ARHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtEcDg//ZrCPBD1dQ6ZMJpa1bSJe4cLuGnxBhXIW
+biwKLzt3xGF9+E6W0i/HFyxPJunSgH+7KD4IbqIzYRh0xw7sD4bt9pY6sYtmajgb
+iKt6/ZEXN2dT4cEaFXbNa+xRuVEo+Pb4qtqextUFaha/S5472VS0vd3bR8B6sS97
+80puYqIqGdTvpb2eK9ghp8wEHY9b5JFLzDiU0TUzBf1Q04BunJQI3Hb00Bb9MURY
+BUE5SEkv9nKFsfNeH3bVet0zFI18YmZB8yK7ljOCMor/95oebJsKQ1Ti+6SAtbm1
+pkKno6HBK0EZETba/au0t9BjIjLGfClU2enUFlGXhqtyIAOZY3MXtbxt1nzSLBgH
+FAwr2Pl74rDrQgWr4L47Gk2BxVSl8C56scsWJP3yXxRtO5k23Wn+Aetc/Cdg49AV
+nQ+WpdRerR0GthjrkCD0iSEY+7WUhWNxC/9qBlqJnl3qHN62F6H4/dLgnBE94ui5
+05l/rrZZF1kay3OfUjF/tPTy9ILxNFaO4SW3+7VD8oIVucj23GMYS7G8UgkISKA4
+LgkeNgn+A0QYaOX4o7HrHKod3e4KormdkaYnLeJMMDlhkI0/v3GuoBC/a+n+KK8K
+0yn4xV2Mwvzu6MeWO1tA3h4n0ma77UFRMu5SPnd1cwjW7uZfA2UtnqOQr9dNSnQ3
+WMMtIYNxNvE=
+=RXZ7
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261214/474e9303/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Mon Dec 14 17:23:30 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Mon, 14 Dec 2026 17:23:30 +0000
+Subject: [R-pkg-team] r-bioc-aroma.light_3.44.0-1_source.changes ACCEPTED
+ into unstable
+Message-ID: <179726901011.121488.5040656445770049432@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Mon, 14 Dec 2026 17:31:46 +0100
+Source: r-bioc-aroma.light
+Architecture: source
+Version: 3.44.0-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-aroma.light (3.44.0-1) unstable; urgency=medium
+ .
+   * Use uscan v5 $template template. (routine-update)
+   * New upstream version
+   * Disable i386 build in debian/salsa-ci.yml (routine-update)
+   * Drop 'Rules-Requires-Root: no' from d/control (routine-update)
+   * Add d/lrc.config
+Checksums-Sha1:
+ 1cb340f96df60fde435e4b46bda96a45fedef8d9 2207 r-bioc-aroma.light_3.44.0-1.dsc
+ c0a3919ae5683aba148fbcf3a1afb88820fbb69f 388382 r-bioc-aroma.light_3.44.0.orig.tar.gz
+ 8974ffb57ee4ac33a92cfb22b3cea05455ce0ed2 6564 r-bioc-aroma.light_3.44.0-1.debian.tar.xz
+ 44b47d7ae1d33b79c5bdad2936da70972046f8df 11383 r-bioc-aroma.light_3.44.0-1_amd64.buildinfo
+Checksums-Sha256:
+ 5075333bbc8bc6ae9ae1acf394f01433c40690e438966fd9c498cc720e4150c7 2207 r-bioc-aroma.light_3.44.0-1.dsc
+ 5e432716679f394af08227d18fe229f526291e0b36214a087a79ab042747d65f 388382 r-bioc-aroma.light_3.44.0.orig.tar.gz
+ ed9f40729800e4ef2cbb156d468a8ef184fce21ba8db760847f9378a3e3a7314 6564 r-bioc-aroma.light_3.44.0-1.debian.tar.xz
+ ac4e142a5a68bf97c766057d8f987f00af2edf9a9249af0fc9d92cef8f397ce5 11383 r-bioc-aroma.light_3.44.0-1_amd64.buildinfo
+Files:
+ f5b24e12359f626fdaeeb47785c56f65 2207 gnu-r optional r-bioc-aroma.light_3.44.0-1.dsc
+ ad9a06e006cf2f15cbbf16e6b98c3bc3 388382 gnu-r optional r-bioc-aroma.light_3.44.0.orig.tar.gz
+ 43f48102d482e733fdb781d4323ea62b 6564 gnu-r optional r-bioc-aroma.light_3.44.0-1.debian.tar.xz
+ 704d73d23bbb53f6acc331c24a3e7b4f 11383 gnu-r optional r-bioc-aroma.light_3.44.0-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmsgG3YRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtFuRA/+M1NQ5GfIkPE/157gsrdhWxhetom2nbw3
+jqqfyVfq2HGprG61PwFDMECqcDLLzWRK+yPaAUiNzVRCA6iZTzHGMuOZD4iUN4uX
+AK96fOUHegVCEjqe7MLXuNKvJyWLDIEK8T0wOBxyjoUMaWs9omaxU4gVtBbQunHe
+L5O/5pCKkqcXK/+n6Napx3atph5Qrg1fxpv7rwb0cRVKP8sdrOForjHR86V8ydGr
+CHoILRVQgr9hon/GexRSZNjHjzH75dOLftzV4fSu28JG1IhvUjFenxl3OPlXzcNa
+n5SK8g/ib+9Z9o4MMVVovGyp31TxzkQlCa41TLwYLd33NE8fjapKj/sLVjQLMK+l
+BWIQyrbcWrX4OS/q8D8c95lyzJ8cfTbOobMuOcLobRBoruPSbaw8DmXZoinaaNAo
+i4EI7YrDoT643QuLqcwebO8UWJ7t2RVgjqKPymYUYn8CNCNvnp0EH5YhKWoGnam6
+yZg53N00PCrSPurFT0r1w/Sy50DwU20IiU/RRfJkVcL5JpsGg3rBHtn81N+JARuP
+TamLy6win9C+zCanEkHRQ5+qqUqdT/Ty/RnnLhG1SdzhY7toycEGeI9I4g5cXtiw
+2if6+tW8ZIAyOj6g+Mn6HuRdLdJ/XXJGsqZVWL2laFhzGwU7bZJe1M2bDJXHweAb
+jBV9zzmgjR8=
+=GGIr
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261214/57256cf0/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Mon Dec 14 17:23:37 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Mon, 14 Dec 2026 17:23:37 +0000
+Subject: [R-pkg-team] r-cran-memuse_4.2-3-2_source.changes ACCEPTED into
+ unstable
+Message-ID: <179726901794.121488.8893255455388094103@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Mon, 14 Dec 2026 17:49:10 +0100
+Source: r-cran-memuse
+Architecture: source
+Version: 4.2-3-2
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-cran-memuse (4.2-3-2) unstable; urgency=medium
+ .
+   * Team upload.
+   * Add patch to let the sysinfo test pass on architectures where the C
+     library does not report cache sizes through sysconf() (arm64, loong64).
+   * Disable i386 build in debian/salsa-ci.yml (routine-update)
+   * Add d/lrc.config
+Checksums-Sha1:
+ b770e61ec0842159403707aea219266ac67e5cd0 2086 r-cran-memuse_4.2-3-2.dsc
+ b505956998f6714d33cd23da3b6332a24670ffb3 9988 r-cran-memuse_4.2-3-2.debian.tar.xz
+ 7616b6806f6964e442a8fcbb48bcf26ba56842c0 11513 r-cran-memuse_4.2-3-2_amd64.buildinfo
+Checksums-Sha256:
+ 10f862ab440f07b6356b2fc8221631065f58c1270518f88bd5120a82a2cbf602 2086 r-cran-memuse_4.2-3-2.dsc
+ 302b4bdb97b9f4aa7b657df13b0f95c162816157dffcb6f99a59277822d91519 9988 r-cran-memuse_4.2-3-2.debian.tar.xz
+ 00ee5f9257d49615367673a3fb91a8a9f4000ab62af7ed4d1bcb5d817023b2f4 11513 r-cran-memuse_4.2-3-2_amd64.buildinfo
+Files:
+ 04b7d9caa5f5dab90d43fa1103406ed1 2086 gnu-r optional r-cran-memuse_4.2-3-2.dsc
+ 25ed35d43b5e07ea60cb1d91166f5714 9988 gnu-r optional r-cran-memuse_4.2-3-2.debian.tar.xz
+ e950219b89a7395cb327a2304d8fc75e 11513 gnu-r optional r-cran-memuse_4.2-3-2_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmsgHosRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtGL2g/8D8WhKTxazn5+xuVz4+wqObXQxlfpgYUK
+MWjGrDD7yXkg3zLULYzSt2Z3igcGB2hq5dCL3ZnSTDKeG6yj9vp5krHyJkkFMKsj
+z8EqZTjeQpm8TZmrT9qzTUr+7vpPUUs5U5AtwGhaqiNDxVluRRT9opMo9SB8RXXB
+waZyG4i6U1ik9f31YVQ47CSzd5nXIhGqsP6JIc8izRL2KZYNYuXGnOi9UCV6c2bo
+AM1X8widq9FWFlq6Mq38jjNN8NtuB9oZaXZGBlfZyW7Sy1CJKRJTspXJIh2ixnUR
+aA8Hu7mGUPB3VpdT/wS0sYxrDveaUP3MC+L3r80eNDlmoT7bZQn+EeEK4likNzQB
+QPpNKNjWaMQX3m1nFqS2UVimVJxTWWy8JL96XTKEiAytabfWFITOC1fTrUummjxW
+EQjtSB4hX/xCpXSWJiNYbbQNwKgk77b3XfG6GvL6LMxwixAagffGuezKu7ePSrjf
+84y+FVdkHnxsp8v+39bF37FTEID/ipN8nceuqnU6OagUmqn9sJrcPMubc6TX8cil
+9NRlSTu71pehwolFRE9cQQHSXaVfMlPdEk31ttHG8K3xltckXFWQv9EvO33jzCwJ
+F7DWzBvReYqbljR9p267psiSKZ44F6YP26ziRbRaLEgCrV/r2Tui9eT16KuW++eP
+/SYolSjUsqo=
+=+Wvv
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261214/5f5ed58b/attachment-0001.sig>
+
+From ftpmaster at ftp-master.debian.org  Mon Dec 14 17:27:17 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Mon, 14 Dec 2026 17:27:17 +0000
+Subject: [R-pkg-team] Processing of
+ r-bioc-biocbaseutils_1.16.0+dfsg-1_source.changes
+Message-ID: <c46509f46dfb33dec8a0c40f3a04299e@usper.debian.org>
+
+r-bioc-biocbaseutils_1.16.0+dfsg-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-biocbaseutils_1.16.0+dfsg-1.dsc
+  r-bioc-biocbaseutils_1.16.0+dfsg.orig.tar.xz
+  r-bioc-biocbaseutils_1.16.0+dfsg-1.debian.tar.xz
+  r-bioc-biocbaseutils_1.16.0+dfsg-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Mon Dec 14 17:27:17 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Mon, 14 Dec 2026 17:27:17 +0000
+Subject: [R-pkg-team] Processing of
+ r-bioc-biocfilecache_3.4.0+dfsg-1_source.changes
+Message-ID: <4f87a4495de514a9f69685be612531c1@usper.debian.org>
+
+r-bioc-biocfilecache_3.4.0+dfsg-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-biocfilecache_3.4.0+dfsg-1.dsc
+  r-bioc-biocfilecache_3.4.0+dfsg.orig.tar.xz
+  r-bioc-biocfilecache_3.4.0+dfsg-1.debian.tar.xz
+  r-bioc-biocfilecache_3.4.0+dfsg-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From bage at debian.org  Mon Dec 14 17:34:28 2026
+From: bage at debian.org (Bastian Germann)
+Date: Mon, 14 Dec 2026 18:34:28 +0100
+Subject: [R-pkg-team] Bug#1155711: r-cran-nanonext: FTBFS with experimental
+ nng v2
+References: <179590800724.16692.977114090254810704.reportbug@duagon-BXN3S64.localdomain>
+Message-ID: <ayAopLQdjvDtZtHI@duagon-BXN3S64.localdomain>
+
+Control: retitle -1 r-cran-nanonext: FTBFS with nng v2
+Control: severity -1 serious
+
+This is now affecting sid.
+
+
+From owner at bugs.debian.org  Mon Dec 14 17:35:03 2026
+From: owner at bugs.debian.org (Debian Bug Tracking System)
+Date: Mon, 14 Dec 2026 17:35:03 +0000
+Subject: [R-pkg-team] Processed: r-cran-nanonext: FTBFS with experimental
+ nng v2
+References: <ayAopLQdjvDtZtHI@duagon-BXN3S64.localdomain>
+ <179590800724.16692.977114090254810704.reportbug@duagon-BXN3S64.localdomain>
+Message-ID: <handler.s.B1155711.17972696704118117.transcript@bugs.debian.org>
+
+Processing control commands:
+
+> retitle -1 r-cran-nanonext: FTBFS with nng v2
+Bug #1155711 [src:r-cran-nanonext] r-cran-nanonext: FTBFS with experimental nng v2
+Changed Bug title to 'r-cran-nanonext: FTBFS with nng v2' from 'r-cran-nanonext: FTBFS with experimental nng v2'.
+> severity -1 serious
+Bug #1155711 [src:r-cran-nanonext] r-cran-nanonext: FTBFS with nng v2
+Severity set to 'serious' from 'wishlist'
+
+-- 
+1155711: https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1155711
+Debian Bug Tracking System
+Contact owner at bugs.debian.org with problems
+
+
+From ftpmaster at ftp-master.debian.org  Mon Dec 14 17:38:50 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Mon, 14 Dec 2026 17:38:50 +0000
+Subject: [R-pkg-team] r-bioc-biocbaseutils_1.16.0+dfsg-1_source.changes
+ ACCEPTED into unstable
+Message-ID: <179726993008.133593.6277082245771919284@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Mon, 14 Dec 2026 18:04:26 +0100
+Source: r-bioc-biocbaseutils
+Architecture: source
+Version: 1.16.0+dfsg-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-biocbaseutils (1.16.0+dfsg-1) unstable; urgency=medium
+ .
+   * New upstream version
+Checksums-Sha1:
+ 26360b33e9c89d8e8f32740cf6679f745d98be0b 2194 r-bioc-biocbaseutils_1.16.0+dfsg-1.dsc
+ 0e6f8fcee89dc2d9ef7ae2af1312b2a4484f7795 10264 r-bioc-biocbaseutils_1.16.0+dfsg.orig.tar.xz
+ c121bbdc3041d1b4f1a40f07cf07aa49d127dc69 5244 r-bioc-biocbaseutils_1.16.0+dfsg-1.debian.tar.xz
+ fe6625fb7fa2300ac6c1c17c875473d6f6d22d1c 11412 r-bioc-biocbaseutils_1.16.0+dfsg-1_amd64.buildinfo
+Checksums-Sha256:
+ db343b62455fecf9f84a014a887dda65ed7d7c9c83c08043411dbfdbfb279f8e 2194 r-bioc-biocbaseutils_1.16.0+dfsg-1.dsc
+ 77162374c296f468916e40e195e3c55dcc1ed9cd9559eb296427e7679c4b738a 10264 r-bioc-biocbaseutils_1.16.0+dfsg.orig.tar.xz
+ 766436e8f1ac28f437e9d61e42687dc1f8969fb95cf65a07ae311aac36705c41 5244 r-bioc-biocbaseutils_1.16.0+dfsg-1.debian.tar.xz
+ d536a54fcbc90fa1a0fa35e645c8287ccc9f393e08bdca918f9f6e95f3756c20 11412 r-bioc-biocbaseutils_1.16.0+dfsg-1_amd64.buildinfo
+Files:
+ 2e3f183356d93ee416ab8695466c793b 2194 gnu-r optional r-bioc-biocbaseutils_1.16.0+dfsg-1.dsc
+ 5395cf0ef92411eff2c8f6c2909bdbe2 10264 gnu-r optional r-bioc-biocbaseutils_1.16.0+dfsg.orig.tar.xz
+ 05c655c17acf9e2cd3a44a9e80ba3d9d 5244 gnu-r optional r-bioc-biocbaseutils_1.16.0+dfsg-1.debian.tar.xz
+ 50be19847df5dda962f6da33f5452723 11412 gnu-r optional r-bioc-biocbaseutils_1.16.0+dfsg-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmsgJGcRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtHVShAAi0Fst+r6DSMm3IoqTr0gzMilauDyvuPp
+HwEkD2w7iXMgBCJumsJmYR4K2o7OCV/IuuyzyTj4cyyJK+noGmZ0gPBCZ7Dsly8W
+vjdBsBUoRaMHKy/6G1ZVC72aK065gzRE14LqTxschWBujCHUOdRBZUiTnFfMG5FG
+88tDAxLBwbdAD+TC4BVoe5WFzWBgsYSC9m9GUn7iBuUu2GPH7QM5GQcTKmxs9BOH
+sZw4w5p3Q/mVObwsQyEa1qMHvh3lLlhzAKinBInHKLhRuxJ99BxVa9khc57egbne
+yfnL5z4GFNRVYHufyFuDp9tBsgb8rd2HcM/sEd0eVsGrOOGooGcdFkBPPMCZLOFw
+gonQwcmaSe1It9WSjRn11eptx7JlGC3ybGvHd86XFO3pInysC+fUYWzdRpETp1ed
+KSkJJSaUkZcmhd07RiK29dYv201rUywCB32lWJJw+DCbQU2up/eXD81IF/OUicwU
+Dn94DSB4nX5DRiwQbke2CZ2UdoY4CREeWJH7wIwqBJckHOkCQFH6ii/e+rgDpziI
+ytsO2WYf5r7UalG89syZ/TaDRDllZhbe5jZvA0waeyi8tvr96YCLbCn4bwvL7j1x
+ef/Bw0YCyhBWFI6x4ObUfpK/7DG8OzCoDOJbXf0o9M6oReBQwzi8z+68lZrpio53
+vmqim/LBdYA=
+=1ayd
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261214/4742a817/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Mon Dec 14 17:38:56 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Mon, 14 Dec 2026 17:38:56 +0000
+Subject: [R-pkg-team] r-bioc-biocfilecache_3.4.0+dfsg-1_source.changes
+ ACCEPTED into unstable
+Message-ID: <179726993642.133593.8053485137237721651@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Mon, 14 Dec 2026 18:05:02 +0100
+Source: r-bioc-biocfilecache
+Architecture: source
+Version: 3.4.0+dfsg-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-biocfilecache (3.4.0+dfsg-1) unstable; urgency=medium
+ .
+   * New upstream version
+   * Disable i386 build in debian/salsa-ci.yml (routine-update)
+Checksums-Sha1:
+ 0a2ba9890534f6101f7c0f097b3e58ef898a8793 2288 r-bioc-biocfilecache_3.4.0+dfsg-1.dsc
+ e90a28c1e4b5344cbdacf3897016ae13687c9b63 45404 r-bioc-biocfilecache_3.4.0+dfsg.orig.tar.xz
+ fbb749c635b13b37daec2f19126d0c0ebec3eae9 6736 r-bioc-biocfilecache_3.4.0+dfsg-1.debian.tar.xz
+ 4be00e15c57c98204cf9f84bd213a3c349120fb0 12423 r-bioc-biocfilecache_3.4.0+dfsg-1_amd64.buildinfo
+Checksums-Sha256:
+ edbd4845a8842c3d926c491d3448e86b2faa7d535ef6a57fb5cc0c37e5b3bc54 2288 r-bioc-biocfilecache_3.4.0+dfsg-1.dsc
+ 36246302dacd953e53cd4633aeee3c026c6863d00f0db4c92600dff31a2c1848 45404 r-bioc-biocfilecache_3.4.0+dfsg.orig.tar.xz
+ 787f46b6890ede4beb3ba70d5eeee34563869b885271e9897fbc21806b4dd7c9 6736 r-bioc-biocfilecache_3.4.0+dfsg-1.debian.tar.xz
+ 7aeb0088d109f651cb4173c3c3c702defac5f3e617a366c0104f4c3d8423a7ac 12423 r-bioc-biocfilecache_3.4.0+dfsg-1_amd64.buildinfo
+Files:
+ 203d5878cfd85a64610c929dfb3f2dab 2288 gnu-r optional r-bioc-biocfilecache_3.4.0+dfsg-1.dsc
+ 7c26b351e2b0591d4a9bf7395288e836 45404 gnu-r optional r-bioc-biocfilecache_3.4.0+dfsg.orig.tar.xz
+ 32d1ff372b4ec143407cff5864d93d58 6736 gnu-r optional r-bioc-biocfilecache_3.4.0+dfsg-1.debian.tar.xz
+ 2a91c9f8e2c6d04acf310340473db492 12423 gnu-r optional r-bioc-biocfilecache_3.4.0+dfsg-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmsgJIYRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtGoMRAAl77fF6lDctxsQi+Mzt94duaDGOXQkfOb
+BbIEszGKpzvcGkg80GWFsdaqeuMtXJBQts1SisC0pZ6K2xV5f4x9geCAGbOA2t7A
+sJ6LrkzKupyppY1ED9DGuDyCzEugibgY0TPv+ckG+ak5Icce+jbOniub3p4wpzx0
+idkHw0XWQ9JAWjrH3jWya9J7lZbeOl8agNqPQcLYcBivyNgTxTqOUqskZa6dQ2EK
+IRclffAgDCAOwhHRE3qygv3ZDbTwGBrcqNdNKhPMweY+9ru3z0INc7i67/cpVb0u
+VZSENnt6Z3v5xLLQj8hs0fyk0I9aWrUIHXXhL6U6TtoPS4rqgZFgzTp/+Kx7TSw8
+k5XO9RK7QgSOcI/VJ5DrIlX/stdn1dPSgmMGefp4i4TmUMaJJECZ/hwBsLGv4nWg
+BhR3HYWoSh2okCh3fRfODM5iftNw5E/aP9Xhf69lwCfUbn9PS93O+9lAs7DUrH7I
+gyCW3Z6/cBwZ5kNU/YdQ+yIbqsTGEzEoxMSsuKT0U5YhObec0AgidFeqn8gWyWAp
+6C+I5NP4S7D98HmNn9Qr9NyEePuYqBfXwsnJus2wa7LrVQUA/QVB8yYtxm/A8Bl3
+B0XfvWu6zPzrcb5+NMntcJ2FOaO1awPTJCP43lc5kbeXbYtiJQsItGJVwC2V0H10
+xrB4ZHycASQ=
+=ztlZ
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261214/30e4c5b0/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Mon Dec 14 20:15:59 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Mon, 14 Dec 2026 20:15:59 +0000
+Subject: [R-pkg-team] Processing of r-cran-maxlik_1.6-10-3_source.changes
+Message-ID: <8261868f8ca5b155cef1b3963e74b1d6@usper.debian.org>
+
+r-cran-maxlik_1.6-10-3_source.changes uploaded successfully to localhost
+along with the files:
+  r-cran-maxlik_1.6-10-3.dsc
+  r-cran-maxlik_1.6-10-3.debian.tar.xz
+  r-cran-maxlik_1.6-10-3_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Mon Dec 14 20:41:06 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Mon, 14 Dec 2026 20:41:06 +0000
+Subject: [R-pkg-team] r-cran-maxlik_1.6-10-3_source.changes ACCEPTED into
+ unstable
+Message-ID: <179728086670.306318.17073831176760415982@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Mon, 14 Dec 2026 20:53:10 +0100
+Source: r-cran-maxlik
+Architecture: source
+Version: 1.6-10-3
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-cran-maxlik (1.6-10-3) unstable; urgency=medium
+ .
+   * Disable i386 build in debian/salsa-ci.yml (routine-update)
+   * Prevent autopkgtest on 32-bit and s390x architectures where test
+     dependencies are unavailable (routine-update)
+Checksums-Sha1:
+ 0d8f395b97c2668caed1ecaeac3930365e99a49d 2249 r-cran-maxlik_1.6-10-3.dsc
+ a690e29ca5cb81f55ab244bb86f48955ad53ebb5 4116 r-cran-maxlik_1.6-10-3.debian.tar.xz
+ d27f11eccdff85264431239efeb7629fc2691baa 11474 r-cran-maxlik_1.6-10-3_amd64.buildinfo
+Checksums-Sha256:
+ cc430024c34b7a00ca75bd6fc36cfe2700a24cbb4621e16176bf8c37cb43b590 2249 r-cran-maxlik_1.6-10-3.dsc
+ 96ebc1a60b93d2678c808dba8a5fb731f47733d9a76dc0f587ff3b26ad716586 4116 r-cran-maxlik_1.6-10-3.debian.tar.xz
+ 4712897f84889842e1f10cb8c33468c0eb8282a87ba15fe7492765d75d8bd854 11474 r-cran-maxlik_1.6-10-3_amd64.buildinfo
+Files:
+ dc3203fe065d4523c83fd8ae4add31dc 2249 gnu-r optional r-cran-maxlik_1.6-10-3.dsc
+ 15fe0d11c438caa49ad6b7e96bdde5d6 4116 gnu-r optional r-cran-maxlik_1.6-10-3.debian.tar.xz
+ 080524b1c14258cfe84ba50c6820a844 11474 gnu-r optional r-cran-maxlik_1.6-10-3_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmsgSsARHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtHnXQ//TukckbuNQVk4RiQOjBZXJtDn3ZEHTZHF
+vwn/Ns3tKF5VvnnMhm7iRCTDIpDwrIrZds1Qg/j14pcj8gyM2gze2fUUMgQzM3+p
+APxod9F5ueLGK5969QB5CE8ErykWdLMj0EXAuC1MVvi99Qa/ryCiKE2u0kRI2qkg
+jOi82nML2YSTiVDS7SUCYz1w2v3PCwjfm2/N6dP5NGevptr9VGlQpbqwJlqcI6N8
+MJxpfK6yWqyur0b1xFfhw8V+gtY+Sh31pl9b2YY4gsa6RXyDh6JcnChIb4dJhYTo
+VdZWY2BIXkpATghBH1OuoqhXDQBKtb5FXUwPplJkQndlbvWNALq/orSqsrdXciWS
+EiD9wTTq/+lv6KgEPk2EjhK+7TYAvMkehyutc4ztZBYnzyMVB9pPebnCTXW02++s
+Uo8fqTWYdvdJNVKb0/juKoISGA/bbhZfNCB8VqrWxtEeoSJqRm2iaU0asAxAf1Ro
+u6QLbq8d/3z2xqGdbEZbp8JkhKkk1f2xk/MIGzFz4XIqx9I+EF9qfGzb6RLL5qxe
+Mqit44/fMtWtqOIKf4H6hiMKFaf08L/Yahh5y7NhPt9t0UHQdyeg5OG5zi5EjvMI
+hhSG4DMi4F6CybZLWIDVH4hIQ2Q+DVvJizQp1gKGab6R9ittouFDxE11b8n1h7Bm
+guMB/XtYdS0=
+=Y3oR
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261214/475cfb98/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Mon Dec 14 22:17:58 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Mon, 14 Dec 2026 22:17:58 +0000
+Subject: [R-pkg-team] Processing of
+ r-bioc-biocstyle_2.42.0+dfsg-1_source.changes
+Message-ID: <10f68f91d3cdbe826b156770a3b0b7a6@usper.debian.org>
+
+r-bioc-biocstyle_2.42.0+dfsg-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-biocstyle_2.42.0+dfsg-1.dsc
+  r-bioc-biocstyle_2.42.0+dfsg.orig.tar.xz
+  r-bioc-biocstyle_2.42.0+dfsg-1.debian.tar.xz
+  r-bioc-biocstyle_2.42.0+dfsg-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Mon Dec 14 22:19:43 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Mon, 14 Dec 2026 22:19:43 +0000
+Subject: [R-pkg-team] r-bioc-biocstyle_2.42.0+dfsg-1_source.changes ACCEPTED
+ into unstable
+Message-ID: <179728678307.364573.4282525235683029204@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Mon, 14 Dec 2026 22:58:48 +0100
+Source: r-bioc-biocstyle
+Architecture: source
+Version: 2.42.0+dfsg-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-biocstyle (2.42.0+dfsg-1) unstable; urgency=medium
+ .
+   * New upstream version
+   * Disable i386 build in debian/salsa-ci.yml (routine-update)
+   * Restore LaTeX test dependencies in autopkgtest-pkg-r.conf to fix
+     autopkgtest failure ("titlesec.sty not found")
+Checksums-Sha1:
+ e786471bb1ddc3ffe5787031e6d3d6cbe721ed34 2231 r-bioc-biocstyle_2.42.0+dfsg-1.dsc
+ cea04b384187adf9232d6f55c3ec76461b680f80 366604 r-bioc-biocstyle_2.42.0+dfsg.orig.tar.xz
+ 1e451bf9d78d2dad58dc5bffb844d41b0c5bbe33 6012 r-bioc-biocstyle_2.42.0+dfsg-1.debian.tar.xz
+ 69dd11e4fb4e769351405df724c28689ea3ca9b3 13768 r-bioc-biocstyle_2.42.0+dfsg-1_amd64.buildinfo
+Checksums-Sha256:
+ 9a41ac1805cc28005a459aa82bf19dca80e6b263ff703b5501138e1b8a9f1188 2231 r-bioc-biocstyle_2.42.0+dfsg-1.dsc
+ 838f9376448d7153fe4421226f88fe66c2a2a6f0783b6f0898afcc626f66d1d4 366604 r-bioc-biocstyle_2.42.0+dfsg.orig.tar.xz
+ 22c89c025fb25481a7ce57057cc932eab36efd87bd8e2cf2e379707a56d568e6 6012 r-bioc-biocstyle_2.42.0+dfsg-1.debian.tar.xz
+ 8b84132e32deaa6146c8b6ed7ad557ba2103b840400261fe3c4013d1d53cb23e 13768 r-bioc-biocstyle_2.42.0+dfsg-1_amd64.buildinfo
+Files:
+ a9fc891c319417976460d8c4ce91a612 2231 gnu-r optional r-bioc-biocstyle_2.42.0+dfsg-1.dsc
+ 840ce340e6b72e43ab024a1160461660 366604 gnu-r optional r-bioc-biocstyle_2.42.0+dfsg.orig.tar.xz
+ 035be6ddbdc78fdd17092bc2c8792135 6012 gnu-r optional r-bioc-biocstyle_2.42.0+dfsg-1.debian.tar.xz
+ 4e5ae322a3beed96628394a55b41ca8a 13768 gnu-r optional r-bioc-biocstyle_2.42.0+dfsg-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmsgaFcRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtHwMA/7B26zu3VIwLXXcOVXZkQm5fZCQwGlBvkc
+kTFZ5aNv7Ff1kvZZfRr3VOZWTdVLU3yBLkTkkrlm9GTJvqy8TzEgfhpUAtsMKDv9
+njr32WidA9WW9+2cMsIK1xjKPo5mz3jSFdLUr0EShHEA8Rl8E2WWx12NCImj7G4P
+0Ys0TPRuhUt3mAsUpdFKx/NSOymKFRrlmv9UVSJhKuyHa1kVX71XDxdU75PymoAh
+mkRNFuGyiMxZdpPJV8UDH6JA9kRftzumSez6QoY4FAuVp8dtmRSuJGg32MCYc5Fu
+SChjIHCYVh6VPhB+F2nyhR3Ho3UeSmxo8L/1hBI+eEDxKxfmEoY0GRODZiIsXqOl
+y6xHWs4OFfTs2PLsYwLewfuu3IIhiHwjuiMx70ZOKmf2Z732RnbAX3GoFMBxhGVD
+3bm/MMfDLdlm94P7QIcc4I/pQrq5uChM7YWUZe8NKhE3oCdw+GIvAFKaphIHWAey
+HN6y5TfPk7XSxFHli1EmtodjGVu7Zz+ImlsNZnSCF4HJFkiV8NyDjO7D/JhNM/5+
+7qwFhVNB0o3S+Byfo4hkQr9b6DRqETZkZdTzvm+IYND6hgwMM72XyfensuNTnwXJ
+mHSH4OBifcVoMd5mV/aYylDfMxl1iZdUS1mL3MVfs0giLqdHhZSzctPFTqPpkOWf
+3nWNirAHV9w=
+=7cG3
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261214/5fb8e2af/attachment.sig>
+
+From noreply at release.debian.org  Tue Dec 15 04:39:21 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Tue, 15 Dec 2026 04:39:21 +0000
+Subject: [R-pkg-team] r-cran-filelock 1.0.3-3 MIGRATED to testing
+Message-ID: <E1xdKJt-00000007255-0dDp@respighi.debian.org>
+
+FYI: The status of the r-cran-filelock source package
+in Debian's testing distribution has changed.
+
+  Previous version: 1.0.3-2
+  Current version:  1.0.3-3
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From noreply at release.debian.org  Tue Dec 15 04:39:21 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Tue, 15 Dec 2026 04:39:21 +0000
+Subject: [R-pkg-team] r-cran-gdtools 0.6.0-1 MIGRATED to testing
+Message-ID: <E1xdKJt-0000000725A-0oQF@respighi.debian.org>
+
+FYI: The status of the r-cran-gdtools source package
+in Debian's testing distribution has changed.
+
+  Previous version: 0.5.3-1
+  Current version:  0.6.0-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From noreply at release.debian.org  Tue Dec 15 04:39:21 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Tue, 15 Dec 2026 04:39:21 +0000
+Subject: [R-pkg-team] r-cran-dygraphs 1.1.1.6+dfsg2-1 MIGRATED to testing
+Message-ID: <E1xdKJt-0000000724z-0Rxd@respighi.debian.org>
+
+FYI: The status of the r-cran-dygraphs source package
+in Debian's testing distribution has changed.
+
+  Previous version: 1.1.1.6+dfsg-5
+  Current version:  1.1.1.6+dfsg2-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From fbmelvin at ame.edu.lr  Tue Dec 15 05:01:54 2026
+From: fbmelvin at ame.edu.lr (Lotte van de Winactie)
+Date: Tue, 15 Dec 2026 05:01:54 +0000
+Subject: [R-pkg-team] =?utf-8?q?Drie_winnaars_krijgen_elk_=E2=82=AC500_bo?=
+ =?utf-8?q?odschappentegoed?=
+Message-ID: <autogen-java-c79c25e5-e29b-4481-83d7-7f09c2cb8f4b@google.com>
+
+unsub
+
+
+optout
+-------------- next part --------------
+An HTML attachment was scrubbed...
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/7cea3a20/attachment-0001.htm>
+
+From wilmergomez202031548 at cunoc.edu.gt  Tue Dec 15 05:16:57 2026
+From: wilmergomez202031548 at cunoc.edu.gt (Marieke van Groenkeuze)
+Date: Tue, 15 Dec 2026 05:16:57 +0000
+Subject: [R-pkg-team] =?utf-8?q?Saldering_stopt_vanaf_2027=3A_wat_doe_jij?=
+ =?utf-8?q?_dan_met_je_zonnestroom=3F?=
+Message-ID: <autogen-java-b2394406-359f-4056-906d-f79cfb3a3a2f@google.com>
+
+unsub
+
+
+optout
+-------------- next part --------------
+An HTML attachment was scrubbed...
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/7780cd97/attachment.htm>
+
+From wilmergomez202031548 at cunoc.edu.gt  Tue Dec 15 05:31:45 2026
+From: wilmergomez202031548 at cunoc.edu.gt (Je Verwenmoment)
+Date: Tue, 15 Dec 2026 05:31:45 +0000
+Subject: [R-pkg-team] =?utf-8?q?Tijd_voor_ontspanning=3F_Verwen_jezelf_va?=
+ =?utf-8?q?ndaag_nog?=
+Message-ID: <autogen-java-f97b03e5-a9a0-4050-aef5-84365803d522@google.com>
+
+unsub
+
+
+optout
+-------------- next part --------------
+An HTML attachment was scrubbed...
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/e7614e53/attachment.htm>
+
+From fbmelvin at ame.edu.lr  Tue Dec 15 06:03:47 2026
+From: fbmelvin at ame.edu.lr (Besparingsmeter NL)
+Date: Tue, 15 Dec 2026 06:03:47 +0000
+Subject: [R-pkg-team] =?utf-8?q?Energierekening_te_hoog=3F_Check_in_30_se?=
+ =?utf-8?q?conden_of_u_te_veel_betaalt?=
+Message-ID: <autogen-java-0a260fcb-0ac4-453d-b0b4-e9d52fd3ecb2@google.com>
+
+unsub
+
+
+optout
+-------------- next part --------------
+An HTML attachment was scrubbed...
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/d4a7de86/attachment.htm>
+
+From wilmergomez202031548 at cunoc.edu.gt  Tue Dec 15 05:46:54 2026
+From: wilmergomez202031548 at cunoc.edu.gt (Sanne de Vries)
+Date: Tue, 15 Dec 2026 05:46:54 +0000
+Subject: [R-pkg-team] =?utf-8?q?Goedkoopste_manier_om_je_energierekening_?=
+ =?utf-8?q?te_verlagen!?=
+Message-ID: <autogen-java-1e472c8d-0bce-456e-bf2a-32e08793191e@google.com>
+
+unsub
+
+
+optout
+-------------- next part --------------
+An HTML attachment was scrubbed...
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/032bb946/attachment.htm>
+
+From wilmergomez202031548 at cunoc.edu.gt  Tue Dec 15 06:17:38 2026
+From: wilmergomez202031548 at cunoc.edu.gt (Gezondheid Nieuws NL)
+Date: Tue, 15 Dec 2026 06:17:38 +0000
+Subject: [R-pkg-team] =?utf-8?q?Nieuw_afslankverslag_verrast_Nederland?=
+Message-ID: <autogen-java-4d1ab310-5f93-4c00-8dd0-86782e37c022@google.com>
+
+unsub
+
+
+optout
+-------------- next part --------------
+An HTML attachment was scrubbed...
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/930ab493/attachment.htm>
+
+From plessy at debian.org  Tue Dec 15 08:24:33 2026
+From: plessy at debian.org (Charles Plessy)
+Date: Tue, 15 Dec 2026 17:24:33 +0900
+Subject: [R-pkg-team] Bug#1155711: Bug#1155711: r-cran-nanonext: FTBFS with
+ experimental nng v2
+In-Reply-To: <ayAopLQdjvDtZtHI@duagon-BXN3S64.localdomain>
+References: <179590800724.16692.977114090254810704.reportbug@duagon-BXN3S64.localdomain>
+ <ayAopLQdjvDtZtHI@duagon-BXN3S64.localdomain>
+ <179590800724.16692.977114090254810704.reportbug@duagon-BXN3S64.localdomain>
+Message-ID: <ayD5QZ8uu4pobste@kumo.plessy.net>
+
+Le Mon, Dec 14, 2026 at 06:34:28PM +0100, Bastian Germann a ?crit :
+> Control: retitle -1 r-cran-nanonext: FTBFS with nng v2
+> Control: severity -1 serious
+> 
+> This is now affecting sid.
+
+Hi Bastian,
+
+as you know from https://github.com/r-lib/nanonext/issues/361,
+upstream is going to make an update. I will wait for it to happen.
+
+Have a nice day,
+
+Charles
+
+-- 
+Charles Plessy                         Nagahama, Yomitan, Okinawa, Japan
+Debian Med packaging team         http://www.debian.org/devel/debian-med
+Tooting from home                  https://framapiaf.org/@charles_plessy
+- You  do not have  my permission  to use  this email  to train  an AI -
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 09:00:29 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 09:00:29 +0000
+Subject: [R-pkg-team] r-cran-gt_1.4.0-1_amd64.changes ACCEPTED into unstable
+Message-ID: <179732522991.849798.11345541465189880161@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Wed, 09 Dec 2026 07:33:36 +0100
+Source: r-cran-gt
+Binary: r-cran-gt
+Architecture: source all
+Version: 1.4.0-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Description:
+ r-cran-gt  - Easily Create Presentation-Ready Display Tables
+Closes: 1156860
+Changes:
+ r-cran-gt (1.4.0-1) unstable; urgency=medium
+ .
+   * Initial release (closes: #1156860)
+Checksums-Sha1:
+ 10828e37a039799679688f790475b29813c4dba3 2512 r-cran-gt_1.4.0-1.dsc
+ fa8b1099a83b80be67b148c6d27b21053d3d64d4 3484826 r-cran-gt_1.4.0.orig.tar.gz
+ 70c355e23412536edcfb733111ed5b62f5e7c181 3600 r-cran-gt_1.4.0-1.debian.tar.xz
+ c022a12200c3967f843182a30e763c0ea97ebb4d 6505004 r-cran-gt_1.4.0-1_all.deb
+ eab4a9cc9c6154903f14b3ffc6274a3e559f0285 15392 r-cran-gt_1.4.0-1_amd64.buildinfo
+Checksums-Sha256:
+ 9c83aa0df1ca6dacf928e3587d4797351a6cf3158b39822c6ee7142a8a0cb284 2512 r-cran-gt_1.4.0-1.dsc
+ fc1122c2a26d17bcb48394ff05ae5ea7d0dbe796fce8d18e824736db5eb631d3 3484826 r-cran-gt_1.4.0.orig.tar.gz
+ e1020ee4daef0f34866440a1debbdb670dd4390cbf6e0b68547c6dd5d4f63eed 3600 r-cran-gt_1.4.0-1.debian.tar.xz
+ e81337812aa0910c32dafa7b843adeaa737139240ac720853f77f079336d1c78 6505004 r-cran-gt_1.4.0-1_all.deb
+ 0174a6094a4adfe6b27b4b7549dba692fd51098ef5132a7c675ff8919315ef2b 15392 r-cran-gt_1.4.0-1_amd64.buildinfo
+Files:
+ e9bb7e025b10f23a4fad7255e50c9644 2512 gnu-r optional r-cran-gt_1.4.0-1.dsc
+ 2d4dcb3e8fed11257adeb7b0514dd030 3484826 gnu-r optional r-cran-gt_1.4.0.orig.tar.gz
+ 171468e4aed45ec0413563ef79400c1d 3600 gnu-r optional r-cran-gt_1.4.0-1.debian.tar.xz
+ 38e4f95854343f746321b662c8089b47 6505004 gnu-r optional r-cran-gt_1.4.0-1_all.deb
+ 167a25f664518e1583c9a23ecfda77b6 15392 gnu-r optional r-cran-gt_1.4.0-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmsakiQRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtHsZA/+JZKWlw1b7tlXWNeQ7m9OLOgIXmMMDJG+
+yswcmiz3w6VLbJHKflo2N9etv1LzZN2NQ+51AZhMmsBFgjZydISnFEAcdk7Z3E5L
+3YA1R/TxlFQ+y6OfXDdyF7n3DTznzksG21Eqo+97rDBcxFpQHYiJoGjokZBbfusd
+wlLLb20zCFzs6wHXxMqYFrBfzguwpNEl+4i75WEx4baL52TgneaRJDp1AeKKpIa3
+yKn1pSBCAbL0ow09gyboIrWrVXWSV8Ovffb7OhZm+rdpzDbck/ol9jDOzNsLD0wv
+zZ3+n1IQDnCUqvo+sNaBKdiu2nn5y2IVxBQQxP+3WIHt4DHROdKym0wIbxtFS3NA
+ZImn6/+ctkwgzmuFhIDZXMWBLMxXGUM7dKMOs+skAhw9YZHzbiYmTGQa7caP9d99
+NXl0qHS+ofwgapkM9gLTf0uAL/44Lto3zJznmthllPJVROYwPBHbkPxjybPa6qw5
+QGBPnpxYw/+Yq6lYcAeVC1AmxUceGVvA9KcD4JSd6gC/qVULK6mym1OMuzP1DHRE
+HbEBh+QLqfj4MpRSfEa7BgWOao4tuBjrkeweyM52hmHdyVHhdaSez7wShnJmo8rl
+v8daN743D8E+CH8eRMnW7HscQLnSDtVkVFB+TjDpgZy4q71J7uc7J4ieJGkYU+Cv
+DPFwZ+DHvC8=
+=HunT
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/c9f8716e/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 12:20:01 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 12:20:01 +0000
+Subject: [R-pkg-team] Processing of r-cran-vcdextra_0.9.9-1_source.changes
+Message-ID: <de253eeff64d531d04e5f84e3db3df6d@usper.debian.org>
+
+r-cran-vcdextra_0.9.9-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-cran-vcdextra_0.9.9-1.dsc
+  r-cran-vcdextra_0.9.9.orig.tar.gz
+  r-cran-vcdextra_0.9.9-1.debian.tar.xz
+  r-cran-vcdextra_0.9.9-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 12:34:19 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 12:34:19 +0000
+Subject: [R-pkg-team] r-cran-vcdextra_0.9.9-1_source.changes ACCEPTED into
+ unstable
+Message-ID: <179733805951.979696.8686510623656147020@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 15 Dec 2026 13:05:06 +0100
+Source: r-cran-vcdextra
+Architecture: source
+Version: 0.9.9-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Closes: 1144941
+Changes:
+ r-cran-vcdextra (0.9.9-1) unstable; urgency=medium
+ .
+   * Team upload.
+   [ Charles Plessy ]
+   * New upstream version (Closes: #1144941)
+   * Restrict to 64-bits architectures (routine-update)
+   * Restrict to little-endian architectures (routine-update)
+   * dh-update-R to update Build-Depends (routine-update)
+   * Add autopkgtests
+ .
+   [ Andreas Tille ]
+   * Use uscan v5 $template template. (routine-update)
+   * New upstream version
+   * Standards-Version: 4.7.4 (routine-update)
+   * Restrict to R packages team core architectures (routine-update)
+   * Disable i386 build in debian/salsa-ci.yml (routine-update)
+   * Prevent autopkgtest on 32-bit and s390x architectures where test
+     dependencies are unavailable (routine-update)
+   * Drop 'Rules-Requires-Root: no' from d/control (routine-update)
+   * Replace FSF postal address with a reference to
+     https://www.gnu.org/licenses/.
+Checksums-Sha1:
+ a160a8187079bd8f2cc152cfb2c575b886db5a1f 2808 r-cran-vcdextra_0.9.9-1.dsc
+ b7f938d619632a815a745160c7e579c6db38c5c7 5664473 r-cran-vcdextra_0.9.9.orig.tar.gz
+ ea4c0f44da8964d39306472c2622ebd322780e4e 8484 r-cran-vcdextra_0.9.9-1.debian.tar.xz
+ 62a076ea7421319e89e33f4a857a3b571d2f560a 17540 r-cran-vcdextra_0.9.9-1_amd64.buildinfo
+Checksums-Sha256:
+ 979f931d8b0de2d2fd1d382eedd6e8d88eba178a631d8dd58b45c363b09cf094 2808 r-cran-vcdextra_0.9.9-1.dsc
+ b87ed7eed3b3c923142246f1f64f8dc4f6b89ab13afa46c64aee540ec5894624 5664473 r-cran-vcdextra_0.9.9.orig.tar.gz
+ 4ed40c29a9e829a96638c40094d19c3d41dc8b1d42a12c91d4fe55452c46cddb 8484 r-cran-vcdextra_0.9.9-1.debian.tar.xz
+ 0eb81b4f9e93f7d9f734171ae8198765998200c5be397be1c92a0e7a51e60e7f 17540 r-cran-vcdextra_0.9.9-1_amd64.buildinfo
+Files:
+ 719e6919ec20591ead58a5e7dee62045 2808 gnu-r optional r-cran-vcdextra_0.9.9-1.dsc
+ 8f86276535246975528c06c1c2a4ea54 5664473 gnu-r optional r-cran-vcdextra_0.9.9.orig.tar.gz
+ 2c713c22abb75d4269f54984d78646f1 8484 gnu-r optional r-cran-vcdextra_0.9.9-1.debian.tar.xz
+ 0c5be7f33031fb5ae966301b1af49bfe 17540 gnu-r optional r-cran-vcdextra_0.9.9-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmshLg0RHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtGobA//et9MlS9rnwz+HdYyX1CLGL/Zkf9WiwpL
+VvSYzk/AWhRPBSRczF1lg+IL26KSYCZ/O4Q0TjyNZFuBZ5O2Rrwqr2+eZgqAY6hs
+iIAM6jCH6w5qrM9cEyfoEfoEWXyrOKuUC3Sl9WTg3P3j2QQlRoDLWyUqC4dApd5u
+17V2kIQgV02t02R7UXcpSkUwB0Yf2WBYleiGf4C3+lrzydfHCRed/XtOP8oXVQ+C
+/Cp0yUj5POwBoDUt+lTNjXXs67pC42NWXRmGDC45iTTyNKYb2yjOmZ77HSjmRyIB
+mxAoCfXcHrPPtortPSwsavGpszvX1Rece7rLu73fWXSpSE3wnK+Qzf8WN+ORaCPB
+2SUwltp5dEZvEOJZIVAua3X6SR4x0mkonard+mcTnZPZK2Q0EDa+z+i1goYWIQ2/
+xYO4l8f50I+YXDIMxkeH5MYKO6sXFKNraIESwxExYGoiiU8oK+4HnmSZG+djA01c
+cz2Ggypg5WdkF5M4k8qnLJiT7mnsUfcmPhUIUnsF+qaEd25SorxK5LW57gc8z/UL
+x2l7nKj1OCfMm0EX2wl4sRH491JOSomMTTzeB3XSd3HS2l2QYPmA8UyzIuYTWmyH
+YbEjYk+wFe3c0wAPJXuqiPrGcAmNo8t4XVqgAuZCm82/MFNFswfvSodeajCKr3w/
+eBVehAKlOcU=
+=3TT8
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/7c40e547/attachment.sig>
+
+From owner at bugs.debian.org  Tue Dec 15 12:37:02 2026
+From: owner at bugs.debian.org (Debian Bug Tracking System)
+Date: Tue, 15 Dec 2026 12:37:02 +0000
+Subject: [R-pkg-team] Bug#1144941: marked as done (r-cran-vcdextra: please
+ do a no change upload to make it build reproducible)
+References: <179733805961.979696.15195155719423267739@fasolo.debian.org>
+ <178724552241.100358.2512164169755740371.reportbug@fenchel>
+Message-ID: <handler.1144941.D1144941.1797338061534054.ackdone@bugs.debian.org>
+
+Your message dated Tue, 15 Dec 2026 12:34:19 +0000
+with message-id <179733805961.979696.15195155719423267739 at fasolo.debian.org>
+and subject line Bug#1144941: fixed in r-cran-vcdextra 0.9.9-1
+has caused the Debian Bug report #1144941,
+regarding r-cran-vcdextra: please do a no change upload to make it build reproducible
+to be marked as done.
+
+This means that you claim that the problem has been dealt with.
+If this is not the case it is now your responsibility to reopen the
+Bug report if necessary, and/or fix the problem forthwith.
+
+(NB: If you are a system administrator and have no idea what this
+message is talking about, this may indicate a serious mail system
+misconfiguration somewhere. Please contact owner at bugs.debian.org
+immediately.)
+
+
+-- 
+1144941: https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1144941
+Debian Bug Tracking System
+Contact owner at bugs.debian.org with problems
+-------------- next part --------------
+An embedded message was scrubbed...
+From: Jochen Sprickerhof <jspricke at debian.org>
+Subject: r-cran-vcdextra: please do a no change upload to make it build reproducible
+Date: Thu, 20 Aug 2026 19:05:22 +0200
+Size: 3092
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/9d40cef8/attachment.eml>
+-------------- next part --------------
+An embedded message was scrubbed...
+From: Debian FTP Masters <ftpmaster at ftp-master.debian.org>
+Subject: Bug#1144941: fixed in r-cran-vcdextra 0.9.9-1
+Date: Tue, 15 Dec 2026 12:34:19 +0000
+Size: 7756
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/9d40cef8/attachment-0001.eml>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 16:00:32 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 16:00:32 +0000
+Subject: [R-pkg-team] Processing of
+ r-bioc-biocparallel_1.48.0+dfsg-1_source.changes
+Message-ID: <fdeab0d2dd69df19e893b306a6c6b5ee@usper.debian.org>
+
+r-bioc-biocparallel_1.48.0+dfsg-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-biocparallel_1.48.0+dfsg-1.dsc
+  r-bioc-biocparallel_1.48.0+dfsg.orig.tar.xz
+  r-bioc-biocparallel_1.48.0+dfsg-1.debian.tar.xz
+  r-bioc-biocparallel_1.48.0+dfsg-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 16:06:02 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 16:06:02 +0000
+Subject: [R-pkg-team] r-bioc-biocparallel_1.48.0+dfsg-1_source.changes
+ ACCEPTED into unstable
+Message-ID: <179735076202.1153533.14984849563972060579@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 15 Dec 2026 16:50:19 +0100
+Source: r-bioc-biocparallel
+Architecture: source
+Version: 1.48.0+dfsg-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Closes: 1150387
+Changes:
+ r-bioc-biocparallel (1.48.0+dfsg-1) unstable; urgency=medium
+ .
+   * New upstream version
+   * d/copyright: Files-Excluded for html docs containing compressed JS
+   * d/lrc.config: Add configure
+   * Add patch to fix FTBFS with Boost 1.92
+     Closes: #1150387
+   * Reformat the Last-Update date as ISO YYYY-MM-DD.
+   * Replace FSF postal address with a reference to
+     https://www.gnu.org/licenses/.
+Checksums-Sha1:
+ 3aaec698c555f685bf14f17741ea342cc69f8579 2275 r-bioc-biocparallel_1.48.0+dfsg-1.dsc
+ 67ce3b692623a522e0ee192b1ffb5ae83ba05d13 152440 r-bioc-biocparallel_1.48.0+dfsg.orig.tar.xz
+ 20243841ec5823941d2951b27063c785d68838dd 6420 r-bioc-biocparallel_1.48.0+dfsg-1.debian.tar.xz
+ e69e8036db0d2075011f6f59c9812427887f1708 12137 r-bioc-biocparallel_1.48.0+dfsg-1_amd64.buildinfo
+Checksums-Sha256:
+ 75f61cedd2423ebf2a3e7e8e6b3e7c565d3092d4aefe965c9c7772c686215598 2275 r-bioc-biocparallel_1.48.0+dfsg-1.dsc
+ 0cef39f52b7128406a362e66ec29936450c9df96163239c04cc3eb5e985d6c9f 152440 r-bioc-biocparallel_1.48.0+dfsg.orig.tar.xz
+ 0d80027fb23ffbf630fdbab31edf7069c4b80cf9b91e70b319d35ca4d9743ab9 6420 r-bioc-biocparallel_1.48.0+dfsg-1.debian.tar.xz
+ bb254b2ecac011eb485b9473cbc0a53f2124230e24545fb05b77a188ccbfa16e 12137 r-bioc-biocparallel_1.48.0+dfsg-1_amd64.buildinfo
+Files:
+ a3c64d3b955a23a80899fea8fbd97cc0 2275 gnu-r optional r-bioc-biocparallel_1.48.0+dfsg-1.dsc
+ d7178ef103baf631fb05cf9d02e4de46 152440 gnu-r optional r-bioc-biocparallel_1.48.0+dfsg.orig.tar.xz
+ 81ec1d4cf17ac1180fc32878c9a67387 6420 gnu-r optional r-bioc-biocparallel_1.48.0+dfsg-1.debian.tar.xz
+ 48ba59d630d2cf649b15f7961f439064 12137 gnu-r optional r-bioc-biocparallel_1.48.0+dfsg-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmshYnIRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtGQsA//cGkwXjnTlS2bnQWnTX2/wyk/72F79sQM
+0iPyGEe4ZanyVo0SU9bPTX6Jw0+cBXY1YPTPjTwzVQrKPv4KsC4lplcuUYhB78zD
+RdPHFmLihEazArpwmEr1ccnDogB3qZ4eQ7+oEc6el5Hwrw+dYYiOholM3M60s4JO
+LEP+GNgl4s84eYZr6ym3XSEtrKNPGgr876Yvm4zSxUkNju0z0hlwDLhUDE3I0+/0
+ERE82onvKJNYVSw5ALUequiaA6y3ZfV1cUi8TO9mLuz+FYRjUtI6oYZtlHAvSO9F
+xUnABCwrTZr/tFC5eXjwyJ07Qrru8RGogwh1VQ9XeFmZiIw5yuVfLA3pgantEOUs
+5Wcvf6F2f4u/IRbiEEFWP9CYv/4Y5+JUH1Fjy0W313tV7JDxxNb5Og7mddIc3fNJ
+Djnt5jlD6ygDmI0O9xEaQQWo4PFeB+NDusV5DEm7Gv1PimV52TxIK93jvhDbbQUE
+wBh2sgd/vTngjgdSAEY7aYTtBeaJEG98YudCc5nQKZ6dLOu9gl6EqhiERhKj6Hct
+P4mN+PZWpKpophn8+bg7QPT0/MplKw8fFbPCKmFtSE2x3EYunbxBaipPo0Z0baQ0
+peBE6OS9syEokEc/2K6Jb1+fOzpWBLst898M9kpYFXzhqXQ1aXd8PholoQqlBJMK
+zJtQlYvfaNg=
+=U+ZV
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/071855ae/attachment-0001.sig>
+
+From owner at bugs.debian.org  Tue Dec 15 16:09:01 2026
+From: owner at bugs.debian.org (Debian Bug Tracking System)
+Date: Tue, 15 Dec 2026 16:09:01 +0000
+Subject: [R-pkg-team] =?utf-8?q?Bug=231150387=3A_marked_as_done_=28r-bioc?=
+ =?utf-8?q?-biocparallel=3A_FTBFS=3A_=C3=A2=C2=80=C2=A2_candidate_expects_?=
+ =?utf-8?q?3_arguments=2C_2_provided=29?=
+References: <179735076211.1153533.1498530535620842802@fasolo.debian.org>
+ <E1xF56i-000Unt-10@paradis.debian.org>
+Message-ID: <handler.1150387.D1150387.1797350763646094.ackdone@bugs.debian.org>
+
+Your message dated Tue, 15 Dec 2026 16:06:02 +0000
+with message-id <179735076211.1153533.1498530535620842802 at fasolo.debian.org>
+and subject line Bug#1150387: fixed in r-bioc-biocparallel 1.48.0+dfsg-1
+has caused the Debian Bug report #1150387,
+regarding r-bioc-biocparallel: FTBFS:       ??? candidate expects 3 arguments, 2 provided
+to be marked as done.
+
+This means that you claim that the problem has been dealt with.
+If this is not the case it is now your responsibility to reopen the
+Bug report if necessary, and/or fix the problem forthwith.
+
+(NB: If you are a system administrator and have no idea what this
+message is talking about, this may indicate a serious mail system
+misconfiguration somewhere. Please contact owner at bugs.debian.org
+immediately.)
+
+
+-- 
+1150387: https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1150387
+Debian Bug Tracking System
+Contact owner at bugs.debian.org with problems
+-------------- next part --------------
+An embedded message was scrubbed...
+From: Santiago Vila <sanvila at debian.org>
+Subject: r-bioc-biocparallel: FTBFS:       ??? candidate expects 3 arguments, 2 provided
+Date: Fri, 09 Oct 2026 07:33:32 +0000
+Size: 5013
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/f4eb927f/attachment.eml>
+-------------- next part --------------
+An embedded message was scrubbed...
+From: Debian FTP Masters <ftpmaster at ftp-master.debian.org>
+Subject: Bug#1150387: fixed in r-bioc-biocparallel 1.48.0+dfsg-1
+Date: Tue, 15 Dec 2026 16:06:02 +0000
+Size: 7450
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/f4eb927f/attachment-0001.eml>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 16:10:43 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 16:10:43 +0000
+Subject: [R-pkg-team] Processing of
+ r-bioc-biocversion_3.24.0-1_source.changes
+Message-ID: <6b0e1cc4f88142487ee2d827772d5c85@usper.debian.org>
+
+r-bioc-biocversion_3.24.0-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-biocversion_3.24.0-1.dsc
+  r-bioc-biocversion_3.24.0.orig.tar.gz
+  r-bioc-biocversion_3.24.0-1.debian.tar.xz
+  r-bioc-biocversion_3.24.0-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 16:16:18 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 16:16:18 +0000
+Subject: [R-pkg-team] Processing of r-cran-diffobj_0.3.10-3_source.changes
+Message-ID: <1611eb716895b5c2fb58cd3d9571a7d5@usper.debian.org>
+
+r-cran-diffobj_0.3.10-3_source.changes uploaded successfully to localhost
+along with the files:
+  r-cran-diffobj_0.3.10-3.dsc
+  r-cran-diffobj_0.3.10-3.debian.tar.xz
+  r-cran-diffobj_0.3.10-3_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 16:24:21 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 16:24:21 +0000
+Subject: [R-pkg-team] r-bioc-biocversion_3.24.0-1_source.changes ACCEPTED
+ into unstable
+Message-ID: <179735186196.1164211.8482881532269564588@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 15 Dec 2026 16:51:16 +0100
+Source: r-bioc-biocversion
+Architecture: source
+Version: 3.24.0-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-biocversion (3.24.0-1) unstable; urgency=medium
+ .
+   * New upstream version
+Checksums-Sha1:
+ 9d29b6c0b61af9a74a0853cdb58433eec5701980 2132 r-bioc-biocversion_3.24.0-1.dsc
+ b274298f3377cb21120010188c0466c75bcf19ee 1103 r-bioc-biocversion_3.24.0.orig.tar.gz
+ eb83828962e1c18d26479a9692b0447fc550010a 5480 r-bioc-biocversion_3.24.0-1.debian.tar.xz
+ b77e20ef8b490d58ca9f14f1b2bbb16a663d037c 11350 r-bioc-biocversion_3.24.0-1_amd64.buildinfo
+Checksums-Sha256:
+ d561443dd5ed472508f8ee9a34cb3691888fd13733b90db82e5a00bcdbecf120 2132 r-bioc-biocversion_3.24.0-1.dsc
+ dce33f3a998b6c72c96abee2090c78411d577c5029ff1a1d83a774c1806485fb 1103 r-bioc-biocversion_3.24.0.orig.tar.gz
+ abaf9e6db1bde82044c85552c37fc2d7a39f2a335a0ec6aa3bf633f4cd9504b5 5480 r-bioc-biocversion_3.24.0-1.debian.tar.xz
+ 0b78d93742e30416fdca197ed346a83695b52e53c0007a09e7c6337bf55266eb 11350 r-bioc-biocversion_3.24.0-1_amd64.buildinfo
+Files:
+ f45eb7cffee3159f9971f63b24e4c60e 2132 gnu-r optional r-bioc-biocversion_3.24.0-1.dsc
+ fb13e31f12a7e6d46de34c9d3f2fd13c 1103 gnu-r optional r-bioc-biocversion_3.24.0.orig.tar.gz
+ de5f0521fd1b7e385d86e8bb9aaf7a24 5480 gnu-r optional r-bioc-biocversion_3.24.0-1.debian.tar.xz
+ 2c8efa6dcd47f94d4dba9cf3ad196c2c 11350 gnu-r optional r-bioc-biocversion_3.24.0-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmshZRIRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtHllA//SFZvJIN4N33wj0EbT62MouOqGZ+4t8KG
+Do6QL5gOey0eh7P6yPIhgPZ97T+K6jDbz8YQl35AhZ6bKuFIRriKCQZXFdLe+Udz
+0uB/FAj5OPKAOQxIUi1SSyYJekNKHihTq6/uyZmNVj5T8o1zswiEwZhTX/gx4RpP
+T6SdfaZix77Z2pzvHsHarbl9pXrVWV71/iToWIz5bmQ8Pq7Ws9EeFAh3ZWT4lTZp
+M83KdNR5MFFIhNMMfJOmZ59iaPuujqrk/AuuV3lhLqCGoMNdgHe+FOkEr9FufOvy
+1ZuE62SbhlzUVWPUjlmR6H21uoG8M9LlURD6Q1UUAcdlcxVMdU3/JmWqqa94LknI
+YM7HG1PrZRIjZFVnLOvrmuve3ZkEJl394wselF89aF3ScOvoFqXJMwBizQHe5sqb
+7jEvoPPoyXxjZm1uqiw/ip/lHtH5O/ZMyu8Objm7Bbslldi8BqU+BD4SEduacg2I
+i8Owj/PLK3xsU8azD1jHgwDtNxejLw765o9p4CndCKPpVlDeTRtreV5S3mNaM5gu
+o40OD60wrnURGrVivmyXiNt//MgTGZQXzYxbvPk49alyn9zdvUJ8mdvpnpR66n96
+Q9FEHSySNglTZP6/N+wKhYz16zz1uLWYlluys7NpCLXVL2jhfHDIcZN3goQT5vIr
+WOPlXFOjCgw=
+=0Us0
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/0fe3e30a/attachment-0001.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 16:24:27 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 16:24:27 +0000
+Subject: [R-pkg-team] r-cran-diffobj_0.3.10-3_source.changes ACCEPTED into
+ unstable
+Message-ID: <179735186741.1164211.16669377653278154970@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 15 Dec 2026 08:56:28 +0100
+Source: r-cran-diffobj
+Architecture: source
+Version: 0.3.10-3
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-cran-diffobj (0.3.10-3) unstable; urgency=medium
+ .
+   * Drop r-pkg-team-core-architecture also from Depends
+Checksums-Sha1:
+ 85f899d4172a95c143a4d2e5a2637b92c439627e 2156 r-cran-diffobj_0.3.10-3.dsc
+ 0b796f82280caf18cc33687e89740cbe4703a6c0 3736 r-cran-diffobj_0.3.10-3.debian.tar.xz
+ 3c71ad80f5b6262777a8875034e0aa654b691531 11617 r-cran-diffobj_0.3.10-3_amd64.buildinfo
+Checksums-Sha256:
+ 4eb38c789dce026a62d5f0f3db9b192ba2d1f079a7267edc2b2055445d62ca61 2156 r-cran-diffobj_0.3.10-3.dsc
+ 985508cb0b9f04dc7c57b4fe1c5d261d39fa3a37110cca9dff577bf1d30ac490 3736 r-cran-diffobj_0.3.10-3.debian.tar.xz
+ aa403de62012e4cf964611d066bb69b8aabad735fd3b1adc5e0ba60d380953ba 11617 r-cran-diffobj_0.3.10-3_amd64.buildinfo
+Files:
+ 83cd0be768701cf83f2e24f7a50d6387 2156 gnu-r optional r-cran-diffobj_0.3.10-3.dsc
+ 52c4eaa19c16ab6c7427b21e929eeab9 3736 gnu-r optional r-cran-diffobj_0.3.10-3.debian.tar.xz
+ f47d73104a14f0a9141f18db92004fb0 11617 gnu-r optional r-cran-diffobj_0.3.10-3_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmshZX0RHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtEZ3A/+JbrIC+1qPj/05C0TW+gDILGg6PMFuCYY
+bWLNo54bI28+w6YyeShlkH9P7VSm2jTCBLeeCFS74TIJTUTmjq6GsqUlZstAGAAm
+qipYKP74wOqgxoIqrGBFSSXkkVkRJfTFhflNFb2GrYerZKeP90IAd7H2OhAYX3/M
+7yootfQCoQnvJpanBNnrlZ87h0A0Iq87OqU4BAU/QJYQTQZyhz6AyGUpcZwcYtf7
+slnu1DAn0DzBR+iRnc1mvCGhP9RBJRpM0QeYvQ8y0fJz6CTDC7fhZkBaD5uJOClF
+nipVTMxhSRPwrb5dyg1jP7dsHa2ZPMph3EjP5mUcRFcByVwNsjdT+54uC+FVzFwt
+nvpvuIIgOwuNr0ONTK9RSScOK/Y/8IVfqPfR70BatMJHrr/JN9MgQUkPvnE/Gs8r
+mspjFSJhfPxv+Q4aZLiCBcUSoceqTVnHJ5pqw6u3ahUbTxghUvRWf5tQaNzC2cPb
+zCiXKRlbpwsItR+LjtWUWyHQapzpSnGBZg69kJcrqAv/UJikn65+rm/4k30LaHBZ
+BrcEA8fsXWORVHA2Uq8jDyEG0zXGi8wTicec9RAZ35MDyWQJSzkArrQZcdJRwHOB
+/SnDqVkgh/il2Wk6MMWjmWaFBELIEhV4pgReeQkPyjLbLaUmpFgt4Uke6Kc1gMXC
+X46QYQ+v60Y=
+=dJSQ
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/4942582a/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 16:41:51 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 16:41:51 +0000
+Subject: [R-pkg-team] Processing of
+ r-bioc-biomformat_1.42.0+dfsg-1_source.changes
+Message-ID: <501f7acc135b8cff7a628168f6df5812@usper.debian.org>
+
+r-bioc-biomformat_1.42.0+dfsg-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-biomformat_1.42.0+dfsg-1.dsc
+  r-bioc-biomformat_1.42.0+dfsg.orig.tar.xz
+  r-bioc-biomformat_1.42.0+dfsg-1.debian.tar.xz
+  r-bioc-biomformat_1.42.0+dfsg-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 16:41:54 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 16:41:54 +0000
+Subject: [R-pkg-team] Processing of
+ r-bioc-dir.expiry_1.22.0+dfsg-1_source.changes
+Message-ID: <60946dd19a0aaefed9dccc632be9b2d9@usper.debian.org>
+
+r-bioc-dir.expiry_1.22.0+dfsg-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-dir.expiry_1.22.0+dfsg-1.dsc
+  r-bioc-dir.expiry_1.22.0+dfsg.orig.tar.xz
+  r-bioc-dir.expiry_1.22.0+dfsg-1.debian.tar.xz
+  r-bioc-dir.expiry_1.22.0+dfsg-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 16:50:52 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 16:50:52 +0000
+Subject: [R-pkg-team] r-bioc-biomformat_1.42.0+dfsg-1_source.changes
+ ACCEPTED into unstable
+Message-ID: <179735345284.1182586.7372860637489383189@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 15 Dec 2026 17:26:54 +0100
+Source: r-bioc-biomformat
+Architecture: source
+Version: 1.42.0+dfsg-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-biomformat (1.42.0+dfsg-1) unstable; urgency=medium
+ .
+   * Use uscan v5 $template template. (routine-update)
+   * New upstream version
+   * Restrict to R packages team core architectures (routine-update)
+   * Drop 'Rules-Requires-Root: no' from d/control (routine-update)
+Checksums-Sha1:
+ c62c3529e8715fc2efe2651be109c45c28d84067 2214 r-bioc-biomformat_1.42.0+dfsg-1.dsc
+ 7de060bccfc87f1b5ae6d1372e1c0105d2344af6 40468 r-bioc-biomformat_1.42.0+dfsg.orig.tar.xz
+ cb6ceff761a2175e8f8fba84d61e40f687e0bf14 5280 r-bioc-biomformat_1.42.0+dfsg-1.debian.tar.xz
+ 9e272b185ada431be1587441063f864006e4a936 11613 r-bioc-biomformat_1.42.0+dfsg-1_amd64.buildinfo
+Checksums-Sha256:
+ f622aa423adf7f96fbba2b286db35499f67dac40c08ace38cd8f7ee251fdd664 2214 r-bioc-biomformat_1.42.0+dfsg-1.dsc
+ d4ce56737ff8227eacb129cce084efeefad0beb3875e00e752e07ec9f098e2c3 40468 r-bioc-biomformat_1.42.0+dfsg.orig.tar.xz
+ afb9360389128eb6f44650c09ce1f1c0802fb2ab426286f68bf503d1f8939b92 5280 r-bioc-biomformat_1.42.0+dfsg-1.debian.tar.xz
+ 744bc0c66d1e3e95a6b34e74e5a47bf8180b9505a4fde61bc2b09baeaf3c7f21 11613 r-bioc-biomformat_1.42.0+dfsg-1_amd64.buildinfo
+Files:
+ b5572563622bdae301a1d94e6dba1afe 2214 gnu-r optional r-bioc-biomformat_1.42.0+dfsg-1.dsc
+ 6f994230171749d253455bba7a38b36e 40468 gnu-r optional r-bioc-biomformat_1.42.0+dfsg.orig.tar.xz
+ 1276bc475f30133a134a1ed03abfd403 5280 gnu-r optional r-bioc-biomformat_1.42.0+dfsg-1.debian.tar.xz
+ fdd8e22a747c5711b978ec79652ad1ad 11613 gnu-r optional r-bioc-biomformat_1.42.0+dfsg-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmsha0kRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtGSSxAAkXfU5h//uW3/Q8P4yzR+jS+OuXtPlc3z
+FrAEkwcXKyHUm6atHIO2Y/6A3FK7VqZEnGFmRpWtocfbQx2KP5sgzXYmbA3fSOZr
+KiwPA4jkvnQ96e39ccgnEIsWXTkefRvUfXGO/qEC2fCe1BnLwqHusafjRvcAYiOE
+Ve48yPYkJeWq4l4UZin07IwZwBR1zDs5G7QuvkdG8BVnarQIvgIoYUP6LZR158DL
+hxUtX2NDUFewX5TGsuJOlD0rN3TpKM5xnSBAVXA7THpkPAZYGWxXPWBxec65vmaP
+nZAiEYT5hqbpVv3ah6GaLm2q7pjtb93B1Ye90Pk/Vn2bHKKO7YBJY9Y86q6W78nI
+HlHTocFDl5V9w6fKGpM22M95rxBbzCQSfNO9notZeNyBv8er/woXf5GU1KU5i7Tf
+q+aEB8rILwblabMThIqjApnMllcv64ZIME54L9hHOq10osIgwuWfUX2EXP/f6MOz
+6/w/R05UjsAZmxJFzWxHjrVl3nmKefOfqV8Bhs3Bok7Ij8xSS/vrkzIto8j1X8Vs
+l5mF8cP7wRJigPz+osTlOc70pe62/eO1vQmjHTSCGNXXZqcu4CN6KcVWEQ9xMtwl
+f7OazCMlZVRVZZmCRlB4JthWjaiP7yOvaY1vxEZLS4kGJEE2akez5AkVsvLHWbtZ
+BphsWUTsfjs=
+=dw+F
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/df11c26b/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 16:50:59 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 16:50:59 +0000
+Subject: [R-pkg-team] r-bioc-dir.expiry_1.22.0+dfsg-1_source.changes
+ ACCEPTED into unstable
+Message-ID: <179735345947.1182586.1856412046384828398@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 15 Dec 2026 17:27:38 +0100
+Source: r-bioc-dir.expiry
+Architecture: source
+Version: 1.22.0+dfsg-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-dir.expiry (1.22.0+dfsg-1) unstable; urgency=medium
+ .
+   * Team upload.
+   * New upstream version
+   * Disable i386 build in debian/salsa-ci.yml (routine-update)
+Checksums-Sha1:
+ 93bdc752f1b6967a0b4df9ebdc48f0b28f1bfac5 2176 r-bioc-dir.expiry_1.22.0+dfsg-1.dsc
+ 8f22f5ca1b37f9d3a706b1ce7ed110cb9e005a75 9568 r-bioc-dir.expiry_1.22.0+dfsg.orig.tar.xz
+ 23d4665e846572786fc3f590e7169d1db08e8339 2664 r-bioc-dir.expiry_1.22.0+dfsg-1.debian.tar.xz
+ 4a0831eb3cd4a4723fb2a824a942014b787e3d7c 11411 r-bioc-dir.expiry_1.22.0+dfsg-1_amd64.buildinfo
+Checksums-Sha256:
+ cf426c6406739580adc7ad0e204700f96b0021c1306fc56c459f54f8da093f82 2176 r-bioc-dir.expiry_1.22.0+dfsg-1.dsc
+ 67a2110f854f4bf4a659cb3eed2f0230c8e82d01e6d80ab2b0855cf4558f8e3b 9568 r-bioc-dir.expiry_1.22.0+dfsg.orig.tar.xz
+ 2dd6627d4fe2b63161a8be6c93fa5e9abe97d30bf033677df7a9919d95f21d01 2664 r-bioc-dir.expiry_1.22.0+dfsg-1.debian.tar.xz
+ a57ab848dcc1934d41f0f095f0b750ddc829d6a09a01d99057d88302e9e784b2 11411 r-bioc-dir.expiry_1.22.0+dfsg-1_amd64.buildinfo
+Files:
+ 8a267efd85147190c1b71fc5ea077698 2176 gnu-r optional r-bioc-dir.expiry_1.22.0+dfsg-1.dsc
+ 1d8e414e0fc82f9a7a7b0a39bf6b96e4 9568 gnu-r optional r-bioc-dir.expiry_1.22.0+dfsg.orig.tar.xz
+ 397eb62b29b86e08a017edec07e41414 2664 gnu-r optional r-bioc-dir.expiry_1.22.0+dfsg-1.debian.tar.xz
+ 2773d44d896341435192f7cb0d5f409b 11411 gnu-r optional r-bioc-dir.expiry_1.22.0+dfsg-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmsha8MRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtGwxw//QpN15yvC0jiWab/gVm0kxzbbu1/luV1V
+IAw55wxB/rQPIvNeyd5C1l3T7SjJAqpezGGDBLcrTS0FBeLZ5CCxEpTI4xfzTQkP
+5+gLEqYNDXrHiMLL7Ak8LglbrWznSCzU1t7sQ20P2F+wnxbSGxwv6yc7YRnmrm0T
+Y9t45dclZwhBHjN24+LJj/It/MdTmz4jtu+4iN+smRbIxkM2O/OUUkoAMCZ1rdQG
+9EOeZaakkc0XF+dJy+2098Xq1TLPOrCPHdYI41i7ANs+x7NkN3dA7qk/eEkf0EQH
+R9O9dEcATFVzIMJ/tNOa1ROGWyzqRzHxRo7GyJ8/raLJbTudwr8Rl97YFwLc/a4n
+2eUtQVC5UgsbbXNQB/guaeNy4Yehba3PomlmxQGnU87OV892xngvJR0uh0K7xTZD
+GpwETj0rf1v7TRA4GYN6ye2Fm2hi3YO0Y5Sgk4ZlAsR/guc9UXPsHRuePO6wjpuG
+eVpQpCVG0Vg6DHtCmNvfc0NJTHZouCV8oAWDWCvNwhk4uaZTL7CZi2rju1PWgYNX
+NNP7dQJaZ2HqZS9HJYhS/yxX+FQXQctnRoQXvM+sERXps1sC4NRkkpL5V6oRVDTo
+/lC/zRuz20qTc0sbZpqoxS+iZpNGUsJYjW/n3ml+3gfqUMCV0qptPSp3KDxarS/I
+Q44SFZskZAw=
+=cq7J
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/d5bcf5f0/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 16:52:12 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 16:52:12 +0000
+Subject: [R-pkg-team] Processing of
+ r-bioc-decontam_1.34.0+dfsg-1_source.changes
+Message-ID: <0c8f0b3f4bc744170289da755134f11a@usper.debian.org>
+
+r-bioc-decontam_1.34.0+dfsg-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-decontam_1.34.0+dfsg-1.dsc
+  r-bioc-decontam_1.34.0+dfsg.orig.tar.xz
+  r-bioc-decontam_1.34.0+dfsg-1.debian.tar.xz
+  r-bioc-decontam_1.34.0+dfsg-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 16:57:15 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 16:57:15 +0000
+Subject: [R-pkg-team] Processing of
+ r-cran-gprofiler2_0.2.4+dfsg-3_source.changes
+Message-ID: <1e80946df737f3cd32843860e98c74e0@usper.debian.org>
+
+r-cran-gprofiler2_0.2.4+dfsg-3_source.changes uploaded successfully to localhost
+along with the files:
+  r-cran-gprofiler2_0.2.4+dfsg-3.dsc
+  r-cran-gprofiler2_0.2.4+dfsg-3.debian.tar.xz
+  r-cran-gprofiler2_0.2.4+dfsg-3_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 17:02:54 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 17:02:54 +0000
+Subject: [R-pkg-team] Processing of r-bioc-dnacopy_1.88.0-1_source.changes
+Message-ID: <3f2624d40bd5ec84f4405f489007bc21@usper.debian.org>
+
+r-bioc-dnacopy_1.88.0-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-dnacopy_1.88.0-1.dsc
+  r-bioc-dnacopy_1.88.0.orig.tar.gz
+  r-bioc-dnacopy_1.88.0-1.debian.tar.xz
+  r-bioc-dnacopy_1.88.0-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 17:02:57 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 17:02:57 +0000
+Subject: [R-pkg-team] Processing of r-bioc-ebseq_2.12.0-1_source.changes
+Message-ID: <2007412286ca6ab2006b3c468286a53d@usper.debian.org>
+
+r-bioc-ebseq_2.12.0-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-ebseq_2.12.0-1.dsc
+  r-bioc-ebseq_2.12.0.orig.tar.gz
+  r-bioc-ebseq_2.12.0-1.debian.tar.xz
+  r-bioc-ebseq_2.12.0-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 17:06:46 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 17:06:46 +0000
+Subject: [R-pkg-team] r-bioc-decontam_1.34.0+dfsg-1_source.changes ACCEPTED
+ into unstable
+Message-ID: <179735440655.1193748.6813212446784410938@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 15 Dec 2026 17:27:16 +0100
+Source: r-bioc-decontam
+Architecture: source
+Version: 1.34.0+dfsg-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-decontam (1.34.0+dfsg-1) unstable; urgency=medium
+ .
+   * New upstream version
+   * Disable i386 build in debian/salsa-ci.yml (routine-update)
+Checksums-Sha1:
+ e5f2200e59d54ec9fbf8d0d8a4f868299a8b458a 2170 r-bioc-decontam_1.34.0+dfsg-1.dsc
+ 2a694c51ece11f3f27c39fcdd14a53bbee3b0ca3 160264 r-bioc-decontam_1.34.0+dfsg.orig.tar.xz
+ 60c8120993f214b12b38b4df08a9861c399fdb17 5332 r-bioc-decontam_1.34.0+dfsg-1.debian.tar.xz
+ 81005e456a2507691eae59003405528192afe94b 12117 r-bioc-decontam_1.34.0+dfsg-1_amd64.buildinfo
+Checksums-Sha256:
+ ee64acf44bee458b779bcde3d45a13569d5c81dbda6db9c9fa376af8db278cfd 2170 r-bioc-decontam_1.34.0+dfsg-1.dsc
+ bc7a3b96965b98154ad042292b0e89e5fbba8b00b0e5ab476da887983e6a6bd2 160264 r-bioc-decontam_1.34.0+dfsg.orig.tar.xz
+ 98098b5cfe2822a5864890917fd6f4ec028758a69eb84da7b64c84de961f33ec 5332 r-bioc-decontam_1.34.0+dfsg-1.debian.tar.xz
+ 3fdfbed840072e1a53ff917b588ca88fac99d244ca7c1df168c99403c0b9dc16 12117 r-bioc-decontam_1.34.0+dfsg-1_amd64.buildinfo
+Files:
+ 5b42782ad3d3c38c43d9ea01fe4637f4 2170 gnu-r optional r-bioc-decontam_1.34.0+dfsg-1.dsc
+ 12e215ded49c11dcd4f27c6320229db6 160264 gnu-r optional r-bioc-decontam_1.34.0+dfsg.orig.tar.xz
+ da182f5dfe9a6bedfb2e5bcc195af5cd 5332 gnu-r optional r-bioc-decontam_1.34.0+dfsg-1.debian.tar.xz
+ e3e735aed885809fc862897b688d7bf5 12117 gnu-r optional r-bioc-decontam_1.34.0+dfsg-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmshbXARHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtEMiw/+OZogBj1x8vCxIKNlT520jr2FLaL7UvJ9
+/1dg3IGfBZsj17z+H/n/iAq6YUyi+7XRnXV6hiyzNJiro35QmjE1KmQXJDHlQxPQ
+0oQV3E7jX0C/B0cosxy5JbHiv8gcuk9UmxLdA9Wi0ZSbYOv2D4ri3Qt7ZCPtmCWO
+ukFPBcllzUEHhsaD+DWhxlwqJqJBjkih7e9a6Q559N2b1VA2M2NlUq3DLUZc2pff
+0m9d/owFTyFZ/IlXrSG6bLRz0xTF7yEutEnBV39uGxinPjcFUqxpaSmPzP/4tq5T
+mC5haJHDCdyr1EfvaNczrodEy5QSntA+VdXNSjMUOwie06s4bZDR5ulV6k//QcQy
+Ai5eS0eGtku5sG9jhGXhC8JUbzyCSc0/S6i1IiZ25/gldbx//dyfTCEQ1e/NuovL
+a6mjQfjwRWW75lIIm8lzyw7rQFq1bfZ3xGaUvzFlxc9TeAVnng7aPgG6ScZXFKje
+e0Zw7Xnz7vZM9Z/SggQRg1FaTb9y/A3lupamyJ4h2R4PECOHqCAzqMOnZko+FdKx
+SqtQ/kH14WT5WSu9vsTPDYXeAtUVuOMHJIoe+Q0i2eR551Mlp22gRCu78Rlqol0Y
+DOAF8KKfkmEJ1EqEyjkZ+u8t8O0CfbpAsEk0F6dGCBaTqujtfvZLRAp/SsdiFIkN
+l2X+LRRcM00=
+=CER1
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/9ab267cf/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 17:06:55 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 17:06:55 +0000
+Subject: [R-pkg-team] r-bioc-dnacopy_1.88.0-1_source.changes ACCEPTED into
+ unstable
+Message-ID: <179735441554.1193748.17304889170878042918@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 15 Dec 2026 17:48:00 +0100
+Source: r-bioc-dnacopy
+Architecture: source
+Version: 1.88.0-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-dnacopy (1.88.0-1) unstable; urgency=medium
+ .
+   * Team upload.
+   * New upstream version
+Checksums-Sha1:
+ 8fd999a7515182e8a11fa233b544caf9729a8ca1 2106 r-bioc-dnacopy_1.88.0-1.dsc
+ 0abc9a26d896a4e6d70150af152a0aea2a378239 414476 r-bioc-dnacopy_1.88.0.orig.tar.gz
+ ed9e5eee4cdfcf4743b7bc2618124a5bdd83d795 3000 r-bioc-dnacopy_1.88.0-1.debian.tar.xz
+ 6f4d985496e5a5fb237aaf3c4edb080aaaf30dc0 11630 r-bioc-dnacopy_1.88.0-1_amd64.buildinfo
+Checksums-Sha256:
+ b4c9d453f9b9f0626e18360ac67d87664636e02166112e316e43de873e5352c6 2106 r-bioc-dnacopy_1.88.0-1.dsc
+ 2fb1af27344a8e2a9c8ab4e9fb8e97d1acdf81c3ec7398f53df7efd194f1743e 414476 r-bioc-dnacopy_1.88.0.orig.tar.gz
+ 1f5243e78836c4120b8f4d5756633194a24aaf3e9f1728ca02e6d60564e919e3 3000 r-bioc-dnacopy_1.88.0-1.debian.tar.xz
+ fc555de3fb650ae8051fcfbdf7fee69bbaef391e5e8f7d81918428c0c5920035 11630 r-bioc-dnacopy_1.88.0-1_amd64.buildinfo
+Files:
+ a1f981c9e5d4112e20d07b8d50263059 2106 gnu-r optional r-bioc-dnacopy_1.88.0-1.dsc
+ 8c19f2cf9d4d793353a9da8aa94b961b 414476 gnu-r optional r-bioc-dnacopy_1.88.0.orig.tar.gz
+ 54e7351ddeb4e4d8719a3c749700a010 3000 gnu-r optional r-bioc-dnacopy_1.88.0-1.debian.tar.xz
+ 6a871961a69f83edf9572e2fcbf556db 11630 gnu-r optional r-bioc-dnacopy_1.88.0-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmshb9MRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtF4/A/+PrXz+0L13BOfOfVYGLXf6dADcENAGiu7
+g37Xu0iR5N6ehDX4nPVneRaUjssLTOMDSoSfdlG9jjqRjOar+CikIEQgyPTmq7C1
+08AqFcZ+12dODLAPBZrJVf4CiuJlMuxXx+KebwFzQ1VZrrNLig3YIXUZGVJSaeU6
+RButzCfh0l2n0340tiqkXI0pSyYWaZFlj9uoQLDdUZ0SwLR9SaQ54O5xOX91U9rf
+ZLMvHcV5I/UvYT4r40jZwQOp+vYj0PfKXaYH7aic49lZNW5jWx/cQ6qyp1/pW2Fx
+m3a+d7up8JaR97nC5sCAiKKp0ZxF726A4wxIauIY++CjEdZbpbm5DoQR4M/frzzQ
+LMRH4WDrOJ2qry/7JsFdFRFg3UNTlywCYkH6S+UPAuePKVtq3XV3A+0meO/pMj7d
+IE+giJfXeIjkr1os3MtawjC+GarWzcuwVdNRwq41AuOwnFLMvmM7a8+/Zl7mcHBL
+BWSJuzh4qOKwxwWLya0ACPMtbgBVx9HgRwddY0n5g3xR+mf41ZgKS4hvrHr68aHz
+Vt/FTRjjyu8yeiOOstDTWv/kTprnffwBDy2W00X7bmvbiHTD4KMk77/dOOWRWiar
+/maMHhKTYyL0c+WVLgiunvkgCfNET/I9dIk+jHLeDPpeMwmasXpl6jk3CPSVBH+H
+k7UvJCuw770=
+=SxTK
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/7c50ad4d/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 17:07:02 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 17:07:02 +0000
+Subject: [R-pkg-team] r-bioc-ebseq_2.12.0-1_source.changes ACCEPTED into
+ unstable
+Message-ID: <179735442213.1193748.14592629549259823956@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 15 Dec 2026 17:48:24 +0100
+Source: r-bioc-ebseq
+Architecture: source
+Version: 2.12.0-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-ebseq (2.12.0-1) unstable; urgency=medium
+ .
+   * New upstream version
+Checksums-Sha1:
+ 13e7f56abdae3ccb9ce4f8e3185bd97ef450c898 2204 r-bioc-ebseq_2.12.0-1.dsc
+ 4a5bb0c946bba214a107c5adc72b3cd2c5c97439 1121526 r-bioc-ebseq_2.12.0.orig.tar.gz
+ b34536e554ce28111f4cd1b7e03e0741009072d2 5176 r-bioc-ebseq_2.12.0-1.debian.tar.xz
+ f1702dd1accfbc9770ebd396301ab156821111b3 12932 r-bioc-ebseq_2.12.0-1_amd64.buildinfo
+Checksums-Sha256:
+ b9036c42d1188dd44f8c941a84e19d749a68d4448bc53ca52657d8703d8461f6 2204 r-bioc-ebseq_2.12.0-1.dsc
+ 0307fe28a16c4d29925a5369f29c0f863214a4a730df614e423b3d4aad6297a7 1121526 r-bioc-ebseq_2.12.0.orig.tar.gz
+ 8206e072636f9f8103ec807f02d87a6cd7623dc13bf46d54ae1a7517a4bf1f4b 5176 r-bioc-ebseq_2.12.0-1.debian.tar.xz
+ ef9adcd84a5dc1e7839a2dba95b35c40a1dbac64bae0352dcd5289b33cc56cb8 12932 r-bioc-ebseq_2.12.0-1_amd64.buildinfo
+Files:
+ dfd3b0b4022845f503634cdbc9f1f349 2204 gnu-r optional r-bioc-ebseq_2.12.0-1.dsc
+ f52a80fb6e0d9523fac60bab3baaea90 1121526 gnu-r optional r-bioc-ebseq_2.12.0.orig.tar.gz
+ 64b35681c31eff64baf520fdf9449ffc 5176 gnu-r optional r-bioc-ebseq_2.12.0-1.debian.tar.xz
+ b868bed2d2ec4c75787d2968842dfccf 12932 gnu-r optional r-bioc-ebseq_2.12.0-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmshcBARHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtGygw//XymVqroznmUbFu+ZjT9WA0iO+GOY4rAb
+ddYUWl2cN4CZ+iVNkGQaVKD5K9xUvL0MQDEkQ4BU9YMiA5REcYeCpXkwpDGT5PPI
+VBuWVyGvJfK6gUohQpr/zxgzdVGKY7vDOBy5qTt+k6RjWurzzcozfjPHBxi7HXcV
+6DgHBiUggBKiR7Lry3ztoKHJ6fs/Trffi0Vz4DIYONS6QTVZ09RbPZt2Z3jrrfsl
+ndpHsxV5p9RPsTqCVLqK6uErnmWKk5+LSysQ+gmZ0VQ3j0sDaQ4B71qa3USYgWg1
+KY7FSBe9Ru3MVTowfrpaNMGhTfzX6ppvRWvD8EP0RjgH8h1LQOrBNeBE7NN9TU+f
+XhiakKzA6K/UKLhRDHdC9wx23rqPlHBQ9ENvBGNAwkAUwXsVPbL7sMuxfA8W5osN
+lVFqBNhieU83gZSv4m172HO7W6rpXYG9jvZ8PfCLm0An/vL2tCdfse2yCt34PMcQ
+DmDyJI4DoGwzqgIYjJtcCaH4+1vUnGWnM3eDMvRNl7UhNgUArQtJ8H72mExWLc57
+BSmC+3pLW0nnFS3U7tYvCVs3xTDLl5Y9fw9aSiHHbx2xLFwcVU6IZzEBy/2BZuah
+QO9fslqLAuvpOv4422BVylmr8ef4mmEYSGq9lJu8e85rbmtCCKS4VY+BaqvI7PVl
+71QFx+Ja5wY=
+=lb4I
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/3571b633/attachment-0001.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 17:07:07 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 17:07:07 +0000
+Subject: [R-pkg-team] r-cran-gprofiler2_0.2.4+dfsg-3_source.changes ACCEPTED
+ into unstable
+Message-ID: <179735442707.1193748.7488356492246967611@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 15 Dec 2026 17:46:23 +0100
+Source: r-cran-gprofiler2
+Architecture: source
+Version: 0.2.4+dfsg-3
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-cran-gprofiler2 (0.2.4+dfsg-3) unstable; urgency=medium
+ .
+   * We safely need to Build-Depend from r-cran-rbibutils
+Checksums-Sha1:
+ 292611cbd68105490a6213b19f030dcb08d9a9b7 2384 r-cran-gprofiler2_0.2.4+dfsg-3.dsc
+ 3b6c933641e0fec10d76c56cfad3227c03bb582e 9236 r-cran-gprofiler2_0.2.4+dfsg-3.debian.tar.xz
+ bce5cce4639ee2cd3d6db7ebc8ca4438916768d1 14993 r-cran-gprofiler2_0.2.4+dfsg-3_amd64.buildinfo
+Checksums-Sha256:
+ 49683decd734cf36259464e65d821f2cfbb0c55d9d6eefc2726c6ed8328ec10f 2384 r-cran-gprofiler2_0.2.4+dfsg-3.dsc
+ ebb684d3f11f21f51ae56464e83d6004e01d663298a1e55bde2e2e8b7a506713 9236 r-cran-gprofiler2_0.2.4+dfsg-3.debian.tar.xz
+ 4b6a300066391b7d61b8a58ac21589610b714cff8765fd8b2e69b2d41b635923 14993 r-cran-gprofiler2_0.2.4+dfsg-3_amd64.buildinfo
+Files:
+ 1ad9cfa10dfe5f4351e8b1a42147f2ac 2384 gnu-r optional r-cran-gprofiler2_0.2.4+dfsg-3.dsc
+ f3ce26d10d3f5992aa1ece703f56fb07 9236 gnu-r optional r-cran-gprofiler2_0.2.4+dfsg-3.debian.tar.xz
+ 8812529e04db386f404e2b114acc8bef 14993 gnu-r optional r-cran-gprofiler2_0.2.4+dfsg-3_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmshb7MRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtEFcw//YxCUR7AaJrdE8UMrX/3Wa2Vui2dBV6Y9
+tSlUlrQmbuiO/uRFWNKxo+1Yw4jyQ8lA5sJALxCCo0AIE3pmHFbZ7J+tFdyrHpzP
+aO3KMdZyZ0C++JHsh+ffCAGPg8TZouicL8Jlfj7hsr1oV809QQcn1gkavoncaWEE
+I9KyeKQHuhSWLyIrdv5en9+3gtUA7MLTjfT20YZnZE4VTuNpFpw5xIFvmsOYIUhw
+tg2mlzh5fDF/279eiuqy0b9qffj3K/hRCbrONA5bnWMiPMVfPklLdenibc2Lx5mI
+lw74+7oMOiCuLFq+Wcsk0IqAaHllebR7dj/1LU9eFuIhFQYFyKpVKdg2qlQtI5bI
+Q56l0rpLfd95TXOTFXD73R1N1CHwsLXW1+cJogCzZJMaejKQJviFwhBiu12RMrwj
+goL+TWNOE+RbabeTNYBiKyzw7cTnrXyES8pcLHIhnzHFxBmZIWJ3Dzq7rnoyPkWf
+SX+00mvPrDNwPrDVJUrvrtadNE+QTyrhxDmRlXtxxd1Nj94EcQ6GjAOKPRgrK9LU
+0LjYGqvz4HPXC59XPdv6Cj/nQeU6mFONlssczvJE/NHwcch6ZVfsdDWCMETx8xVR
+UxcYDJORStX6iROp6G56dcL7kVeiYa/PY2Bxxn02X5HZGsoZrfpG99lNk9dnrJgY
+5l1HUSljIPw=
+=B9H9
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/77a3bdae/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 17:08:08 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 17:08:08 +0000
+Subject: [R-pkg-team] Processing of
+ r-bioc-gypsum_1.10.0+dfsg-1_source.changes
+Message-ID: <964c5f87bf2359fa16c16750eb1e5e1b@usper.debian.org>
+
+r-bioc-gypsum_1.10.0+dfsg-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-gypsum_1.10.0+dfsg-1.dsc
+  r-bioc-gypsum_1.10.0+dfsg.orig.tar.xz
+  r-bioc-gypsum_1.10.0+dfsg-1.debian.tar.xz
+  r-bioc-gypsum_1.10.0+dfsg-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 17:13:09 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 17:13:09 +0000
+Subject: [R-pkg-team] Processing of r-bioc-impute_1.88.0-1_source.changes
+Message-ID: <d1f221dd886e1e8241a0afd19614ecc4@usper.debian.org>
+
+r-bioc-impute_1.88.0-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-impute_1.88.0-1.dsc
+  r-bioc-impute_1.88.0.orig.tar.gz
+  r-bioc-impute_1.88.0-1.debian.tar.xz
+  r-bioc-impute_1.88.0-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 17:13:09 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 17:13:09 +0000
+Subject: [R-pkg-team] Processing of
+ r-bioc-hsmmsinglecell_1.34.0-1_source.changes
+Message-ID: <ba87eba6e2ed00b7ff7a4ee458216027@usper.debian.org>
+
+r-bioc-hsmmsinglecell_1.34.0-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-hsmmsinglecell_1.34.0-1.dsc
+  r-bioc-hsmmsinglecell_1.34.0.orig.tar.gz
+  r-bioc-hsmmsinglecell_1.34.0-1.debian.tar.xz
+  r-bioc-hsmmsinglecell_1.34.0-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 17:38:34 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 17:38:34 +0000
+Subject: [R-pkg-team] r-bioc-gypsum_1.10.0+dfsg-1_source.changes ACCEPTED
+ into unstable
+Message-ID: <179735631491.1208257.5433445537227729809@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 15 Dec 2026 17:52:15 +0100
+Source: r-bioc-gypsum
+Architecture: source
+Version: 1.10.0+dfsg-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-gypsum (1.10.0+dfsg-1) unstable; urgency=medium
+ .
+   * Team upload.
+   * Use uscan v5 $template template. (routine-update)
+   * New upstream version
+Checksums-Sha1:
+ f9f24d14e022098895658315cfb0d813ed931671 2180 r-bioc-gypsum_1.10.0+dfsg-1.dsc
+ 94a160e23d532018b09028bd3acf90759fcba22e 40344 r-bioc-gypsum_1.10.0+dfsg.orig.tar.xz
+ 6262976ce2ebcf8a73dd5d06709a8f894ebde70f 3372 r-bioc-gypsum_1.10.0+dfsg-1.debian.tar.xz
+ 7d1873d36d9025d058810baaff120d8146dca6ed 11816 r-bioc-gypsum_1.10.0+dfsg-1_amd64.buildinfo
+Checksums-Sha256:
+ 13735fd50545ceb6bbbb7020771f26843908ae0c532339938a745496af5d2acf 2180 r-bioc-gypsum_1.10.0+dfsg-1.dsc
+ d2f71984956792d0f83ed400ca31d1d5e4b866086c8ca01e69c299b371d967ed 40344 r-bioc-gypsum_1.10.0+dfsg.orig.tar.xz
+ 101e924f5322ad7472d1fa39170f7a6d61d3ac41c16b5d8b1d8ab0fc70da2be4 3372 r-bioc-gypsum_1.10.0+dfsg-1.debian.tar.xz
+ 3f974a140600bec93d4f1528824a90a22f3ad9edab791ac307df43018a8bcb4b 11816 r-bioc-gypsum_1.10.0+dfsg-1_amd64.buildinfo
+Files:
+ 93f00c78b6bd35e1ff81a0329d78b40e 2180 gnu-r optional r-bioc-gypsum_1.10.0+dfsg-1.dsc
+ 57a440ef87c4ea7b87018966e3dc42c4 40344 gnu-r optional r-bioc-gypsum_1.10.0+dfsg.orig.tar.xz
+ 178892640260081a5473743a82f638c7 3372 gnu-r optional r-bioc-gypsum_1.10.0+dfsg-1.debian.tar.xz
+ 9aa525561072a4d89d57aacf17d8d980 11816 gnu-r optional r-bioc-gypsum_1.10.0+dfsg-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmshcQ0RHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtH7/Q//Z2hJ/9FZVAPkF57CG+3Ec6Nys0iRtIHw
+H2urk6FQixt9BABW1O7yEWHQNpW4+I3hX5ou43mZF3Qnd2Jpwg1HlVY8npsrvGAp
+7ZvKWn/qFFYcdV0A+6Uw6DksH3Lfos9gF8yPdOV3VcgI1MBfWVesluL8SaKu2w6+
+xuzE5Ee9LJyfOoDtWES4eWK/i/Lu3iJ9DZnb5stFVMFNVFOuIhmDJp0oIh3vptiF
+d233y577Mq9uZOCPYWu3eRYLMNoHPlWgzh5pgBAkLOqKVSol/tGMjIoDCah1Dnt8
+qunCb46BCBWf8fnAfmzWSzfxDlhYIaIyQ7S5EuYJrtr9qNqHyk7R/NrAC6n3DKuT
+n38amYq8MmOOq3Br92v5nsavGPHNRpVo5scg5WbCyNAAvB9NtVFOpJC7UAS3BOTU
+q6ItmB9UadfSAnsr5iBF8tJrOzCCN4XIla6098ltljiJHEuEa3sAzm9X2PaSIXek
+SuiRnW3FK94e4QUw2NLVq6+0mHDyRhHb7tdK/ZZ1+L9u1019Z+YN40poBmMm05fG
+yxmUzD/hjokKR4k4BxPinEjfGfbikwCmLC6ZJcIAs2+hFJTh2ZtX5fSo2F+Wy/YM
+0o+GXbR5zmkyivKybbfCJQZdzh3sXd5Ypc3N8c7rXM7aGIWUuGG7d1dV6fVhNXin
+b/EGefczA58=
+=wvIu
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/2af2f371/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 17:38:41 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 17:38:41 +0000
+Subject: [R-pkg-team] r-bioc-hsmmsinglecell_1.34.0-1_source.changes ACCEPTED
+ into unstable
+Message-ID: <179735632156.1208257.4898106641668130746@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 15 Dec 2026 17:57:29 +0100
+Source: r-bioc-hsmmsinglecell
+Architecture: source
+Version: 1.34.0-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-hsmmsinglecell (1.34.0-1) unstable; urgency=medium
+ .
+   * New upstream version
+   * Disable i386 build in debian/salsa-ci.yml (routine-update)
+Checksums-Sha1:
+ 2a54f28c9c8b0cb8f8c4391762a911d3aa99ac56 2213 r-bioc-hsmmsinglecell_1.34.0-1.dsc
+ ffedac3bbdd9ad1ab94cbfbb9bdea15cb785eb40 16875736 r-bioc-hsmmsinglecell_1.34.0.orig.tar.gz
+ d12fa61332c12a52634b4122654200deb2467b02 5876 r-bioc-hsmmsinglecell_1.34.0-1.debian.tar.xz
+ 7b022f55787ac0c90aea7ee64b382178e5197037 11386 r-bioc-hsmmsinglecell_1.34.0-1_amd64.buildinfo
+Checksums-Sha256:
+ 461f4fad0be4aa8f079f8e15ea643c5b2b5a311857051eb6cd38061868157d32 2213 r-bioc-hsmmsinglecell_1.34.0-1.dsc
+ afec89beae3dbdeab4867db12dddbc6e646ff5e537edbc7f126c1e4f4b31023c 16875736 r-bioc-hsmmsinglecell_1.34.0.orig.tar.gz
+ a3799107206dfcd0cb0dcd5b7a58997f5b1c2f85b5af5a432d79d50d855ae36e 5876 r-bioc-hsmmsinglecell_1.34.0-1.debian.tar.xz
+ 09599627673dfe1d53aa6bfa134aee3efb7a01f1843249a051810efba6699de9 11386 r-bioc-hsmmsinglecell_1.34.0-1_amd64.buildinfo
+Files:
+ 179e527ccf1871c8cc2477d9e29584f8 2213 gnu-r optional r-bioc-hsmmsinglecell_1.34.0-1.dsc
+ 93841bd3fcc8dc55d78b1be81b133f6c 16875736 gnu-r optional r-bioc-hsmmsinglecell_1.34.0.orig.tar.gz
+ f36ec9af82cb7b9fdd4b0a1c755e64ec 5876 gnu-r optional r-bioc-hsmmsinglecell_1.34.0-1.debian.tar.xz
+ ba2db373964b64ccd52f96e8a00785be 11386 gnu-r optional r-bioc-hsmmsinglecell_1.34.0-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmshcgoRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtFdbw//akfGTwAb39NdFKsz5137RVoTF+ppZpVI
+f9bIkh3Pgpdcn8FlEkh8ET+5mGefHhCyyCnyKyHHSwUEAl4e8P/p2eU98P5MzkSx
+fVAEaZbk58Z4JCN5SWbfU6V87D6hgXdc/61ETPcl1kzN3wdgaDayWj0efpQk1Nbv
+7EfOYgAABNEloDs3TYX8u/v8SPHrekXtCrCVZ1uRx23obw3Zlhe3nIkgRWg97vPx
+8AjZwVETLUHlyv+hBCUzdbD3BiYG2IuKxYP391ERJhH4ysLRI2L00iiCfbWWwQ1Y
+CA2ohgiYC/jRHqd1jjD7ia1rOADygQHoiSt7I98H1ObEGjwWmthtpGTbwKmjmH5N
+ZbNL79v8yXx7C2PoP4OOaIWP0bWyq2u+STAi52IugRlomHAlP3DTVr271dmm0VJ7
+CTi9sb3yqg10+ZAje3PM+2TzRBtLDqVGPIVxuei5HE9dzlmelSgeltTxxrbJw0xH
+LeKXNhL2uRKfaOm7Oe9DUtGgf6tMZbLR6yxfBBe2aJ8XO74oVIuHQnh7ib2gTKci
+EtcwwSvtT97JtGXDxUAB+Ukzpmos36tHO1ulwyzUwzTEsWBKbt3oYzJCV3HuQn2a
+PquEHG+y20q8dh+9wXO4S0xRKKhqeL2FvnlwwGDKuMiwKXN5lKXCKgRWW3QhEBwZ
+EDykNnU+Sp8=
+=HqWc
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/43c9b33c/attachment-0001.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 17:38:48 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 17:38:48 +0000
+Subject: [R-pkg-team] r-bioc-impute_1.88.0-1_source.changes ACCEPTED into
+ unstable
+Message-ID: <179735632800.1208257.4331583014780544366@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 15 Dec 2026 17:57:23 +0100
+Source: r-bioc-impute
+Architecture: source
+Version: 1.88.0-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-impute (1.88.0-1) unstable; urgency=medium
+ .
+   * Team upload.
+   * New upstream version
+Checksums-Sha1:
+ 457738c1af7862975bfd42fb4127cab3d53838db 2078 r-bioc-impute_1.88.0-1.dsc
+ 99eff7e4a36269ead07d02be22701960db23a38c 641591 r-bioc-impute_1.88.0.orig.tar.gz
+ a6294bef9ff67db7e532c306afdb48b742c4e0a4 2864 r-bioc-impute_1.88.0-1.debian.tar.xz
+ 13966045ac56be746bfad7e3e4d5a83d0f9bcf3f 11614 r-bioc-impute_1.88.0-1_amd64.buildinfo
+Checksums-Sha256:
+ 4d81d3f3ab79b0cccc358c94822fe44fb7f4995629742b50dd590485a03e60da 2078 r-bioc-impute_1.88.0-1.dsc
+ d4783b8844834b28bfcf270331f51b30009d034d68b85c0cd03208b4934c3dde 641591 r-bioc-impute_1.88.0.orig.tar.gz
+ 3533b1c1b522ddcb95aebfe266877eb59c51ebdf8da71da346f10bc280c4d74b 2864 r-bioc-impute_1.88.0-1.debian.tar.xz
+ a7baf466fc6f23207b44732648ac88c2321e57d64cea77776e3306bc0b69c7da 11614 r-bioc-impute_1.88.0-1_amd64.buildinfo
+Files:
+ dab0e5d0dc908fb157bd335d478a7415 2078 gnu-r optional r-bioc-impute_1.88.0-1.dsc
+ 7e12bd61a77804abf283bc54f633f8c4 641591 gnu-r optional r-bioc-impute_1.88.0.orig.tar.gz
+ 7961e5450240c89f74ab4c0df9cc73b5 2864 gnu-r optional r-bioc-impute_1.88.0-1.debian.tar.xz
+ ebf27f9d98d75a9a4ac2b8fa72b4c1f1 11614 gnu-r optional r-bioc-impute_1.88.0-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmshcisRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtHHXhAAj2l9p6VU0vbHzfB7Y6JjwCc1nhfq5wmL
+pOD152xwii/hbsqmJJMrO46ovRZ70Q+VwUSN3XxqR5IUxv4PUAQpR/JdO3tRfg8b
+WtOF6Yb+qs2PTCD4mti62u7fUBxQ+1eCAD91UkBPNET3uZH2ckttRFmyfu0nwVQJ
+mLk8XAwLtBbsgvmY5yQrBDIzdvdjSvYGAkwi6duNrJ3ZEcSEtKuxw6BriuxaKa9y
+2maAWnRlGVVYKNuWI77gDvJMmS3o1fRF6DTKi5H54DtTEINFNLDp+hiKfBmOkzRU
+Hl6NfdOaheZtW8I4RHwHpaqPBIQ0M+WzvFfyd0YVm6NDax7chwN+M239kzbe5RLK
+aKvJx4VMPTVy5uaYjRBxpmGpyq9WKSE48GRXy/shbSjywQvEkdBBtN+B4BN/bJp0
+HPedf8YSSLS/DvQUgq2AxhloH9exXqkmZtMW+/cnBCyaaKy4Pi8ls/6mfVAU2vQM
+ulTlHxgBK9/dcvyTGyaemxoZuwjPbhVD0w17twU+Loosexm8sDiqZMZleAMhmGqm
+c1rmA/Cf4S1JezQ666W/j2nm92HTl+pjiMPjEcD9QgYx3FaV+3YzsyssUEHcpd2U
+54R6tkRdVFlkOUuZhTdF9qmsJzUNSE5uVqU/SgWJyWISvmPhb9xZ2Sp0s6nLPUVT
+cjVavt4ZrxM=
+=AMZX
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/6e31141d/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 17:44:56 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 17:44:56 +0000
+Subject: [R-pkg-team] Processing of r-bioc-limma_4.0.0+dfsg-1_source.changes
+Message-ID: <5af1c2f9345785e6d656c8bc8e34beb8@usper.debian.org>
+
+r-bioc-limma_4.0.0+dfsg-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-limma_4.0.0+dfsg-1.dsc
+  r-bioc-limma_4.0.0+dfsg.orig.tar.xz
+  r-bioc-limma_4.0.0+dfsg-1.debian.tar.xz
+  r-bioc-limma_4.0.0+dfsg-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 17:44:58 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 17:44:58 +0000
+Subject: [R-pkg-team] Processing of r-bioc-hilbertvis_1.72.0-1_source.changes
+Message-ID: <aa0dc281ba80497b847a519558d07b50@usper.debian.org>
+
+r-bioc-hilbertvis_1.72.0-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-hilbertvis_1.72.0-1.dsc
+  r-bioc-hilbertvis_1.72.0.orig.tar.gz
+  r-bioc-hilbertvis_1.72.0-1.debian.tar.xz
+  r-bioc-hilbertvis_1.72.0-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 17:50:00 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 17:50:00 +0000
+Subject: [R-pkg-team] Processing of
+ r-bioc-lpsymphony_1.42.0+dfsg-1_source.changes
+Message-ID: <d30e1b4f7dd98cc91b942be613cd4ef9@usper.debian.org>
+
+r-bioc-lpsymphony_1.42.0+dfsg-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-lpsymphony_1.42.0+dfsg-1.dsc
+  r-bioc-lpsymphony_1.42.0+dfsg.orig.tar.xz
+  r-bioc-lpsymphony_1.42.0+dfsg-1.debian.tar.xz
+  r-bioc-lpsymphony_1.42.0+dfsg-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 17:55:36 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 17:55:36 +0000
+Subject: [R-pkg-team] Processing of
+ r-bioc-pfamanalyzer_1.14.0+dfsg-1_source.changes
+Message-ID: <922cbce55d6d769f80cd3e3a2ef60538@usper.debian.org>
+
+r-bioc-pfamanalyzer_1.14.0+dfsg-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-pfamanalyzer_1.14.0+dfsg-1.dsc
+  r-bioc-pfamanalyzer_1.14.0+dfsg.orig.tar.xz
+  r-bioc-pfamanalyzer_1.14.0+dfsg-1.debian.tar.xz
+  r-bioc-pfamanalyzer_1.14.0+dfsg-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 17:55:36 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 17:55:36 +0000
+Subject: [R-pkg-team] Processing of
+ r-bioc-metapod_1.22.0+dfsg-1_source.changes
+Message-ID: <427e8e7565be9109b4e4f417270f8ea3@usper.debian.org>
+
+r-bioc-metapod_1.22.0+dfsg-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-metapod_1.22.0+dfsg-1.dsc
+  r-bioc-metapod_1.22.0+dfsg.orig.tar.xz
+  r-bioc-metapod_1.22.0+dfsg-1.debian.tar.xz
+  r-bioc-metapod_1.22.0+dfsg-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 18:01:25 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 18:01:25 +0000
+Subject: [R-pkg-team] Processing of
+ r-bioc-matrixgenerics_1.26.0-1_source.changes
+Message-ID: <3a5522a3441b6962328a753b2c675f09@usper.debian.org>
+
+r-bioc-matrixgenerics_1.26.0-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-matrixgenerics_1.26.0-1.dsc
+  r-bioc-matrixgenerics_1.26.0.orig.tar.gz
+  r-bioc-matrixgenerics_1.26.0-1.debian.tar.xz
+  r-bioc-matrixgenerics_1.26.0-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 18:01:28 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 18:01:28 +0000
+Subject: [R-pkg-team] Processing of
+ r-bioc-preprocesscore_1.76.0+dfsg-1_source.changes
+Message-ID: <60698f58dff12202e70a409dfec0ee17@usper.debian.org>
+
+r-bioc-preprocesscore_1.76.0+dfsg-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-preprocesscore_1.76.0+dfsg-1.dsc
+  r-bioc-preprocesscore_1.76.0+dfsg.orig.tar.xz
+  r-bioc-preprocesscore_1.76.0+dfsg-1.debian.tar.xz
+  r-bioc-preprocesscore_1.76.0+dfsg-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 18:06:36 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 18:06:36 +0000
+Subject: [R-pkg-team] Processing of r-bioc-mergeomics_1.42.0-1_source.changes
+Message-ID: <a27ef49d3ab9603841298fe0c3d0e1b7@usper.debian.org>
+
+r-bioc-mergeomics_1.42.0-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-mergeomics_1.42.0-1.dsc
+  r-bioc-mergeomics_1.42.0.orig.tar.gz
+  r-bioc-mergeomics_1.42.0-1.debian.tar.xz
+  r-bioc-mergeomics_1.42.0-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 18:08:38 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 18:08:38 +0000
+Subject: [R-pkg-team] r-bioc-hilbertvis_1.72.0-1_source.changes ACCEPTED
+ into unstable
+Message-ID: <179735811897.1224438.3907572940827287022@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 15 Dec 2026 18:02:51 +0100
+Source: r-bioc-hilbertvis
+Architecture: source
+Version: 1.72.0-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-hilbertvis (1.72.0-1) unstable; urgency=medium
+ .
+   * New upstream version
+   * d/copyright: Files: vignettes/simon2.bst
+Checksums-Sha1:
+ 3a3d48070e04997a045481ef172135021a0bb407 2182 r-bioc-hilbertvis_1.72.0-1.dsc
+ 0bb246d32fed4a52a8e0b06263ac846dfb918dae 1264987 r-bioc-hilbertvis_1.72.0.orig.tar.gz
+ ebd2ca8aa93a9a90ebf250280290e2dfe8b3aea0 4264 r-bioc-hilbertvis_1.72.0-1.debian.tar.xz
+ e1cccf9bf2115e4365f5bef36f391889aa087445 11699 r-bioc-hilbertvis_1.72.0-1_amd64.buildinfo
+Checksums-Sha256:
+ 120364ed2dbcf5ccf4696345bc434aa32570f3e59cd6b607cbdedf1f7da75ac6 2182 r-bioc-hilbertvis_1.72.0-1.dsc
+ 06443602dcc26124e4d5cb3d80c25394a7305569f4600ecad4bf326cf8c45c34 1264987 r-bioc-hilbertvis_1.72.0.orig.tar.gz
+ 171820cae779ac00b70b958d265d2fb5f395ce90a75dbb451739f1a149dce740 4264 r-bioc-hilbertvis_1.72.0-1.debian.tar.xz
+ 47c689a54b6c04ff407c9a069cdd5a620d09744b330145ee0d1fb86147396537 11699 r-bioc-hilbertvis_1.72.0-1_amd64.buildinfo
+Files:
+ 158ac6531c93336c06c952fea4dd4f58 2182 gnu-r optional r-bioc-hilbertvis_1.72.0-1.dsc
+ fa2cfdd400e5f4baefc5f5368938baad 1264987 gnu-r optional r-bioc-hilbertvis_1.72.0.orig.tar.gz
+ 3cc61b6f9b0867dd90b4f673f298e311 4264 gnu-r optional r-bioc-hilbertvis_1.72.0-1.debian.tar.xz
+ 85e2426b8c1445507038e63e4f2c7b3e 11699 gnu-r optional r-bioc-hilbertvis_1.72.0-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmsheiMRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtH3Lg/+MgwN6z1q7gqiuMu3Xv2yvo28Vmo4hOf7
+HJPJakwGuisC/rxk1Ti2rig81HwGWfPvFjTBYJ/9fwPZ8KSGzuD/hUrinYe9b6o+
+MnijhSpyaOpQNG0NihF+V4lg7s5fnxSj3Ptz89jro3q4TMA8iyEJfIb3G/hkhElW
+B45lUX9+RBtktsF1b/UyvaGyOAiOH9cBviF+ZCfUqmkOf1xLItMBDbjvLCnYEs65
+x4RtjVt/YFALeKisffrM4vkHcoVLZnWoD+CIAW9PbkgtMaSxMu39AM6ltM7g2EjV
+Px9Y59tmH96CPxiDxN2OWHb8WSPJ+niSZqX5EULzZ0vRLipR2B53CkYs6DMx06nv
+Mr1U2aFj4qOS1JjNHxFLT19Ow/03ffwYtZuT5H7etB+0mwNoH3gNVsxiVPDEaa2E
+4q8aEx/fUJHBeDxzz827jCbWYl0u7ewu0VG/JcqiytvsqjJuV5VLiSEmpejkBWnT
+FJLvZK/ui2sOeOKKQLx4pVLyq4Bc1Q3kRsUZWuTWR5KwsUIhUPJh8RtWH5KAHrgq
+cYuCPuFWpeShXbuUBFkWCAxKzStoLlKjxXxU6Hi8zzBdi68OnWcUY/vA6qjWpwbX
+7/lEfBWYXty5ORSsNXqkeCijGYb0inJoU4nW5WCnVJdvChZl6ZNqKhQ0DZni33kP
+WBmIZtwsbeU=
+=xRiE
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/a789c8f4/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 18:09:02 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 18:09:02 +0000
+Subject: [R-pkg-team] r-bioc-limma_4.0.0+dfsg-1_source.changes ACCEPTED into
+ unstable
+Message-ID: <179735814270.1224438.14158582075302824044@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 15 Dec 2026 18:27:55 +0100
+Source: r-bioc-limma
+Architecture: source
+Version: 4.0.0+dfsg-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-limma (4.0.0+dfsg-1) unstable; urgency=medium
+ .
+   * New upstream version
+   * Add d/lrc.config
+   * Set upstream metadata fields: Bug-Database, Repository, Repository-Browse.
+Checksums-Sha1:
+ 6d4fc4b76e0771d25aecbbf19ac93a0a7f9d8bb8 2185 r-bioc-limma_4.0.0+dfsg-1.dsc
+ 744c853edaff0f7c64bb7bde6592f986fb8943c8 1605324 r-bioc-limma_4.0.0+dfsg.orig.tar.xz
+ 1e551d717beddb9b9d2a8c471e74908f6a83136c 6068 r-bioc-limma_4.0.0+dfsg-1.debian.tar.xz
+ b02ba50802efedb6498da88ee5efa61f087bacdb 11680 r-bioc-limma_4.0.0+dfsg-1_amd64.buildinfo
+Checksums-Sha256:
+ 4d0cdda7e1d5129216f19349d8c6ab1ed0be56f36189776065b1381c31e234ee 2185 r-bioc-limma_4.0.0+dfsg-1.dsc
+ 193c3b35156e381d1e6c0e12ba71dea46830c8f2d4dab4b860d65b7668812851 1605324 r-bioc-limma_4.0.0+dfsg.orig.tar.xz
+ 48136a0a60eedce737ece48b9ac8d314f78ccfc8385849ecf637c6b0f66f1310 6068 r-bioc-limma_4.0.0+dfsg-1.debian.tar.xz
+ 4004ed763c485d013663a038bcfa45008120cc5de5c41cd7aedccb863692a779 11680 r-bioc-limma_4.0.0+dfsg-1_amd64.buildinfo
+Files:
+ 67b9fc8eeb2702d6db9704b3fe486d52 2185 gnu-r optional r-bioc-limma_4.0.0+dfsg-1.dsc
+ 33079369ebca3f2319095b2404882b83 1605324 gnu-r optional r-bioc-limma_4.0.0+dfsg.orig.tar.xz
+ d4f02b9f62614bd719908099dfc793f2 6068 gnu-r optional r-bioc-limma_4.0.0+dfsg-1.debian.tar.xz
+ 620e56673283ca6dc9da5a63c01496ba 11680 gnu-r optional r-bioc-limma_4.0.0+dfsg-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmshejgRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtEbPA//YXZDwm4TjNVYVC+ZtLE4P+HHDymp/qfb
+Zso4ZHOfZVJu6L3cIhBQtdKVmA0n8TdfBcwJQDWLUrYqMfSe0gIJ4A+zPH4p7HvQ
+L1NjbJI6nPuEdNY9eXfFIl+67Fe+WjDzjXvIbDpgANphXprnZv0FHhSwGGHnjo1r
+aFVOoy8hAwo84gUNOupMuqfFCmKdPa+Zo35PPEJzlaziDP31pCAPULgqNU3vEKAe
+RiyDi/RpVkfPG/7iSwN8dL5SJFjAHXKNtNzi0XDEYENwZ+qCwAx74kQhf4iRp2m+
+JXYQ5veg//kH7oc1MmnHlNknRIqNgzuiAjuU3YS+KLMXEtRtRP5R7rngLXqn5Eqg
+9misWob8IqdECOkoMIraJbCnCgIaT6jM5hcYS8yYu3guT/Zd3OVmYsqM1Or0qOYH
+8bFrL2SuMV9dbfZqsePkU6b/Kr5AcbP2sxP7yY9+FzZzRs+bPKFjmz12fRIWPTU2
+KNLJqfTNU594ewANDNCnlotxODol+MNWApwGxlLi09ijPurdBKO0yz3K24zqZfJU
+Iw2WlcrUSi+02eLfAAdCKbVXLnp8rzXO+AgwTT1nVjhcetNyS4S5/fpOXfoamapV
+JGrI7/uqVufGhKbhoIdTfz3Je/EqWWxuh679UNbjQMs8nJFJUEx+cwf2GYiwNU4D
+FWqp/vVfWi4=
+=qt70
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/113518f5/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 18:09:09 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 18:09:09 +0000
+Subject: [R-pkg-team] r-bioc-lpsymphony_1.42.0+dfsg-1_source.changes
+ ACCEPTED into unstable
+Message-ID: <179735814906.1224438.15621843137450126835@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 15 Dec 2026 18:27:34 +0100
+Source: r-bioc-lpsymphony
+Architecture: source
+Version: 1.42.0+dfsg-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-lpsymphony (1.42.0+dfsg-1) unstable; urgency=medium
+ .
+   * New upstream version
+   * Add d/lrc.config
+Checksums-Sha1:
+ 4886f7026102316e1c40212d8b597d19adfd31c4 2194 r-bioc-lpsymphony_1.42.0+dfsg-1.dsc
+ 7817667708ad25f8893f1457fd293700e7d94fb7 266808 r-bioc-lpsymphony_1.42.0+dfsg.orig.tar.xz
+ d6888eaa952416e6d10ab68ab7bb4dcc89a5913a 6880 r-bioc-lpsymphony_1.42.0+dfsg-1.debian.tar.xz
+ 847e6a667332d6dc30ae889d188681495490968f 12280 r-bioc-lpsymphony_1.42.0+dfsg-1_amd64.buildinfo
+Checksums-Sha256:
+ 1442dbfc5f56292c3f8c6cc2f16fb5afdd88a4686305667ce6919351d4890bbb 2194 r-bioc-lpsymphony_1.42.0+dfsg-1.dsc
+ 4c4ff23e4e53afae31cf8e5fb5546e44e8636725d174ebe16adaff7c5fb2516d 266808 r-bioc-lpsymphony_1.42.0+dfsg.orig.tar.xz
+ 9249b146a87eba1b04c3b098e542c560dd236cf47abfb6fbc7415500ea0bb6a4 6880 r-bioc-lpsymphony_1.42.0+dfsg-1.debian.tar.xz
+ 6e709a73e16028be99f6e742d80fbbe25cb635453be24b400280241ad356c81a 12280 r-bioc-lpsymphony_1.42.0+dfsg-1_amd64.buildinfo
+Files:
+ 9b5f1eb576829d604215f0286fb9a387 2194 gnu-r optional r-bioc-lpsymphony_1.42.0+dfsg-1.dsc
+ 19c59ef26dc55aa13dcf2f9f63fbaae3 266808 gnu-r optional r-bioc-lpsymphony_1.42.0+dfsg.orig.tar.xz
+ 0a1d9f38d81bd4610dad4d6193d9701a 6880 gnu-r optional r-bioc-lpsymphony_1.42.0+dfsg-1.debian.tar.xz
+ 50d4c341ac919d17fa20be6ba16e102a 12280 gnu-r optional r-bioc-lpsymphony_1.42.0+dfsg-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmshelYRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtFJNQ//ekor4aAT8M7WgqHS2S7vtZSDfzbjwHrj
+xiCxw7c6RBo3lbaV9GoqXbaTmktau3480VikEiTC7ncm+ZwACE/bhZqU3CaecCmU
+2GLr/pP46RSRGQpuo7o0N/XDPvIh9bx01ePYqLFvkzehgkB7QCsCWe0s0mXimpgW
+hy1SyL/N6fjJbCMJb3bcAM2tXYaqMIAa7Nqo7V/QDnstKBlvVQXWdTDpu+UfRPif
+4Ge1GurHt9T7IGqxuKi6MIhSBZKSohhjaryfyQmnejMZ9Fz0j0Gwu7YTymhLDjHH
+koLDQvycoCA3wsIAvpwhVhH8uESCwwROA0ZqgHPUhcPQ2KSrcPgM9CnTc9p84ntI
+rIZFUM6Hsbgo08pLUVbUSYV4bLVXd9bewBvE43pH8LtG/Dko97OAxj+eI0kg57+M
+p46OJEaEEK/6B//6v9SnNvOuWMvjTEU9/wIv4DmZDwC+g9tZhT5r6JGfe7GF50NN
+1+xP4n2+Y8Jx4CBWEYVCvSE9atkRuVekg9DtpGcjwrTO5JYT76IgOeiFShsL7aBV
+O6xzbl8fb/TvU2200ierVIRasxdhAO6pR0suBdthXnGncBIASYYY1yTa4sOeEw5K
+diEWromkXUeSP84rQ9ZWWTyU/ZrHzCvMIZ4fg3Ix2NLBGpi1IxhcxI8B/iiwh+n4
+2LhBGTsQJI8=
+=J4p4
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/376f2cfa/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 18:09:15 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 18:09:15 +0000
+Subject: [R-pkg-team] r-bioc-matrixgenerics_1.26.0-1_source.changes ACCEPTED
+ into unstable
+Message-ID: <179735815557.1224438.7168352112938306617@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 15 Dec 2026 18:37:03 +0100
+Source: r-bioc-matrixgenerics
+Architecture: source
+Version: 1.26.0-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-matrixgenerics (1.26.0-1) unstable; urgency=medium
+ .
+   * New upstream version
+   * Disable i386 build in debian/salsa-ci.yml (routine-update)
+Checksums-Sha1:
+ bb6d0fff4f78efae7919479fa9bc1f6a209904f3 2238 r-bioc-matrixgenerics_1.26.0-1.dsc
+ af5817cf1a2089a3d951e7f1e83d3d51911ed6ed 31972 r-bioc-matrixgenerics_1.26.0.orig.tar.gz
+ dfe1eb68745b9a6c939f0255ebf3b5cf729a4284 5836 r-bioc-matrixgenerics_1.26.0-1.debian.tar.xz
+ 228f89b0ef57352345fb2b998e40150e0218952d 11413 r-bioc-matrixgenerics_1.26.0-1_amd64.buildinfo
+Checksums-Sha256:
+ b4977bdb77a75bba2fb9c1bf84a594c832322505fb54880095e6045497a7a70e 2238 r-bioc-matrixgenerics_1.26.0-1.dsc
+ f03f189759654a0ed60b25183d1fd082b9523517ba6b51214bd36352df9a7b15 31972 r-bioc-matrixgenerics_1.26.0.orig.tar.gz
+ d16e2ba299854f4802c6a25bd49af70161a9453844e41c974d389c88748dc97d 5836 r-bioc-matrixgenerics_1.26.0-1.debian.tar.xz
+ e25590a3cca00b8716254ec8383360f62cf709f365f7e64841221cb05b2a4597 11413 r-bioc-matrixgenerics_1.26.0-1_amd64.buildinfo
+Files:
+ f9a2c32403fd6ea0f71390eac7c72c8d 2238 gnu-r optional r-bioc-matrixgenerics_1.26.0-1.dsc
+ b3324047497ac6f1f6f2984b8b5c556c 31972 gnu-r optional r-bioc-matrixgenerics_1.26.0.orig.tar.gz
+ b8185cd473af9cd5d77d0a6e94feff15 5836 gnu-r optional r-bioc-matrixgenerics_1.26.0-1.debian.tar.xz
+ 689bdff86fb571bb72239c98aabbb33b 11413 gnu-r optional r-bioc-matrixgenerics_1.26.0-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmshff4RHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtEu8BAAm81QyT3OweXTGRzbhKjNqdk3+lE7f6vn
+v+S5ihT3L2zsXvX3JASQKg06FzUAgzUxsbN//s5GDnP7tO/i2ZZnwp07dIvFndl8
+vsgOPUH9/wgLPlYLtXWpWGr3gmGysKtnDUDX1ZsYxGlHBzfrGO7OgaGdD4Ol+wnr
+tL7qmywCLtLoKTC9VuunUruVIxLZeIh8e8TwBHQ6sTK2kqMjSVtXv1oPxZQTJXSV
+YwfCEyAh1P3W1tbLKW4UaZYCiYK0bEmdzdRtN1WA+8tTIJVV++Hlv62OSN/jLVFM
+RDaN75vNn/y8nDt0uyxPAnRtKVMeCm3fPPy+NAQjggYO2MFqsQ0PAhizkA3vNRUm
+dMa9WvypngSunWTGHyQ8tBDKp3BxSHCJVLNbk70eNEJBZ3gs+aXTHjixmpa+pelK
+HnJuV70ew5JNI/cAW3a2ewcnXCrhFFehBFOY5rnzqWYpOfC6qi1srdJ0s2zFhFpv
+ajRvc8vr3i2ACJgHRfW6dcPQfag3299RzfaOzGy9Ff2YiTEUTvdNtbsQHbvDnjLS
+akEB5b9Cmw1wKdaeMn9JPDmnOWdcZ4Gp4h7Rs3G85+4qhNGKuATCls4JM/gQxU/Y
+7Rzg43S2r/cRn1IszmdGtcz9O1U3tJjUonFO8jbmv/Gnu8XXOhUIEfkPRYsZDdt/
+YVYiE2+utR0=
+=RYjo
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/ef7c0182/attachment-0001.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 18:09:21 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 18:09:21 +0000
+Subject: [R-pkg-team] r-bioc-metapod_1.22.0+dfsg-1_source.changes ACCEPTED
+ into unstable
+Message-ID: <179735816184.1224438.6578687505775248128@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 15 Dec 2026 18:37:46 +0100
+Source: r-bioc-metapod
+Architecture: source
+Version: 1.22.0+dfsg-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-metapod (1.22.0+dfsg-1) unstable; urgency=medium
+ .
+   * New upstream version
+Checksums-Sha1:
+ 87fdc02c167510d403119c700661487abfb67950 2135 r-bioc-metapod_1.22.0+dfsg-1.dsc
+ 8864b8994290a1aff5dc91c76d97db317f18fe22 26864 r-bioc-metapod_1.22.0+dfsg.orig.tar.xz
+ 67ed2cf148ae54bb64baeba7566318d222380332 3484 r-bioc-metapod_1.22.0+dfsg-1.debian.tar.xz
+ a10e48cd6886400e9ea014961571960fdbec892c 11801 r-bioc-metapod_1.22.0+dfsg-1_amd64.buildinfo
+Checksums-Sha256:
+ c490ea0a3cb2fdb68dce1f57a937ddf373629b665a47b6eed33117cae548c6fe 2135 r-bioc-metapod_1.22.0+dfsg-1.dsc
+ d79d477dffdc9d33e694cf98468993eadf308d865f219a8ff31c1452d6beea1f 26864 r-bioc-metapod_1.22.0+dfsg.orig.tar.xz
+ 3c029a5ed90aeacc4e3bebf3780d52c6cca6cd83f6be74dd12c350337b6d6c0c 3484 r-bioc-metapod_1.22.0+dfsg-1.debian.tar.xz
+ 7059fdf369acb17b26fc406105705d4fa844e6475fc0ba29f0be74850bc212db 11801 r-bioc-metapod_1.22.0+dfsg-1_amd64.buildinfo
+Files:
+ a498176edc3e426fbf136813528717c5 2135 gnu-r optional r-bioc-metapod_1.22.0+dfsg-1.dsc
+ e83c36200b56bff7c413721062d7aec3 26864 gnu-r optional r-bioc-metapod_1.22.0+dfsg.orig.tar.xz
+ 02a71c807710cc1826cf4c4dab6dfb17 3484 gnu-r optional r-bioc-metapod_1.22.0+dfsg-1.debian.tar.xz
+ f191749c853931dfdc38aeefcadb3e3f 11801 gnu-r optional r-bioc-metapod_1.22.0+dfsg-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmshfVMRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtE2vg//SgMhy1ju9Auu4AonFpktKuzHNRxT31By
+1D/xj5DY3clMjHVyThuPlC+3BPV77CMmEEBPUhPIZ9CdDYGLYirEoXKC1CZ6+aw+
+K9OE4pgzagF2mk0z3R7Q4zNOAblBTrENVgFejkBmEVEz4XBaXvCojk5S+0iN+HUO
+me6bHfZaQbPZ0zjV7uBaf5rARsMveWuxetesuHAd78KbTPYo7d3Oqt2cw5FKoYdT
++V0+rRx4LgKIH9yxPi2qD1vSdbO3Yw4PwQjMV0v7uluH083FDUD7d2ns5IRhJ1oO
+KxhHrAa9fRYax61bZ+QXg5kGXM6wg/AlZvZMKOt0XgxOgvGxOYj34B327qKmMzEB
+5RIvlc00SwqvMm1W13OCKzV+2iqmJoGb/rj+6eJDKyI9xMOwMba8NgzgRsH1yzE9
+98/ZwLvMhG9Fl1xE2vkwKMR6m3iN23r5HD9GkHd9V1/ps8Xe0rV+ehlCYPGy/DuB
+1nLKlgMFDsuGv8gTsrIBzYkxHejwmyYJYBZd0+wBqCBV5fisdbeLICdvAYuW9KAE
+pb+L3aB8SBmAz1cJhbiGgmzNR8+ikwPtbescKhtB3ok9AzZjw9+jyoZlWFG2syaQ
+jBf6tso/Y2j5d6Qt5jDnk5RPXBRFUJjSeK1KAurLjE4rGXGX5GxBy0L5YIFCA2S/
+F5d4mcsdwb4=
+=C/uK
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/4e2dffe5/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 18:09:28 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 18:09:28 +0000
+Subject: [R-pkg-team] r-bioc-pfamanalyzer_1.14.0+dfsg-1_source.changes
+ ACCEPTED into unstable
+Message-ID: <179735816843.1224438.3317428848582063230@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 15 Dec 2026 18:38:32 +0100
+Source: r-bioc-pfamanalyzer
+Architecture: source
+Version: 1.14.0+dfsg-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-pfamanalyzer (1.14.0+dfsg-1) unstable; urgency=medium
+ .
+   * New upstream version
+   * Disable i386 build in debian/salsa-ci.yml (routine-update)
+Checksums-Sha1:
+ 7314f5fc4fd87502d3054658191c44c7d6ad8938 2258 r-bioc-pfamanalyzer_1.14.0+dfsg-1.dsc
+ fc246b4058b9375c4b60894bcbc88aaa48d8b723 65428 r-bioc-pfamanalyzer_1.14.0+dfsg.orig.tar.xz
+ 944b188ee3feffec3ec2b5a0d2a2442f7c7f92be 3588 r-bioc-pfamanalyzer_1.14.0+dfsg-1.debian.tar.xz
+ 59f024f0aac01d423ed0dea4b47b10dff4eef9cd 12209 r-bioc-pfamanalyzer_1.14.0+dfsg-1_amd64.buildinfo
+Checksums-Sha256:
+ 3b338f09247657ce1e73532455191a6cbed75aa052b8c6aa6aa0c28a64cce8d1 2258 r-bioc-pfamanalyzer_1.14.0+dfsg-1.dsc
+ 46fdc05512c6f56490324249deb24a999560cac8163020d98b9ae811d06fb816 65428 r-bioc-pfamanalyzer_1.14.0+dfsg.orig.tar.xz
+ 862db07af1e45b6072ba1a16fe75c274c9bdb2dfad2c8da0338c5ebb61874c60 3588 r-bioc-pfamanalyzer_1.14.0+dfsg-1.debian.tar.xz
+ 62b1a761bf42751564df3f2f47e2e6e3087ab69886ff97633855e897431a2680 12209 r-bioc-pfamanalyzer_1.14.0+dfsg-1_amd64.buildinfo
+Files:
+ 66fe57f68b75ec036df6a2f490886362 2258 gnu-r optional r-bioc-pfamanalyzer_1.14.0+dfsg-1.dsc
+ 9b5f4aa5ed9f5614fc0ecbdf98e87e6c 65428 gnu-r optional r-bioc-pfamanalyzer_1.14.0+dfsg.orig.tar.xz
+ 16655638d727b1a9efcb8d97d64f4609 3588 gnu-r optional r-bioc-pfamanalyzer_1.14.0+dfsg-1.debian.tar.xz
+ 3ae6405e968aef457f6adc053b7955d1 12209 gnu-r optional r-bioc-pfamanalyzer_1.14.0+dfsg-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmshfSsRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtHerw/7BYhgy4WBiHU+AK0fDUjeWIK3z0VYdkpl
+LBszOr92M9QAu8zf1tgs9J8PIz7JNE+JOw05YLhDl1dfBO3b6kHqjba8zcHzIcNt
+DKzJ1oCStxWzrKiJyNeYoldM7Yty7qR9aBhe5ZrG7F2IalIeDzk8PkVQ0Lyt9Zi7
+qrYFd0AMVzTJ7HkV2EzZ8Fk8ifGZyFwzBjZjxHD3FEF5c2+CY9l6gX9Ozq8Yvriz
+aYoO2ZZHYCP22mX3kZCf/yqWOxbv2PD4ZiIXGbsZohcLOaU58PmcXIymmdRbP/MA
+d0fvL4R1RguqmMYMKwezoeYwE7x9wc9wZWkwPLgr4kpcY4155Z4RHDVUQRX71Phu
+ERQxkJRkv79mxKp+C+2s3zXg8CfpmXrB3MdisaTclKSuBHOkJd8KX+UjAqyeedza
+tnlFgtknJc0YU47P+QBYH1wKTOm2t58BnZ6wb9mkwJjxRvFioVwKSimio6FRGmQ6
+aYARtrxOfUFHfgOe/YR5akxJSYwJDY2qfzhSrVcNcJZgUO16U/F0m8Fo7EIj9nTk
+1+opVMRsBsCHCi3j7zbolt4mMnboHCy/Iv8iX0iftvhvx+b/WlwrMoJK6EfA/EcP
+JeC8cEJ0tQ8JQIE15JO9i6WkFEJ/QCAiFVq6hL/1q9fbfGe38xjeLve4ffsBS+xR
+THFYhWb2P9Y=
+=sBra
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/05b95c3c/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 18:09:34 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 18:09:34 +0000
+Subject: [R-pkg-team] r-bioc-preprocesscore_1.76.0+dfsg-1_source.changes
+ ACCEPTED into unstable
+Message-ID: <179735817480.1224438.1986597808140054604@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 15 Dec 2026 18:43:57 +0100
+Source: r-bioc-preprocesscore
+Architecture: source
+Version: 1.76.0+dfsg-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-preprocesscore (1.76.0+dfsg-1) unstable; urgency=medium
+ .
+   * New upstream version
+   * d/copyright: Fix license
+Checksums-Sha1:
+ cf7b604bd5285cf4fec1d4c40976b36cb18ab74e 2206 r-bioc-preprocesscore_1.76.0+dfsg-1.dsc
+ 54b832e4eea5da96887df3e568130379afe25f7e 74804 r-bioc-preprocesscore_1.76.0+dfsg.orig.tar.xz
+ 375d0926fbaf57cb80ee1bf81e082b83d15f2db6 2984 r-bioc-preprocesscore_1.76.0+dfsg-1.debian.tar.xz
+ 69cd32f6d271206a534d7d6aa4e902743870ada3 11779 r-bioc-preprocesscore_1.76.0+dfsg-1_amd64.buildinfo
+Checksums-Sha256:
+ 4a7122e354d93b3a88f3ee141c0b36d5ec40e9bede25ebbf57e76f56b72c0681 2206 r-bioc-preprocesscore_1.76.0+dfsg-1.dsc
+ 00c1097edb3ef6e87e738b81d661abaf157738cb1640eeed3d662b6783e9daf2 74804 r-bioc-preprocesscore_1.76.0+dfsg.orig.tar.xz
+ 02043f3a1b87ff680ce826bc64a28141f4e8f5e2b348d2c1e1c88d97700c94ff 2984 r-bioc-preprocesscore_1.76.0+dfsg-1.debian.tar.xz
+ a1e7662e1442800e87ec05a97ee0b84003223ffbbe4d8f29f6f2ed3117ecbf04 11779 r-bioc-preprocesscore_1.76.0+dfsg-1_amd64.buildinfo
+Files:
+ 7130b40376f69ed1d72f933e51b33e78 2206 gnu-r optional r-bioc-preprocesscore_1.76.0+dfsg-1.dsc
+ e0a02ea068c7c1b83d0b0afc0a368166 74804 gnu-r optional r-bioc-preprocesscore_1.76.0+dfsg.orig.tar.xz
+ e2bf8df487f1245b60f4261c68c595eb 2984 gnu-r optional r-bioc-preprocesscore_1.76.0+dfsg-1.debian.tar.xz
+ 3484e11f63d827864e699b14b90a5ef4 11779 gnu-r optional r-bioc-preprocesscore_1.76.0+dfsg-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmshfdQRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtHGVg//WU21jc2HT+nEXt9HJ0D22vg9w6kROdUX
+JHm2Mfj8N4qhs6uTuasdDgDQ9HPWKevoZuS4HW2uSfUQnDcWQahN9sDGwvoERTxA
+PE7FUbz1EetjamR287Ehc5uG5M7FXqG7R56B7fTY/hbxnqk15iHfuxVnEMQjzQ4R
+KTLHzhCE5YkHhvj7DaRqCETd2GGhd0lYJ/w+Bgla8PalKSsBgsl5JVwaiWVUXaV6
+pe0z6oCWA8L20b1qiU7n4JW4AAS6zOVa5OZl98tippUVtaHEsbDvao389q+xRhGy
+OyjEtKnCnjdqyW1NciaLsjkUMeZxe97lKfmYuJhGtiHH0Bpn0ts9MhR7uMqHFsBj
+GgDiVuUvu0unPcbvf8YUv/3+1m28J6BLfh93QatqGqWXpJRDZQeWkQubXX4o5zOt
+sJ0GIf1zd9vPBBDG21b9+eKMb2TTsS8vt7CgOJwS+HKcViDwnUj4LkhOD3K/eOVW
+s5Py0mK5ez0pkQewdROMlvmT5pV9UEYAyQoShoZ1OXEooKbTg6LpJlvxYCd98Cvb
+rwwpTyZBD8wgtYHTtZh4/14N82Y0IO1uStF9+KW1yV/4dlts316YSFKemHDFAU73
+7VC5grDlNqSNzZYCI1QaA8k91/MITXHovJlmiob+1bm3u1FiIPNmWb4XVLr6LMwv
++QG5x7uuwaE=
+=6qlR
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/52efc083/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 18:50:16 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 18:50:16 +0000
+Subject: [R-pkg-team] r-bioc-mergeomics_1.42.0-1_source.changes ACCEPTED
+ into unstable
+Message-ID: <179736061693.1245144.856054942213795027@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 15 Dec 2026 18:38:05 +0100
+Source: r-bioc-mergeomics
+Architecture: source
+Version: 1.42.0-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-mergeomics (1.42.0-1) unstable; urgency=medium
+ .
+   * Team upload.
+   * New upstream version
+   * Disable i386 build in debian/salsa-ci.yml (routine-update)
+Checksums-Sha1:
+ 9ca187a1cd757e5a6e03e51e3e7371d14fe3ab52 2129 r-bioc-mergeomics_1.42.0-1.dsc
+ f01255a2e7cd3dd40e73978bad4025862f87305d 3358909 r-bioc-mergeomics_1.42.0.orig.tar.gz
+ c1ae6ab1ffefa03260c3182f0fd1cfe98ada7748 3704 r-bioc-mergeomics_1.42.0-1.debian.tar.xz
+ 0b954f6df88f005e7e7291c7e912fcb0e12b3c74 11347 r-bioc-mergeomics_1.42.0-1_amd64.buildinfo
+Checksums-Sha256:
+ 6a16280052d3ad35cb762a47962c1ad88c6dbff141baa78fae16dca1a75618a6 2129 r-bioc-mergeomics_1.42.0-1.dsc
+ 7b562a9caa71a853819bdf08eafbdeb14f47a0940141e2d5f03f532743550aeb 3358909 r-bioc-mergeomics_1.42.0.orig.tar.gz
+ 73bcbb94aefe181c8e2f8064a034072b77c22c4a9616698c98c493af3ca4c553 3704 r-bioc-mergeomics_1.42.0-1.debian.tar.xz
+ e6422b048b707aebbdf569d800bdff585ef7a42e77635e1313db67b38ebf0970 11347 r-bioc-mergeomics_1.42.0-1_amd64.buildinfo
+Files:
+ 36697264e0f80767246f73f9581d2d11 2129 gnu-r optional r-bioc-mergeomics_1.42.0-1.dsc
+ 796341f87163e8637207f0450513c711 3358909 gnu-r optional r-bioc-mergeomics_1.42.0.orig.tar.gz
+ 9f9e8ca641459c49b253316826b0a747 3704 gnu-r optional r-bioc-mergeomics_1.42.0-1.debian.tar.xz
+ 57070eb12281932a9f7d63413612897e 11347 gnu-r optional r-bioc-mergeomics_1.42.0-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmshfykRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtGaJhAAimf84brgmACs562+ZlUYBluNWAVh1GWV
+I4SATybFeeiHvbIP/7L7+zUHO0/s8ZDn3GrA8nykA/6FjPVUYYXZ3p8EnZ+Ad87c
+1hQuXqB+Rr6hN1GlqnvSSWc1S3CYJ7BbO3Mgu5ZYJu7Bv3FYkBmn3HhkgRB89fM0
+9bFFguh9MwahlNBn6dblLtk3vB+xL+hPO8HHbxRFfMQgyPqub/CSyzGiMv0auGF+
+QCaO8kXgkEI890dlG+equwfTIhenRxy/oVuE4ZMTMWg2LZEKbWpaTUmBcMNvx5tn
+OWPxrVikZr3cDvhdPQp0mtUDsIikvH+Yyc1bIZtse8EEfanEj6T3o4shwjHuUzEN
+NbVnITXmQVdKRR+mLCwcdIZXMsnGfKlGFybhgmV3uN866LfIXVQyilhJXbxA05e5
+06f/bZR7nbrgWO2QC82tM35jLb59lZSVNd82rl0gZCx8SBxpE3EpP600Od902+Tj
+v4osCkOfv1lR7+JFdhH2AlcODDbYNshRpaKuappsC/n2+tdEseiloqx+q063BGkw
+KqyC+r5lZM5g9kdz7azbe6Jjfii9ALdv0nGk89OG8WlXoVU5aLLuji0f8kUkY7C6
+uqAuRvJJOGabGLUpkkWIg+Lav+QYHneXMFkCVcbpFMYmwtM6NDQOLMsuXtlICIQm
+Lx20gPO7IHE=
+=p52W
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261215/3bb935f8/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 15 20:17:33 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 15 Dec 2026 20:17:33 +0000
+Subject: [R-pkg-team] Processing of
+ r-bioc-tximport_1.42.0+dfsg-1_source.changes
+Message-ID: <cd979a9de3fb64927875fd7f8e0ee4e0@usper.debian.org>
+
+r-bioc-tximport_1.42.0+dfsg-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-tximport_1.42.0+dfsg-1.dsc
+  r-bioc-tximport_1.42.0+dfsg.orig.tar.xz
+  r-bioc-tximport_1.42.0+dfsg-1.debian.tar.xz
+  r-bioc-tximport_1.42.0+dfsg-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
