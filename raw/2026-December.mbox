@@ -32801,3 +32801,1346 @@ optout
 An HTML attachment was scrubbed...
 URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261223/cf0d982c/attachment.htm>
 
+From ftpmaster at ftp-master.debian.org  Wed Dec 23 07:53:25 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Wed, 23 Dec 2026 07:53:25 +0000
+Subject: [R-pkg-team] Processing of r-cran-gstat_2.1-7-1_source.changes
+Message-ID: <a459f906471cd25e69ff5a74c56ef741@usper.debian.org>
+
+r-cran-gstat_2.1-7-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-cran-gstat_2.1-7-1.dsc
+  r-cran-gstat_2.1-7.orig.tar.gz
+  r-cran-gstat_2.1-7-1.debian.tar.xz
+  r-cran-gstat_2.1-7-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From 1527705 at pamer.pe  Wed Dec 23 07:58:43 2026
+From: 1527705 at pamer.pe (December Winactie)
+Date: Wed, 23 Dec 2026 07:58:43 +0000
+Subject: [R-pkg-team] =?utf-8?q?Pakjesavond_komt_eraan=3A_maak_kans_op_?=
+ =?utf-8?b?4oKsMjUwIGJpaiBMaWRs?=
+Message-ID: <autogen-java-605caa64-600b-409f-b569-151167cb02d7@google.com>
+
+unsub
+
+
+optout
+-------------- next part --------------
+An HTML attachment was scrubbed...
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261223/47a1f28b/attachment-0001.htm>
+
+From ftpmaster at ftp-master.debian.org  Wed Dec 23 08:22:04 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Wed, 23 Dec 2026 08:22:04 +0000
+Subject: [R-pkg-team] r-cran-gstat_2.1-7-1_source.changes ACCEPTED into
+ unstable
+Message-ID: <179801412448.1172764.678170386047806269@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Wed, 23 Dec 2026 16:41:07 +0900
+Source: r-cran-gstat
+Architecture: source
+Version: 2.1-7-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Charles Plessy <plessy at debian.org>
+Changes:
+ r-cran-gstat (2.1-7-1) unstable; urgency=medium
+ .
+   * Team upload.
+   * New upstream version
+   * Restore the packaging to the defaults (routine-update)
+   * Remake debian/control with 'dh-update-R -r' (routine-update)
+   * Restrict to R packages team core architectures (routine-update)
+   * Disable i386 build in debian/salsa-ci.yml (routine-update)
+   * Prevent autopkgtest on 32-bit and s390x architectures where test
+     dependencies are unavailable (routine-update)
+   * debian/copyright: document src/nsearch.c (Steve Joyce, GPL).
+Checksums-Sha1:
+ af3a7befb117c0571362237002bf906b554b71ad 2347 r-cran-gstat_2.1-7-1.dsc
+ 9a855ee7d68743b8a3f0451cab4a4f7e9937f496 2316086 r-cran-gstat_2.1-7.orig.tar.gz
+ f2b5980c166fadfd241bc5e28524a025057e081d 4232 r-cran-gstat_2.1-7-1.debian.tar.xz
+ f7c98948f7836d5b8834df8055fb8ef77d91368f 14407 r-cran-gstat_2.1-7-1_amd64.buildinfo
+Checksums-Sha256:
+ ead62dc132d208c81e6ddfa54fe7640896d9359dc5b6e601f7ff916edd910f42 2347 r-cran-gstat_2.1-7-1.dsc
+ 5034626f09b67ee494d0aa8863733cec60388a3c1d1e73421845dbf1b1df8830 2316086 r-cran-gstat_2.1-7.orig.tar.gz
+ 44c9acd7361467fa0c9f45cb8e6b0b29e1c008d344e72f62cf9a53f2468b533c 4232 r-cran-gstat_2.1-7-1.debian.tar.xz
+ 208764832de791860134016f5b58897315170ad32e7d28df3126ccfa1f78a875 14407 r-cran-gstat_2.1-7-1_amd64.buildinfo
+Files:
+ 3ff46823ec50db4d02a6ebc69c256d70 2347 gnu-r optional r-cran-gstat_2.1-7-1.dsc
+ e094ddae207098603f141425ae95235c 2316086 gnu-r optional r-cran-gstat_2.1-7.orig.tar.gz
+ 7ec5c94d57cb5d038f28a1c4dfcd653b 4232 gnu-r optional r-cran-gstat_2.1-7-1.debian.tar.xz
+ 74557d2bccbe9787de7446a76b18d71c 14407 gnu-r optional r-cran-gstat_2.1-7-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJGBAEBCgAwFiEEc0cUmcxg7Z7ugFlGxb1sjyKV1QIFAmsre4MSHHBsZXNzeUBk
+ZWJpYW4ub3JnAAoJEMW9bI8ildUCwqAQALDispCSTlA7NUym0QhS0FkIYkliSEuV
+RoQSOwQB/jasSbYJdTk0LC3zIV0SVBSYi8EDcr0A5VxZY1uRXeQF35OmW6wsY69W
+qskK8DORc6V0XWflKrQBXdhSb6m7bYuPWh+Aysl2GsHB8ktU331ktBjFYijXumOG
+VFF58LwNBcO4mLrnDEH1fIQYU+Gfs0PgC0rRN+pzQEqBVaCx8wMBdgPLuo5Zau6r
+oV/ZLvfpDLuMbmQhhdbFx9G4fYpLYWfrggn3eG3A6r0qlw6pcu/NAgNszsMW3UwX
+I/c1NAjvP3TW17N+oYMGkwSQimRqfnvLJsp5oTsT/BpUYLc6/UP/Z5WqnxeUzNkQ
+xNkabgnPWv0WYoNlVEawTvmjL4Q5qnQqtOr3pi+kkhHHFg+fMLfHPaMmO2+OCK9C
+pbAiacd2jik1F50TwehhgGNf0hspQQ4Vmb9iDzkUBt2ojTotJEONiB0ZluRxztkn
+NLPlDKOXyLk3TktYBdhSXwvPnbA8wQ3ef0slmloddca44vZlfzj2hXKmfo+buzWk
+EDxlSLvx2i6L6/bi3U+zpIBw+RTUAhfOiGtXwiwHND3WutGdlKBpodrRBPEHxxxw
+7MZLN9/jdksDkK8bFy3Op+WoNgarZYpjOb5rrcWcTEPE7sj5HB43vm+ujAnzfp3a
+/EwNIJlDjwVs
+=hV4+
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261223/363ab11b/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Wed Dec 23 08:23:35 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Wed, 23 Dec 2026 08:23:35 +0000
+Subject: [R-pkg-team] Processing of
+ r-cran-hardhat_1.4.4+dfsg-1_source.changes
+Message-ID: <5b4199926c9e2b130453edd00aaa7bfd@usper.debian.org>
+
+r-cran-hardhat_1.4.4+dfsg-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-cran-hardhat_1.4.4+dfsg-1.dsc
+  r-cran-hardhat_1.4.4+dfsg.orig.tar.xz
+  r-cran-hardhat_1.4.4+dfsg-1.debian.tar.xz
+  r-cran-hardhat_1.4.4+dfsg-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Wed Dec 23 08:34:44 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Wed, 23 Dec 2026 08:34:44 +0000
+Subject: [R-pkg-team] r-cran-hardhat_1.4.4+dfsg-1_source.changes ACCEPTED
+ into unstable
+Message-ID: <179801488467.1181307.440072012496760331@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Wed, 23 Dec 2026 17:08:49 +0900
+Source: r-cran-hardhat
+Architecture: source
+Version: 1.4.4+dfsg-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Charles Plessy <plessy at debian.org>
+Changes:
+ r-cran-hardhat (1.4.4+dfsg-1) unstable; urgency=medium
+ .
+   * Team upload.
+   * Use uscan v5 CRAN template. (routine-update)
+   * New upstream version
+   * Restore the packaging to the defaults (routine-update)
+   * Remake debian/control with 'dh-update-R -r' (routine-update)
+   * Restrict to R packages team core architectures (routine-update)
+   * Disable i386 build in debian/salsa-ci.yml (routine-update)
+   * Prevent autopkgtest on 32-bit and s390x architectures where test
+     dependencies are unavailable (routine-update)
+Checksums-Sha1:
+ 8bb8c7ac2f5a1c541e03d465667d6e8d234f604b 2461 r-cran-hardhat_1.4.4+dfsg-1.dsc
+ 66e6a9f8066450ace1311f23b5f2d852ff9e240f 364388 r-cran-hardhat_1.4.4+dfsg.orig.tar.xz
+ 773161e431f4d357a618a37caa8b38cab4924820 3528 r-cran-hardhat_1.4.4+dfsg-1.debian.tar.xz
+ 5a6d5ab10164f2235b0ce6316c8f3205431e8092 11522 r-cran-hardhat_1.4.4+dfsg-1_amd64.buildinfo
+Checksums-Sha256:
+ d3ad0d914983fde74f10cb64ce8d9ff03866bf7620e9e11abf9ff30867f7a83a 2461 r-cran-hardhat_1.4.4+dfsg-1.dsc
+ 309052eae2fbad1bff4e565f8fec086cc1b93a2f9b38df5c04fb27c9e4143ea6 364388 r-cran-hardhat_1.4.4+dfsg.orig.tar.xz
+ 2156b7c6d2d5fb6cb1739610cf4e3d2aa5af4939f6a98e5548a372a224486582 3528 r-cran-hardhat_1.4.4+dfsg-1.debian.tar.xz
+ 04cdfa8d82bf3df5ecfce7b683a0a82280add959c230c7dae997aa53252b5df7 11522 r-cran-hardhat_1.4.4+dfsg-1_amd64.buildinfo
+Files:
+ 95e29fc4d6dc3e8f005d85ea65b41757 2461 gnu-r optional r-cran-hardhat_1.4.4+dfsg-1.dsc
+ fb5a485d2da27ff442dcad41be2eb9eb 364388 gnu-r optional r-cran-hardhat_1.4.4+dfsg.orig.tar.xz
+ a72d1b69368d5ce2a2b7b53f6ef17314 3528 gnu-r optional r-cran-hardhat_1.4.4+dfsg-1.debian.tar.xz
+ be3d2d60bf589ffb04b159736c5a0480 11522 gnu-r optional r-cran-hardhat_1.4.4+dfsg-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJGBAEBCgAwFiEEc0cUmcxg7Z7ugFlGxb1sjyKV1QIFAmsrgj0SHHBsZXNzeUBk
+ZWJpYW4ub3JnAAoJEMW9bI8ildUCirwP/3iTGw3VOo7/YDbdS4lw5s/NxSWe/zB4
+irEjarwYGDGezIxeBiFsY4pE14/ajTQjGTRZcu1EYAgnqMvuZ94t8b0iEmzY3mTX
+QRDWy/ubnO+IHVNd37QE63IneK509j5N4kleYFysBZzAzJz/mrnx8PRhv8orCMij
+AMcbYcdRuMym5rnwlqi+xBa+n8GxyNEpVWadsLgrdtPQsND8oRzZCp0MSFSQi8hi
+cVbqa7cGP6vkCZr9IcsZb6qV9P1OgNWEdQbsWfNQ2VHNvyhYkzcTei0Xvx3E7S8r
+uoVTJLAAi//emTLw+A0hFEkkntQFW7co06ZoiN3Hu9tsyx8VzwTrnrzC1AUfrKdH
+HR3t3/dNy9IiNuRp66IK7tQp/KZq3WcrXUKN5UnUNMHQ6j4JEQL2ygTzMD7GBOuM
+OGA+VCAKlR9L5EJklaiCayjaVuF/dqKKxlIuBrEGkdKrWKDQpFhNCpn1tS3T0Wux
+rwXasAF56btV6sMtJlM914cFG5Lfrf7ogPe2nX6chINrhkneogzAPswbD4Xsfxmq
+hphU/UKm9fcjmbg914xGbWpOvj/kc8Qnzvw2P0XWyYc6cg+zAZIR6+8fFwlpUJ2N
+kk2tV3cr5BaqeNgCTLm9jYVSAKy7LyMEmPXeA9BeGELu2b/eYVi2aMcwQml7m53f
+YstYzO1OZWHS
+=LZpu
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261223/693da8da/attachment.sig>
+
+From rp18270003 at bachilleresdesonora.edu.mx  Wed Dec 23 08:20:35 2026
+From: rp18270003 at bachilleresdesonora.edu.mx (Collectief Inkoopteam)
+Date: Wed, 23 Dec 2026 08:20:35 +0000
+Subject: [R-pkg-team] =?utf-8?q?750_euro_cashback_per_installatie=2C_via_?=
+ =?utf-8?q?de_inkoopronde_in_uw_gemeente?=
+Message-ID: <autogen-java-0235fa0e-6a7e-48c8-b79b-f2195fb5237f@google.com>
+
+unsub
+
+
+optout
+
+-- 
+*AVISO DE POL?TICA DE USO Y PRIVACIDAD*: La informaci?n contenida en este 
+correo electr?nico y/o en los archivos adjuntos, es de car?cter 
+confidencial e institucional para el uso exclusivo de la(s) persona(s) o 
+entidad(es) a la que va dirigido. Si usted no es el destinatario original, 
+se le notifica que cualquier difusi?n, copia, distribuci?n o uso de esta 
+comunicaci?n est? estrictamente prohibida por la Ley. Si recibi? este 
+mensaje por error, por favor notifique de inmediato al remitente y 
+elim?nelo. Lo anterior, de conformidad con lo establecido en la Ley General 
+de Protecci?n de Datos Personales en Posesi?n de Sujetos Obligados y la Ley 
+de Protecci?n de Datos Personales en Posesi?n de Sujetos Obligados del 
+Estado de Sonora. Puede consultar nuestra Pol?tica de Uso y Privacidad en 
+el siguiente enlace: https://cobach.sonora.gob.mx/ 
+<https://cobach.sonora.gob.mx/> o directamente en el sitio web 
+https://www.sonora.gob.mx/gobierno/politicas-de-uso-y-privacidad 
+<https://www.sonora.gob.mx/gobierno/politicas-de-uso-y-privacidad>.
+-------------- next part --------------
+An HTML attachment was scrubbed...
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261223/2f14c281/attachment.htm>
+
+From ftpmaster at ftp-master.debian.org  Wed Dec 23 12:22:53 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Wed, 23 Dec 2026 12:22:53 +0000
+Subject: [R-pkg-team] Processing of
+ r-cran-openssl_3.0.0+dfsg-1_source.changes
+Message-ID: <e09e4cfc8d781ac9311bb3e946316e0f@usper.debian.org>
+
+r-cran-openssl_3.0.0+dfsg-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-cran-openssl_3.0.0+dfsg-1.dsc
+  r-cran-openssl_3.0.0+dfsg.orig.tar.xz
+  r-cran-openssl_3.0.0+dfsg-1.debian.tar.xz
+  r-cran-openssl_3.0.0+dfsg-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Wed Dec 23 12:34:16 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Wed, 23 Dec 2026 12:34:16 +0000
+Subject: [R-pkg-team] r-cran-openssl_3.0.0+dfsg-1_source.changes ACCEPTED
+ into unstable
+Message-ID: <179802925657.1322721.6629945488250509742@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Wed, 23 Dec 2026 13:08:28 +0100
+Source: r-cran-openssl
+Architecture: source
+Version: 3.0.0+dfsg-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Closes: 1105644
+Changes:
+ r-cran-openssl (3.0.0+dfsg-1) unstable; urgency=medium
+ .
+   * New upstream version
+     Closes: #1105644
+   * Prevent autopkgtest on 32-bit and s390x architectures where test
+     dependencies are unavailable (routine-update)
+   * d/copyright: Add src/bcrypt/*
+   * Decompress gzipped test fixtures before running autopkgtests
+Checksums-Sha1:
+ 60a0daf72a6d2f5a384bcfe225a211b98c2e52da 2279 r-cran-openssl_3.0.0+dfsg-1.dsc
+ 1aac943c1d5b29a99a377db78a966228acf6ffb8 146304 r-cran-openssl_3.0.0+dfsg.orig.tar.xz
+ cf838b881c7f8e5b77a619b94c2baddc179325ee 5232 r-cran-openssl_3.0.0+dfsg-1.debian.tar.xz
+ 76145fb788c6fc63e70886df39efdd9389a9c333 11696 r-cran-openssl_3.0.0+dfsg-1_amd64.buildinfo
+Checksums-Sha256:
+ 33ceced31f250df7e562191a5a80fc55535d849f6ec00533b6174a78002939bf 2279 r-cran-openssl_3.0.0+dfsg-1.dsc
+ c96af3934c5da5bc203613a54f83320438d60b0a1dc51f84b74fdaa798ad318c 146304 r-cran-openssl_3.0.0+dfsg.orig.tar.xz
+ d54a123112d91e42cb1c250586a0f42cdcac519039674dffccfc18148417bae5 5232 r-cran-openssl_3.0.0+dfsg-1.debian.tar.xz
+ 132812ff2cd6e029f46ab80bd6fb5f9d848423a9efe0eff78337b264d26f7dde 11696 r-cran-openssl_3.0.0+dfsg-1_amd64.buildinfo
+Files:
+ ef1c560a671848b31885e0adf7d2a2f5 2279 gnu-r optional r-cran-openssl_3.0.0+dfsg-1.dsc
+ dc7b87b17fc6f1cf4b8f02fd3a3e7484 146304 gnu-r optional r-cran-openssl_3.0.0+dfsg.orig.tar.xz
+ d105ee5f71bd7825c6be171637faa516 5232 gnu-r optional r-cran-openssl_3.0.0+dfsg-1.debian.tar.xz
+ 76f1266e3d42348072a53298916b5c14 11696 gnu-r optional r-cran-openssl_3.0.0+dfsg-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmsruoIRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtFBXA//cKR9nfzIxvPZolVK7lDmwirBbu714+mK
+aXeFt/g4fAYDRndSDEWTWGoRuB4ambloTHvTia3VTrz/R42K3UBL2svvlnovE9Rl
+BGc5gQWGOmej9gLvrilDph1W6eKLaIXPIuDCabDAYGPy1R0QhSK80EGiGXu1MZ7Z
+silun2OJV1PGux/g8SEfHIAhYEezUCZ2XOlJ6Qm+/zbulTS/xXIgr71BwDNZga0e
+Mjxdc+bYmkEyIJ6kAImOhxfyFn4P0B1zRIsrddHd9LK7xycvMSQ54/XZ89NNwy24
+VSW/6f+kUR8iLwaKxWozuv3XLVjY6wwE9lboJgBMOr0uCen2i/jh/RN9SuQKUyBy
+s56RJjLbGD+GNLmtaMuJbvLInO3jpak1j5GeZ0D4sm7UZyhkygFwpPRDh6aKc/yx
+v6UUWnYwOoutgwHWcfN3qFg9x5Ufqsk+Htzl1nkMWY5/7SjyOFecWvzfApBV/4Pm
+DCqxbYDGFNeY9aRgA/2um04s8YhTEOieKxKUJS+Byz/X62yBs49tWz45RlIWBiwA
+XirCYfbe3YdVDF+GTJ5F/XQMT7l8Vp6ggDy0fxZu8uWMg3vmoGeJoSPH2iMoNahD
+EO9n8cDFdWux2wfvZAKxOkb8XT6Ao2loFvkA35/mXFvBX27CJ8Gq6zfalPeDhARH
+rC9F9CeROPE=
+=p8IU
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261223/92ae96e3/attachment.sig>
+
+From owner at bugs.debian.org  Wed Dec 23 12:37:02 2026
+From: owner at bugs.debian.org (Debian Bug Tracking System)
+Date: Wed, 23 Dec 2026 12:37:02 +0000
+Subject: [R-pkg-team] Bug#1105644: marked as done (r-cran-openssl: FTBFS
+ with make --shuffle=reverse: make: *** [debian/rules:4: binary] Error 25
+ shuffle=reverse)
+References: <179802925666.1322721.11665118679213099016@fasolo.debian.org>
+ <aCOZ8vLdOkj49axr@grub.nussbaum.fr>
+Message-ID: <handler.1105644.D1105644.17980292582690058.ackdone@bugs.debian.org>
+
+Your message dated Wed, 23 Dec 2026 12:34:16 +0000
+with message-id <179802925666.1322721.11665118679213099016 at fasolo.debian.org>
+and subject line Bug#1105644: fixed in r-cran-openssl 3.0.0+dfsg-1
+has caused the Debian Bug report #1105644,
+regarding r-cran-openssl: FTBFS with make --shuffle=reverse: make: *** [debian/rules:4: binary] Error 25 shuffle=reverse
+to be marked as done.
+
+This means that you claim that the problem has been dealt with.
+If this is not the case it is now your responsibility to reopen the
+Bug report if necessary, and/or fix the problem forthwith.
+
+(NB: If you are a system administrator and have no idea what this
+message is talking about, this may indicate a serious mail system
+misconfiguration somewhere. Please contact owner at bugs.debian.org
+immediately.)
+
+
+-- 
+1105644: https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1105644
+Debian Bug Tracking System
+Contact owner at bugs.debian.org with problems
+-------------- next part --------------
+An embedded message was scrubbed...
+From: Lucas Nussbaum <lucas at debian.org>
+Subject: r-cran-openssl: FTBFS with make --shuffle=reverse: make: *** [debian/rules:4: binary] Error 25 shuffle=reverse
+Date: Tue, 13 May 2025 21:13:54 +0200
+Size: 5068
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261223/53b56160/attachment.eml>
+-------------- next part --------------
+An embedded message was scrubbed...
+From: Debian FTP Masters <ftpmaster at ftp-master.debian.org>
+Subject: Bug#1105644: fixed in r-cran-openssl 3.0.0+dfsg-1
+Date: Wed, 23 Dec 2026 12:34:16 +0000
+Size: 7247
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261223/53b56160/attachment-0001.eml>
+
+From ftpmaster at ftp-master.debian.org  Wed Dec 23 18:05:52 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Wed, 23 Dec 2026 18:05:52 +0000
+Subject: [R-pkg-team] Processing of r-cran-devtools_2.5.2-1_source.changes
+Message-ID: <8fcce419fd67ce2b650813873a078231@usper.debian.org>
+
+r-cran-devtools_2.5.2-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-cran-devtools_2.5.2-1.dsc
+  r-cran-devtools_2.5.2.orig.tar.gz
+  r-cran-devtools_2.5.2-1.debian.tar.xz
+  r-cran-devtools_2.5.2-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Wed Dec 23 18:19:58 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Wed, 23 Dec 2026 18:19:58 +0000
+Subject: [R-pkg-team] r-cran-devtools_2.5.2-1_source.changes ACCEPTED into
+ unstable
+Message-ID: <179804999875.1572322.11778580262999692006@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Wed, 23 Dec 2026 18:49:27 +0100
+Source: r-cran-devtools
+Architecture: source
+Version: 2.5.2-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-cran-devtools (2.5.2-1) unstable; urgency=medium
+ .
+   * Use uscan v5 $template template. (routine-update)
+   * New upstream version
+   * Standards-Version: 4.7.4 (routine-update)
+   * Disable i386 build in debian/salsa-ci.yml (routine-update)
+   * Prevent autopkgtest on 32-bit and s390x architectures where test
+     dependencies are unavailable (routine-update)
+   * Drop 'Rules-Requires-Root: no' from d/control (routine-update)
+   * Add debian/lrc.config
+Checksums-Sha1:
+ 38160863a9ad6eefb9c8be3aa1b9db6141a34729 3038 r-cran-devtools_2.5.2-1.dsc
+ c3acfcc7cc48a688650969c56a67c30c42c77a9c 412614 r-cran-devtools_2.5.2.orig.tar.gz
+ 57f1248ada65bdd86446fb25f81b2759d5cc564b 4548 r-cran-devtools_2.5.2-1.debian.tar.xz
+ 14d379974bea0660246fe939e58769ccdcb8d9f0 15441 r-cran-devtools_2.5.2-1_amd64.buildinfo
+Checksums-Sha256:
+ 0f4a37c07736cb97536302a211b6b5382fde45840d434e594a17d01a27b6c9e1 3038 r-cran-devtools_2.5.2-1.dsc
+ f677dd7d527f0e2184818edfba9bb45668e2985b76b4f5517c7ad6cff42317a2 412614 r-cran-devtools_2.5.2.orig.tar.gz
+ 8b8e806567656ef3000e5ac8ec6d88acce1cf0f3dc1b49d46f8f1df181e17d1b 4548 r-cran-devtools_2.5.2-1.debian.tar.xz
+ 6ec8927a90783ae061a59b9d447c211ff1c0c8b912f86316d0e848aa49806be6 15441 r-cran-devtools_2.5.2-1_amd64.buildinfo
+Files:
+ 506f156cd8602721aa0dc72a59adcf21 3038 gnu-r optional r-cran-devtools_2.5.2-1.dsc
+ ea50645bc1402d6c746aff77f0c22c8e 412614 gnu-r optional r-cran-devtools_2.5.2.orig.tar.gz
+ 62769f4882a686af7a9164b2a4af6e48 4548 gnu-r optional r-cran-devtools_2.5.2-1.debian.tar.xz
+ 89bababe50781c16e1666929433f9767 15441 gnu-r optional r-cran-devtools_2.5.2-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmssCx4RHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtEjhA//UIIY1V32NvHlQwrm/KwY1xNF9ZvS4xlZ
+6OokXtAibTR7TmQkgnn4K6ZQPpVR3Rdr/9XP4F/CmAmOamRDnZq9K+wRwrGMmzcq
+o+kJ9+4D1gsQJG8kdTG18R3+DuTK+Kz8UAUgz0T8ii+ExSP74IcnEqakSdKyyyz8
+EsAwmVykSZfkZ6njAoGAVeegvEXLYoHFEWBIF08GYe5t6v69Du+Lya7jy5cUERRU
+bYXsICjY1EUXxSmrrTO1KqX6ldEeMM8fJO0GMSc7cYU0b0bnp+dRjpWAz/Ua2oHt
+ecHKp2kmGWCekEZgJzVRkESDgdz4y5Lg2gENVjqPLgGyd1o0Ie2b/Sw8NBJHYF73
+8MLiq0ScEtFpDGqHLzP/Eu+YG6yeFUdjcEWErQQtXxqANXlQGU22HdXbinH+ggu6
+Yyid3Xl49OWtGIyCaxnBmYaYfF4qrfvYpvTnpw9SP26nLoLypW0uG3HKgdjRjFEv
+l3C2J0QD7wEPkjy/ZKa4DUmZglmcZBzr7rRQjCYeD2oN0H5RyNbLMOIWdLonPmGJ
+mZlfljYzlpA/65KEIJDQB/5k90fCKIKYtMaSsv1yxzcAsjfwcnhbVO8SIfFFqIHp
+Fmn5sjHGuh5rvGPz1GGomMj1Om01/W2Us7pXPthxpuJ2RYZ+2Fx+SGepsVvhGqGr
+MGoQ67gyNZo=
+=EydR
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261223/f69864b7/attachment.sig>
+
+From dfsg-team at debian.org  Wed Dec 23 20:31:00 2026
+From: dfsg-team at debian.org (dfsg-team at debian.org)
+Date: Wed, 23 Dec 2026 20:31:00 +0000
+Subject: [R-pkg-team] Debian NEW review of r-bioc-apeglm 1.36.0+dfsg-1:
+ ACCEPTED
+Message-ID: <1798057860.0dd194c27db5a780c01013457779153f@dfsg-new-queue.debian.org>
+
+This is an automated message from the Debian DFSG, Licensing & New
+Packages Team.
+
+The Debian NEW review of r-bioc-apeglm 1.36.0+dfsg-1 has been completed.
+Thank you for your work on this package.
+
+Decision: ACCEPTED
+Reviewer: Mechtilde Stehmann
+
+Full review details: https://dfsg-new-queue.debian.org/reviews/r-bioc-apeglm
+
+What happens next:
+
+The package has been accepted by the DFSG team and handed on to the
+Archive Team. You should get a further email from dak when it has been
+added to the archive. That can be delayed, or not happen at all in some
+circumstances.
+
+If no email from dak arrives within a few hours, please contact the
+Archive Team directly.
+
+
+From ftpmaster at ftp-master.debian.org  Wed Dec 23 20:41:47 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Wed, 23 Dec 2026 20:41:47 +0000
+Subject: [R-pkg-team] Processing of
+ r-cran-clubsandwich_0.7.1-1_source.changes
+Message-ID: <82e3dbf95e223f0b52bb616a6e41c5dd@usper.debian.org>
+
+r-cran-clubsandwich_0.7.1-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-cran-clubsandwich_0.7.1-1.dsc
+  r-cran-clubsandwich_0.7.1.orig.tar.gz
+  r-cran-clubsandwich_0.7.1-1.debian.tar.xz
+  r-cran-clubsandwich_0.7.1-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Wed Dec 23 21:00:43 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Wed, 23 Dec 2026 21:00:43 +0000
+Subject: [R-pkg-team] r-bioc-apeglm_1.36.0+dfsg-1_amd64.changes ACCEPTED
+ into unstable
+Message-ID: <179805964372.1693334.11460065953111347335@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 22 Dec 2026 11:57:45 +0900
+Source: r-bioc-apeglm
+Binary: r-bioc-apeglm r-bioc-apeglm-dbgsym
+Architecture: source amd64
+Version: 1.36.0+dfsg-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Charles Plessy <plessy at debian.org>
+Description:
+ r-bioc-apeglm - Approximate posterior estimation for GLM coefficients
+Closes: 992720
+Changes:
+ r-bioc-apeglm (1.36.0+dfsg-1) unstable; urgency=medium
+ .
+   * Initial release needed by r-bioc-deseq2 (closes: #992720)
+Checksums-Sha1:
+ 32ba040eb2ce4ec5dd1ddf12e02def03032e1e6e 2270 r-bioc-apeglm_1.36.0+dfsg-1.dsc
+ 9a8258612426fb6e855e78315e770cc1851dcfe7 27224 r-bioc-apeglm_1.36.0+dfsg.orig.tar.xz
+ a7e43c4f475049fa699fdd8b3e25f8e41340e990 2272 r-bioc-apeglm_1.36.0+dfsg-1.debian.tar.xz
+ 8e0422d8c7279a033a4af1de92f9eae956fc1d9c 3523356 r-bioc-apeglm-dbgsym_1.36.0+dfsg-1_amd64.deb
+ 5ab72d98a1fd9e46dde745c648465a74239ccb99 12513 r-bioc-apeglm_1.36.0+dfsg-1_amd64.buildinfo
+ 6e5fc5ba360054e0127ea906cad7f3f6b91b9426 170528 r-bioc-apeglm_1.36.0+dfsg-1_amd64.deb
+Checksums-Sha256:
+ 2e7592354b90f7f7abea5a0728eda1b5501f5f172694b49bf3beba27e13e941e 2270 r-bioc-apeglm_1.36.0+dfsg-1.dsc
+ 72ddf2bda630e7b8731d2d77feb6c39c5d153792cbddac5a068b9110853c6473 27224 r-bioc-apeglm_1.36.0+dfsg.orig.tar.xz
+ f41fa09884aac4d3109c53367d6d2437b79b03f31514c2f34ebed09b1a89682f 2272 r-bioc-apeglm_1.36.0+dfsg-1.debian.tar.xz
+ f85a356875326a3ac5aaa9dc704636b4abaac485c33e8e3279135215b63c49bf 3523356 r-bioc-apeglm-dbgsym_1.36.0+dfsg-1_amd64.deb
+ a38b6bd9df3284034cdb5cb07951d5d77ee02f9cfe77e54d40cdb83fac158992 12513 r-bioc-apeglm_1.36.0+dfsg-1_amd64.buildinfo
+ 7d9e56a1c8da4550a15ef605dcb2a922f5526aad4770b60302eaf8a2b9142bdb 170528 r-bioc-apeglm_1.36.0+dfsg-1_amd64.deb
+Files:
+ 6a7a6d96c5d3b1c707e4b649263ff2ee 2270 gnu-r optional r-bioc-apeglm_1.36.0+dfsg-1.dsc
+ 479ce85b5430dc043b5fdd407449b99c 27224 gnu-r optional r-bioc-apeglm_1.36.0+dfsg.orig.tar.xz
+ 31dfc81fbbf3eee72eebeb760a3c1202 2272 gnu-r optional r-bioc-apeglm_1.36.0+dfsg-1.debian.tar.xz
+ b6db7e4d468521e449fa84ffec62ec49 3523356 debug optional r-bioc-apeglm-dbgsym_1.36.0+dfsg-1_amd64.deb
+ 72fa2fa13b74fe2877699e8dfec235c9 12513 gnu-r optional r-bioc-apeglm_1.36.0+dfsg-1_amd64.buildinfo
+ ebfb194232da99b38d692c6c5faaede4 170528 gnu-r optional r-bioc-apeglm_1.36.0+dfsg-1_amd64.deb
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJGBAEBCgAwFiEEc0cUmcxg7Z7ugFlGxb1sjyKV1QIFAmsqMMESHHBsZXNzeUBk
+ZWJpYW4ub3JnAAoJEMW9bI8ildUCQGMQALRdA8FSxmn6LWtS0rfKrFrI+ztkxHTA
+Arcrf+v8APx+lAGG0UMCz/L3M9/DirxjaqxQT9SpjjQ1TCK770msYaGWNbiZlZM6
+UK3DVtAOkcZZEEJ8XyTmskJfI4d3q/MEhY9UzvmN2f0Bdc4h2xe4CPVo5hs+R8ti
+et+6eIX/z1n96mlpP8uAlsISBpm1xl/g8FCyT+/B5BFeqKq0TxW4PQZDhyFpixzs
+A39AsRwyjihz9+LH87ljDpb9Bf+8MPI8r2YCluj6/oDDNlsk+YtBKJ6k8EmiN50+
+oTA1/om39p1W1zAc6yGhiQLtfP6HCaKJi/SIM23rPPCuMJps4wUa7d27ExXAfzBT
+U2v22OGhpcimk7GqrSBmNN9TdjkcaeJ1g6Q7HcckFI2Kv7L1HvgaU311jRwUrHiT
+3nGYNDQoHCSvpbEGy6ELRFZpgOSCG8h7ghFXutHkGEcr1eMuAPQG4cxr5sWBexaL
+xH+3n4ZN/ZxFJbFZkKx67f5JSOgsRTRPZ/Dk9NwtVdycccPF1d7clN80IBFsaX8T
+u1qRLLcXZSpsO2HO4H3d8Gjai/en3T3qNl8HC1NKhYF7Anjg9yXrbCtxMOfG0Ldj
+fiz10tlooBk1/2AsmMU7bkClbFo6C2FX5vFPHan5vh0I/bIjiwle06z0zKoTuNz7
+zKDqd3liUVbU
+=Uf4c
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261223/efeea853/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Wed Dec 23 21:08:03 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Wed, 23 Dec 2026 21:08:03 +0000
+Subject: [R-pkg-team] r-cran-clubsandwich_0.7.1-1_source.changes ACCEPTED
+ into unstable
+Message-ID: <179806008314.1696212.5057243400270349065@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Wed, 23 Dec 2026 21:28:38 +0100
+Source: r-cran-clubsandwich
+Architecture: source
+Version: 0.7.1-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-cran-clubsandwich (0.7.1-1) unstable; urgency=medium
+ .
+   * Use uscan v5 $template template. (routine-update)
+   * New upstream version
+   * Restrict to R packages team core architectures (routine-update)
+   * Disable i386 build in debian/salsa-ci.yml (routine-update)
+   * Prevent autopkgtest on 32-bit and s390x architectures where test
+     dependencies are unavailable (routine-update)
+   * Add patch to treat numeric fixed effects as factors in the lm_robust
+     model_matrix() method, fixing autopkgtest failures with estimatr 2.1.
+Checksums-Sha1:
+ ed972ba4eb4b3e9ce8a10a06b911178b8c61b2f4 2511 r-cran-clubsandwich_0.7.1-1.dsc
+ bd3e28489c0eeccbf03122f41a1c9a13447a8a88 383088 r-cran-clubsandwich_0.7.1.orig.tar.gz
+ fcfd10a70584a45d0e0b2367ca1ff0a85fe3c47d 4656 r-cran-clubsandwich_0.7.1-1.debian.tar.xz
+ 1ffc3cf0ffb02ae362d35833a3bd13f9c8b0e6b4 11490 r-cran-clubsandwich_0.7.1-1_amd64.buildinfo
+Checksums-Sha256:
+ bc2077222613e90d4275b86fca838d2dc09cd3ba255ca8bd449fc3d145152e80 2511 r-cran-clubsandwich_0.7.1-1.dsc
+ e28d5b67dc0bbc1202d672f4f85fc07d9085a767f939dad9162b2270bacda264 383088 r-cran-clubsandwich_0.7.1.orig.tar.gz
+ ac839d5311353f4b2f5d0c816993517b7ae603547026e2be92d16365f2443cb7 4656 r-cran-clubsandwich_0.7.1-1.debian.tar.xz
+ 9c2747cf8d451ea063940a7c50a92b2860214d87c40fad1bfb076fd038b8b198 11490 r-cran-clubsandwich_0.7.1-1_amd64.buildinfo
+Files:
+ 3793d17e8f588f8b7b8386937406f2cb 2511 gnu-r optional r-cran-clubsandwich_0.7.1-1.dsc
+ 8414fa47ca75f55aa8e6d0d5810df1b1 383088 gnu-r optional r-cran-clubsandwich_0.7.1.orig.tar.gz
+ 64d524e4ab87a614a2d4ea649f0c6ac5 4656 gnu-r optional r-cran-clubsandwich_0.7.1-1.debian.tar.xz
+ 7af6bfadbfd55460a58e40a9c48d9ce2 11490 gnu-r optional r-cran-clubsandwich_0.7.1-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmssMCARHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtE+/A/9EsN1XQqD4xBmB/1Fq3e/+WoQ55cQ/cz8
+EzuxOcKQi8rhGJdgLhiWDUT3PkHerkC0JfOJ7fAzsN6dy0j9XqmL5j0YHv3SzvQw
+ukd8g6nLf7Vq85Ce6D+W1B5YqwFYUCooJd0RJpxpm+apRQVOyXaLiwX8ByldbE7W
+ZbFiH1pTQmEs5fqNF5Z7PwOI6o87wwt1qkRddxZ0tASNjkr2CGyDWgrclxQ2tedm
+1Tj9HfDMD8YEthT5NC+BqX3kKOP+PtYmacVonxTKGkdT3UQVziX7vkpJ/VR39n6e
+HMn1uWPAGX7TevO3CTRtBE5CXrOk+04KqLXBQdj9a3x027n0y+D7+24RplIUJ1GO
+jnTXv9HrgKaJ2utYjNFgJuIBAS+6zxQtQlKxt+XP/ElCCl5ayiY4o+zJ0sDjyTUR
+jDJo0i20aO2f25Nr9pQyVHflNue1JdQDSqpzBrOCrEDxZQbzYK7oncOhMRZ4DCBx
+izFhCrvn5OKgJDexJBcRYLO2SRvX35f1aKl25TplotIs8WQ16MIvSSTJm79JkFTp
+QoT7rxMUYq9yp0jwm7nF2/o6zvd/RgGqnszpCEBVXKCzHjOOElGIkmrPTzEbmLnX
+1coVGtwitC5yN1os9UXwSTzl+6fIqD4IkVM5T38lYKfXNIu7FCGaklr6vE4DQCoX
+s9K5dmgLDD4=
+=l36y
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261223/2a346f13/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Wed Dec 23 21:48:12 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Wed, 23 Dec 2026 21:48:12 +0000
+Subject: [R-pkg-team] Processing of r-cran-gee_4.13-31-1_source.changes
+Message-ID: <ba495779732486d626433d1fdafcc4c2@usper.debian.org>
+
+r-cran-gee_4.13-31-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-cran-gee_4.13-31-1.dsc
+  r-cran-gee_4.13-31.orig.tar.gz
+  r-cran-gee_4.13-31-1.debian.tar.xz
+  r-cran-gee_4.13-31-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Wed Dec 23 21:52:02 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Wed, 23 Dec 2026 21:52:02 +0000
+Subject: [R-pkg-team] r-cran-gee_4.13-31-1_source.changes ACCEPTED into
+ unstable
+Message-ID: <179806272230.1723427.8777735810190000607@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 22 Dec 2026 21:54:15 +0100
+Source: r-cran-gee
+Architecture: source
+Version: 4.13-31-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-cran-gee (4.13-31-1) unstable; urgency=medium
+ .
+   * Team upload.
+   * New upstream version
+   * Disable i386 build in debian/salsa-ci.yml (routine-update)
+   * More verbose long description
+Checksums-Sha1:
+ 6cab6c71a2bd7d0ce0d88d283ff93516b5ff1acd 2091 r-cran-gee_4.13-31-1.dsc
+ ecb14ed82a27b8e153ed6943cb8691aff79e49bd 53266 r-cran-gee_4.13-31.orig.tar.gz
+ 81be177d0325f1594a35fd4bc48b9e18d2de2b71 4216 r-cran-gee_4.13-31-1.debian.tar.xz
+ 18bff1058a37b1478cee2f499335d338e12a37b5 11549 r-cran-gee_4.13-31-1_amd64.buildinfo
+Checksums-Sha256:
+ fe682cef95d43bc0d18107271f82841f16d4d5a53dd02b2f756a54a120a08423 2091 r-cran-gee_4.13-31-1.dsc
+ d294bc32207909976374e58de21b36cc559cc7e2b35f8330f209789992954463 53266 r-cran-gee_4.13-31.orig.tar.gz
+ c4122205d7f504614e65d8bc0cdb2e061b5d18854eb42356a97b59f0f7957e1f 4216 r-cran-gee_4.13-31-1.debian.tar.xz
+ 22900005f4a4105ff2533549543eded4dbf016b9f32db66a50112674163408b5 11549 r-cran-gee_4.13-31-1_amd64.buildinfo
+Files:
+ b785b45e14a424aa57500ca2d05389a1 2091 gnu-r optional r-cran-gee_4.13-31-1.dsc
+ c91f3efff2a9e10a3a266816e8583db6 53266 gnu-r optional r-cran-gee_4.13-31.orig.tar.gz
+ 6af0bd434056ea2d161e6ab640e41c63 4216 gnu-r optional r-cran-gee_4.13-31-1.debian.tar.xz
+ fd103c4ad312009c578d7bc0afc58aaa 11549 gnu-r optional r-cran-gee_4.13-31-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmssP0ERHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtEDPw/7BP+//6mGkDex4/AZri7XxUGaQAGv3uHS
+veSyvFgDoU855GdPQkVWIPa/I++wJlzOwtEHiblFjMxkvdREupprApGItSTA72cX
+8BanF+Lonqd005yLj6fO0dAO5Y+fZj9PKaFTD58ODqSFqsbvZSCxQxWUJ7r6j6mK
+9KcMskm7PteliwcvOv/8O+rlVSCgUc43u32pA7tpJHuXimacLsvsBQSMrlxQ7MFl
+UuYDV4m55Km2t1oKFn4NVOVTOagksOlp4Es2qWU+5ECuHKmD7sqERY6dhwiEW41Z
+d2rRFsqnhsTtK1EUqSC+sW8s217v2BBGRf6/kO/uTi91ostC0rfQmcDMT1pqJE3Z
+AU/4t/zbeduzDJPopi69cSNATZcm+/cNH+1dzwjRvIMjUN50JnoJwxVmpOCywWoJ
+3goocbtQoKOvlLSoSF+NWmNht4+y56aiAkm2koD5jblwzZkYeAEnym9A69ul3aYa
+2/71PRNLvcqoOXNPUo7C9y1H/8u0UdRMnaDLUHnmowoC8U0f+q5kZ6TWLzY41nhY
+OHzXBxvFZt2KjRi/M/QB1G3U6Guma63jdXNtNXsRRES+wU7kkP4QVRiuneX76u4T
+vVPQZQZO03+TbtUgZ9c954xny3khlrrSEP1/FZaGiP867N9yBbj74ySI7wTbvvHl
+z/rVa9RTOL8=
+=mhLf
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261223/f9ff24c9/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Thu Dec 24 01:47:09 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Thu, 24 Dec 2026 01:47:09 +0000
+Subject: [R-pkg-team] Processing of
+ r-bioc-s4arrays_1.14.3+dfsg-1_source.changes
+Message-ID: <83da9a29465a94078f17bb6d5ae8cc10@usper.debian.org>
+
+r-bioc-s4arrays_1.14.3+dfsg-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-s4arrays_1.14.3+dfsg-1.dsc
+  r-bioc-s4arrays_1.14.3+dfsg.orig.tar.xz
+  r-bioc-s4arrays_1.14.3+dfsg-1.debian.tar.xz
+  r-bioc-s4arrays_1.14.3+dfsg-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Thu Dec 24 01:51:13 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Thu, 24 Dec 2026 01:51:13 +0000
+Subject: [R-pkg-team] r-bioc-s4arrays_1.14.3+dfsg-1_source.changes ACCEPTED
+ into unstable
+Message-ID: <179807707332.1856087.9828947135373301157@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Thu, 24 Dec 2026 10:22:14 +0900
+Source: r-bioc-s4arrays
+Architecture: source
+Version: 1.14.3+dfsg-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Charles Plessy <plessy at debian.org>
+Changes:
+ r-bioc-s4arrays (1.14.3+dfsg-1) unstable; urgency=medium
+ .
+   * New upstream version
+   * Remake debian/control with 'dh-update-R -r' (routine-update)
+Checksums-Sha1:
+ 9ab23951c334874ae32364d65b3ef4c94d8859a7 2278 r-bioc-s4arrays_1.14.3+dfsg-1.dsc
+ 8948a76ece4d1c7cdd3298dcad9bc5dcaec7cc6d 70656 r-bioc-s4arrays_1.14.3+dfsg.orig.tar.xz
+ d5cbbd3dbe1ad55c0193085bc1836bd9d8999eac 5544 r-bioc-s4arrays_1.14.3+dfsg-1.debian.tar.xz
+ cf0f866802595139f57fcba4b04bbac5d4af5ad5 11754 r-bioc-s4arrays_1.14.3+dfsg-1_amd64.buildinfo
+Checksums-Sha256:
+ cda649ad7042eabece09d4aa6c333f3d4cf5af5cd0732d3db7751b806cdc9228 2278 r-bioc-s4arrays_1.14.3+dfsg-1.dsc
+ 5981e222e6f9bfe3131513be8cdc1452474655b3e31c9c15fdd1732896423e35 70656 r-bioc-s4arrays_1.14.3+dfsg.orig.tar.xz
+ 5b86cbfd1372672148581c4bc65d0ae151cc2bb8db4f7bcc30daf4f55b39d33b 5544 r-bioc-s4arrays_1.14.3+dfsg-1.debian.tar.xz
+ 7776a9739286d3e3f66452705c1701dde17accc7a3a116b66a9a6a81144e98a2 11754 r-bioc-s4arrays_1.14.3+dfsg-1_amd64.buildinfo
+Files:
+ 47637f89bc00d8af55e9ead854411c08 2278 gnu-r optional r-bioc-s4arrays_1.14.3+dfsg-1.dsc
+ 3ab363bb663fdf521435ccb7a8e4cc52 70656 gnu-r optional r-bioc-s4arrays_1.14.3+dfsg.orig.tar.xz
+ 9d6a1244ceac6c07053dcbcafef672b6 5544 gnu-r optional r-bioc-s4arrays_1.14.3+dfsg-1.debian.tar.xz
+ 9875b836ec66ab1d19f436154518b632 11754 gnu-r optional r-bioc-s4arrays_1.14.3+dfsg-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJGBAEBCgAwFiEEc0cUmcxg7Z7ugFlGxb1sjyKV1QIFAmssd8sSHHBsZXNzeUBk
+ZWJpYW4ub3JnAAoJEMW9bI8ildUCb5oP/j+si7o47ZIId8EX3XTSUM6LXHD2dfzu
+VuYyb5V3YJNjy41IlnuhnjuRUD2lUUyRG9TJBq4FTqfvhFjaNcz6ApvV9DFpOpWh
+8iboEEGdv7bBeBUHuQ8OddVe6vXM0Y05qFmz+MdlaMhNcej4gBgKh40fYQVCHywG
+Nu+guLFHX/ghwBD9n1v6V0U/Z6oSLrwe74e1sH+DaDgBkETh/dqHCJUQlGXdp+Zi
+BoOnpcpvKyWOiUILxKPtyXgTY0Oor/T4Bx0cJa5t+ZF3ZR4Me4CXx3K18OaEbw5B
+8Zmu7mTa0X/YzSnyLLZz5JZzRINhBIHdu9iXfxOYkXRRas9+X2j1MHSKpkTj5RmV
+bKkWw/HIz8uYNXtcbDVjQ6lJPvOGwQ6kZLYBOG0IweXSyZerNaT+dHfoZN74m9ZU
+q5Dh8jI4RhmZQjGq55KdWVy2d+EGkKZc7DngviVhU/CDFfl27Q4itiWNzHhHz3xK
+GwQyBFomqM4QDnGvw4U9LJTcWOB9bAhD5YwQgfVOtWfryS+g8BRQdHxKMtNouuN3
+SyUyI07PFk8ksrjVZuOR4s/x2WvGliXam2gycqyUlQh/ihTYQURn1/Rh2Rniakoe
+7iMGcMe66HNAnmELZUQtWyOPszY6Cl6se2Qi6Elike6dmGETc1norGEsB7YVP4rp
+QlTxFOO2fyAR
+=Zs0n
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261224/a183bbc3/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Thu Dec 24 04:08:52 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Thu, 24 Dec 2026 04:08:52 +0000
+Subject: [R-pkg-team] Processing of
+ r-cran-batchtools_0.10.0+dfsg-1_source.changes
+Message-ID: <7c01d55af1a81b533d4a1776ab661ce9@usper.debian.org>
+
+r-cran-batchtools_0.10.0+dfsg-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-cran-batchtools_0.10.0+dfsg-1.dsc
+  r-cran-batchtools_0.10.0+dfsg.orig.tar.xz
+  r-cran-batchtools_0.10.0+dfsg-1.debian.tar.xz
+  r-cran-batchtools_0.10.0+dfsg-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Thu Dec 24 04:19:03 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Thu, 24 Dec 2026 04:19:03 +0000
+Subject: [R-pkg-team] Processing of r-cran-gee_4.13-31-2_source.changes
+Message-ID: <48dddfe1816cb7f6258367288e421ef1@usper.debian.org>
+
+r-cran-gee_4.13-31-2_source.changes uploaded successfully to localhost
+along with the files:
+  r-cran-gee_4.13-31-2.dsc
+  r-cran-gee_4.13-31-2.debian.tar.xz
+  r-cran-gee_4.13-31-2_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Thu Dec 24 04:20:27 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Thu, 24 Dec 2026 04:20:27 +0000
+Subject: [R-pkg-team] r-cran-batchtools_0.10.0+dfsg-1_source.changes
+ ACCEPTED into unstable
+Message-ID: <179808602760.1983310.12791565924361417216@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Thu, 24 Dec 2026 10:49:57 +0900
+Source: r-cran-batchtools
+Architecture: source
+Version: 0.10.0+dfsg-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Charles Plessy <plessy at debian.org>
+Changes:
+ r-cran-batchtools (0.10.0+dfsg-1) unstable; urgency=medium
+ .
+   * Team upload.
+   * Use uscan v5 CRAN template. (routine-update)
+   * New upstream version
+   * Restore the packaging to the defaults (routine-update)
+   * Standards-Version: 4.7.4 (routine-update)
+   * Reflow Uploaders field (cme)
+   * Remove Priority field (cme)
+   * Remake debian/control with 'dh-update-R -r' (routine-update)
+   * Restrict to R packages team core architectures (routine-update)
+   * Disable i386 build in debian/salsa-ci.yml (routine-update)
+   * Prevent autopkgtest on 32-bit and s390x architectures where test
+     dependencies are unavailable (routine-update)
+   * Drop 'Rules-Requires-Root: no' from d/control (routine-update)
+Checksums-Sha1:
+ 6b35630a78f464828b3dbb6d3569c03da9572b58 2613 r-cran-batchtools_0.10.0+dfsg-1.dsc
+ e34cfad066b0c0f105307d19a4eb42152bab7e9d 303060 r-cran-batchtools_0.10.0+dfsg.orig.tar.xz
+ 9b747619611f4b9aaa49f9f6902d08bd91e9f09f 3104 r-cran-batchtools_0.10.0+dfsg-1.debian.tar.xz
+ fd9f6c90851c492a8113f4a47d4e0f36dde50355 12204 r-cran-batchtools_0.10.0+dfsg-1_amd64.buildinfo
+Checksums-Sha256:
+ 73ef2985d61f420323d4cc1c27a346db80e6c8043fb378410b5984c0d77d4692 2613 r-cran-batchtools_0.10.0+dfsg-1.dsc
+ cfe10ac94dd8023f341313b3a95e96fc1e02511c656bd7f4ec9fafd3de0afd70 303060 r-cran-batchtools_0.10.0+dfsg.orig.tar.xz
+ df41954217767044cab8b843e4f8d8a47b1baaa54cb2b058297130be9d79a3b9 3104 r-cran-batchtools_0.10.0+dfsg-1.debian.tar.xz
+ d730e545ff1021d41072581fdbb314b629acc026f6db51a206938fc6aa8eaebb 12204 r-cran-batchtools_0.10.0+dfsg-1_amd64.buildinfo
+Files:
+ c641c77b9c6b9e8abb159212b40adfa0 2613 gnu-r optional r-cran-batchtools_0.10.0+dfsg-1.dsc
+ 66a11da7627009d6ea82df04fba49b15 303060 gnu-r optional r-cran-batchtools_0.10.0+dfsg.orig.tar.xz
+ 76944a99a43bfc6822ef5e16e9d7ac17 3104 gnu-r optional r-cran-batchtools_0.10.0+dfsg-1.debian.tar.xz
+ 843aba853af677262d93908b02d7079d 12204 gnu-r optional r-cran-batchtools_0.10.0+dfsg-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJGBAEBCgAwFiEEc0cUmcxg7Z7ugFlGxb1sjyKV1QIFAmssmFcSHHBsZXNzeUBk
+ZWJpYW4ub3JnAAoJEMW9bI8ildUCvs0QALbREz599mtiP/8kozDbZZgJHIE1thrQ
+3dfpPqr0+Mb2mIjoLxxfggPKo+SpW5N3bjvrnO3sIBDsG/xhgpEgs43uQjdwjevV
+q9eE61WyR8PHc1UrHeb1CicOguXNOBqwwte4m5I/YTQlA8ONFk6eOFYdqKXIbC+U
+zsxR/MzunMr78ZImNqGL/jpa8VsR11irQZGHg0qYazD9K+zFbSAhKDk4qkUMu2fY
+F7yfG1jEogylQYVi8igyMWuWaa5oG8IwAE/FWDRLCdA70rRY2FUbeo4mreM595HL
+XtmAdFCUnG75x3QZsQ//TNdwZdEQe1dyJjlP9UCSpTp9B+kBDzXs55vg+HsSJtuQ
+dSAjxoKkgVkQzOYRXfnYDGUPB5IfNe7l1CVrziHIPuMUjfuOfi19GxUGmmbJtx8H
+UiHwE9d4oZ9nFAAw7ZBzBMyg/l88lK1WR0/MyPLTlZISZANBXJXKbch6Mo6feZxl
+C0gvMEKJehsnChCkp1ibdsHQam1h5s4tEmy7g4dpL5Ab/MX2VGsuad59bzTa/wZe
+yGovORSBtB1PN5za9ZTvgQUAQx77sETZgG17Xci6NDfOclhf+uxUavcmmmUlzRkK
+FWuYrdKVSiZUdxTg4wq5e9uk3zES5wCkhTBXaOS7CKQ9Ac9d1+mhDGSGiey16cHE
+yppu3PP8Y0wD
+=1TdV
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261224/fc52c02b/attachment-0001.sig>
+
+From ftpmaster at ftp-master.debian.org  Thu Dec 24 04:20:32 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Thu, 24 Dec 2026 04:20:32 +0000
+Subject: [R-pkg-team] r-cran-gee_4.13-31-2_source.changes ACCEPTED into
+ unstable
+Message-ID: <179808603271.1983310.2433265153226125601@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Thu, 24 Dec 2026 13:02:19 +0900
+Source: r-cran-gee
+Architecture: source
+Version: 4.13-31-2
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Charles Plessy <plessy at debian.org>
+Changes:
+ r-cran-gee (4.13-31-2) unstable; urgency=medium
+ .
+   * Team upload.
+   * Restore the packaging to the defaults (routine-update)
+   * Remake debian/control with 'dh-update-R -r' (routine-update)
+Checksums-Sha1:
+ 51f3a3faf63acc38dba1a9e0f2c5475a480e1077 2091 r-cran-gee_4.13-31-2.dsc
+ 7ec2cde6a40971c1a8ae54857ec63e2ce6bc1bdd 4260 r-cran-gee_4.13-31-2.debian.tar.xz
+ 90be40ad197f2f394d7b83fefcad3e6fcc58e2e9 11425 r-cran-gee_4.13-31-2_amd64.buildinfo
+Checksums-Sha256:
+ 5aaa077def4365e810030567d555082fea6c451cbe36f3237e1b5b5903de2316 2091 r-cran-gee_4.13-31-2.dsc
+ df4b1563a490a78f9ee6afccc72b6cc49e942fc0dffe4b1d60784c434ba07241 4260 r-cran-gee_4.13-31-2.debian.tar.xz
+ 6d39b1cd97105749579d5c2e2e79dd6a1152bafddedccca948d5ff554a24c8d3 11425 r-cran-gee_4.13-31-2_amd64.buildinfo
+Files:
+ 3c36333004d0b9045edf545029b397cc 2091 gnu-r optional r-cran-gee_4.13-31-2.dsc
+ 41957195315034a51c8dbe1f6f83570f 4260 gnu-r optional r-cran-gee_4.13-31-2.debian.tar.xz
+ d824973fa8140ee8d3e41383dbcb418d 11425 gnu-r optional r-cran-gee_4.13-31-2_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJGBAEBCgAwFiEEc0cUmcxg7Z7ugFlGxb1sjyKV1QIFAmssms0SHHBsZXNzeUBk
+ZWJpYW4ub3JnAAoJEMW9bI8ildUClEAP/j1OIYvucABqPffhrkZE/aLzl9CsbxS4
+vcIHw3GD24y4fNESpkTooiwTThidRB6efP/iDx5juJzofBfRTjsP4sNrnylKsTEo
+qUROqFk+b3cppTTvRF+YGTYBWC4TUJXrj293JccRK3rhYhqwjvBTPP+55JdnoXVB
+MgrQWBJMd4uWfizbtxI8W8DWrq+0GZ0ECx9t8tzXDXcb8TlmwLpQRCQgxbXivxKj
+0eB/Yl14vtHf8vC5RST80P3dnjhmfvOGbtJIwaoVonlT57BcKJ6Evs3mqvIATPkN
+pIHppUO4r90gQd6BmLIZyPN0OBFtyFqzmADIpsy1mUcKWhaiIWrfebyCW/i1sZMy
+3l9rlWQxtfZbtgptAdzyyUZpQ0MGyivJAP/5MzV+6WJ7i5yYdopwUoXSyc8vncOB
+5/AP3+Fq00rdQUSCckLvnRcxVrhihF+Ro0QkVo8tDlnSrKqKXmroq7I0scxo1UJE
+8Wg50SgyKPviJ63p97XgQbM5r062zyuLGBmJV2zIqNPyGWNt0uuOUf3QOn1h9ZNS
+b3nydS7W9e7eX8kmtxCaiv/MFvZjDO14OqqG8qdh57wh+0NGCWt3RZc67Tns8gE6
+5rXm8/PFHGixxEntJ/eWJuyyYzmdlH4sD5auzvBGx6AeIfQV9oUD5StjafTMzjGR
+SsZPGmhl1afW
+=Orz4
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261224/c1e287e8/attachment.sig>
+
+From muaaz.12251 at iqra.edu.pk  Thu Dec 24 04:11:48 2026
+From: muaaz.12251 at iqra.edu.pk (Energieopslag Advies)
+Date: Thu, 24 Dec 2026 04:11:48 +0000
+Subject: [R-pkg-team] =?utf-8?q?Thuisbatterij_subsidie_2026=3A_ontdek_of_?=
+ =?utf-8?q?uw_gemeente_meedoet?=
+Message-ID: <autogen-java-18bbbfd3-1af8-49f9-aea1-76fbcc743fad@google.com>
+
+unsub
+
+
+optout
+
+-- 
+
+-------------- next part --------------
+An HTML attachment was scrubbed...
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261224/7d959a5e/attachment.htm>
+
+From noreply at release.debian.org  Thu Dec 24 04:39:26 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Thu, 24 Dec 2026 04:39:26 +0000
+Subject: [R-pkg-team] r-cran-blockmodeling 1.1.9-1 MIGRATED to testing
+Message-ID: <E1xgabu-00000008B9U-4AQO@respighi.debian.org>
+
+FYI: The status of the r-cran-blockmodeling source package
+in Debian's testing distribution has changed.
+
+  Previous version: 1.1.8-1
+  Current version:  1.1.9-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From noreply at release.debian.org  Thu Dec 24 04:39:27 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Thu, 24 Dec 2026 04:39:27 +0000
+Subject: [R-pkg-team] r-cran-emmeans 2.0.5+dfsg-1 MIGRATED to testing
+Message-ID: <E1xgabv-00000008B9f-0Z1b@respighi.debian.org>
+
+FYI: The status of the r-cran-emmeans source package
+in Debian's testing distribution has changed.
+
+  Previous version: 2.0.4+dfsg-1
+  Current version:  2.0.5+dfsg-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From noreply at release.debian.org  Thu Dec 24 04:39:26 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Thu, 24 Dec 2026 04:39:26 +0000
+Subject: [R-pkg-team] r-cran-admisc 0.43-1 MIGRATED to testing
+Message-ID: <E1xgabu-00000008B9O-3mjw@respighi.debian.org>
+
+FYI: The status of the r-cran-admisc source package
+in Debian's testing distribution has changed.
+
+  Previous version: 0.42-1
+  Current version:  0.43-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From noreply at release.debian.org  Thu Dec 24 04:39:27 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Thu, 24 Dec 2026 04:39:27 +0000
+Subject: [R-pkg-team] r-cran-ecosolver 0.7.1+dfsg-1 MIGRATED to testing
+Message-ID: <E1xgabv-00000008B9X-0Aho@respighi.debian.org>
+
+FYI: The status of the r-cran-ecosolver source package
+in Debian's testing distribution has changed.
+
+  Previous version: 0.6.2+dfsg-1
+  Current version:  0.7.1+dfsg-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From noreply at release.debian.org  Thu Dec 24 04:39:27 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Thu, 24 Dec 2026 04:39:27 +0000
+Subject: [R-pkg-team] r-cran-ggrastr 1.0.3-1 MIGRATED to testing
+Message-ID: <E1xgabv-00000008B9o-0x55@respighi.debian.org>
+
+FYI: The status of the r-cran-ggrastr source package
+in Debian's testing distribution has changed.
+
+  Previous version: 1.0.2-2
+  Current version:  1.0.3-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From noreply at release.debian.org  Thu Dec 24 04:39:27 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Thu, 24 Dec 2026 04:39:27 +0000
+Subject: [R-pkg-team] r-cran-ggthemes 8.0.0-1 MIGRATED to testing
+Message-ID: <E1xgabv-00000008B9r-17MC@respighi.debian.org>
+
+FYI: The status of the r-cran-ggthemes source package
+in Debian's testing distribution has changed.
+
+  Previous version: 7.0.0-1
+  Current version:  8.0.0-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From noreply at release.debian.org  Thu Dec 24 04:39:26 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Thu, 24 Dec 2026 04:39:26 +0000
+Subject: [R-pkg-team] r-cran-bdgraph 2.76+dfsg-1 MIGRATED to testing
+Message-ID: <E1xgabu-00000008B9R-3xvW@respighi.debian.org>
+
+FYI: The status of the r-cran-bdgraph source package
+in Debian's testing distribution has changed.
+
+  Previous version: 2.74+dfsg-1
+  Current version:  2.76+dfsg-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From noreply at release.debian.org  Thu Dec 24 04:39:27 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Thu, 24 Dec 2026 04:39:27 +0000
+Subject: [R-pkg-team] r-cran-emayili 0.9.4-1 MIGRATED to testing
+Message-ID: <E1xgabv-00000008B9b-0Mgg@respighi.debian.org>
+
+FYI: The status of the r-cran-emayili source package
+in Debian's testing distribution has changed.
+
+  Previous version: 0.9.3-2
+  Current version:  0.9.4-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From noreply at release.debian.org  Thu Dec 24 04:39:27 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Thu, 24 Dec 2026 04:39:27 +0000
+Subject: [R-pkg-team] r-cran-googledrive 2.2.0-1 MIGRATED to testing
+Message-ID: <E1xgabv-00000008B9z-1Uy1@respighi.debian.org>
+
+FYI: The status of the r-cran-googledrive source package
+in Debian's testing distribution has changed.
+
+  Previous version: 2.1.2-1
+  Current version:  2.2.0-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From noreply at release.debian.org  Thu Dec 24 04:39:27 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Thu, 24 Dec 2026 04:39:27 +0000
+Subject: [R-pkg-team] r-cran-estimatr 2.1.0-1 MIGRATED to testing
+Message-ID: <E1xgabv-00000008B9j-0lgV@respighi.debian.org>
+
+FYI: The status of the r-cran-estimatr source package
+in Debian's testing distribution has changed.
+
+  Previous version: 2.0.1-1
+  Current version:  2.1.0-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From noreply at release.debian.org  Thu Dec 24 04:39:27 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Thu, 24 Dec 2026 04:39:27 +0000
+Subject: [R-pkg-team] r-cran-phangorn 2.12.1+dfsg-3 MIGRATED to testing
+Message-ID: <E1xgabv-00000008BAB-23ol@respighi.debian.org>
+
+FYI: The status of the r-cran-phangorn source package
+in Debian's testing distribution has changed.
+
+  Previous version: (not in testing)
+  Current version:  2.12.1+dfsg-3
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From noreply at release.debian.org  Thu Dec 24 04:39:27 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Thu, 24 Dec 2026 04:39:27 +0000
+Subject: [R-pkg-team] r-cran-graphlayouts 1.3.1-1 MIGRATED to testing
+Message-ID: <E1xgabv-00000008BA8-1rwY@respighi.debian.org>
+
+FYI: The status of the r-cran-graphlayouts source package
+in Debian's testing distribution has changed.
+
+  Previous version: 1.2.5-1
+  Current version:  1.3.1-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From noreply at release.debian.org  Thu Dec 24 04:39:27 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Thu, 24 Dec 2026 04:39:27 +0000
+Subject: [R-pkg-team] r-cran-glmnet 5.2+dfsg-1 MIGRATED to testing
+Message-ID: <E1xgabv-00000008B9v-1Je0@respighi.debian.org>
+
+FYI: The status of the r-cran-glmnet source package
+in Debian's testing distribution has changed.
+
+  Previous version: 4.1-10-1
+  Current version:  5.2+dfsg-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From noreply at release.debian.org  Thu Dec 24 04:39:27 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Thu, 24 Dec 2026 04:39:27 +0000
+Subject: [R-pkg-team] r-cran-googlesheets4 1.1.3-1 MIGRATED to testing
+Message-ID: <E1xgabv-00000008BA3-1gTq@respighi.debian.org>
+
+FYI: The status of the r-cran-googlesheets4 source package
+in Debian's testing distribution has changed.
+
+  Previous version: 1.1.2-1
+  Current version:  1.1.3-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
