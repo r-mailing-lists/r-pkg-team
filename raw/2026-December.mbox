@@ -40322,3 +40322,212 @@ Greetings,
 	Your Debian queue daemon (running on host usper.debian.org)
 
 
+From ftpmaster at ftp-master.debian.org  Sun Dec 27 07:19:53 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Sun, 27 Dec 2026 07:19:53 +0000
+Subject: [R-pkg-team] r-cran-openmx_2.23.3+dfsg-1_source.changes ACCEPTED
+ into unstable
+Message-ID: <179835599322.865598.16232073840428713404@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Sun, 27 Dec 2026 07:36:37 +0100
+Source: r-cran-openmx
+Architecture: source
+Version: 2.23.3+dfsg-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-cran-openmx (2.23.3+dfsg-1) unstable; urgency=medium
+ .
+   * New upstream version
+   * Restrict to R packages team core architectures (routine-update)
+   * Disable i386 build in debian/salsa-ci.yml (routine-update)
+   * Prevent autopkgtest on 32-bit and s390x architectures where test
+     dependencies are unavailable (routine-update)
+   * d/copyright; Add missing stanzas
+   * Add Eigen 5 compatibility patch defining EIGEN_EMPTY_STRUCT_CTOR,
+     fixing FTBFS with RcppEigen 0.5.0.1 and StanHeaders.
+   * Add d/lrc.config
+Checksums-Sha1:
+ 4340c0ab6dbbf4573f250a33a0475428840880ba 2523 r-cran-openmx_2.23.3+dfsg-1.dsc
+ 358f115249be745391822c9f1c93563c0dbb2d02 2977940 r-cran-openmx_2.23.3+dfsg.orig.tar.xz
+ 3c7d965abdf9224e77b0f08ec9d7bbe04bea39bf 9316 r-cran-openmx_2.23.3+dfsg-1.debian.tar.xz
+ 8a233262f0a2cf5d28c1edd6517c76835ab18620 12430 r-cran-openmx_2.23.3+dfsg-1_amd64.buildinfo
+Checksums-Sha256:
+ c8a6fceecb41cb2d7df90ea10dc546e88a2b8307564c0045de65d051ba2d6fbe 2523 r-cran-openmx_2.23.3+dfsg-1.dsc
+ 39a413372c28d4a2bf68817cb9ecc77b1d5bc2e6a03d9c34b9dc6c6194692b89 2977940 r-cran-openmx_2.23.3+dfsg.orig.tar.xz
+ cfe3051355d0cbbb8c843994f31450498ce436f158a6bfd9225773868c042d4f 9316 r-cran-openmx_2.23.3+dfsg-1.debian.tar.xz
+ 798d01ac7bd3867fc3c6d5f84f4968ed4409a1f65916b1ad016b0bee3f0f2117 12430 r-cran-openmx_2.23.3+dfsg-1_amd64.buildinfo
+Files:
+ 43e6e2d172dfed17f0bfe0c6c595f831 2523 gnu-r optional r-cran-openmx_2.23.3+dfsg-1.dsc
+ 8fc4de8de23478cc5a8071fca6edde5e 2977940 gnu-r optional r-cran-openmx_2.23.3+dfsg.orig.tar.xz
+ 603d5f147fbe7a979c431ac4eb057cbc 9316 gnu-r optional r-cran-openmx_2.23.3+dfsg-1.debian.tar.xz
+ 499b6e14627ffa1e0672725a1c9fc67f 12430 gnu-r optional r-cran-openmx_2.23.3+dfsg-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmswuJQRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtGJLw//VAkWq41Oi9mAqi7v3GbaBRg7/ZzrZqXj
+ArPZfm3vz1OnuHMYWH10Y2DJRZIH2Rt7WE1NfQ0lQIm89AgDgqiqt6PocGfkSUBX
+gMEWywWBB8+wHGKKsE2LWMc11GQL/JEGbw8CEZpGVTPNtOQcEDHEPyDx9s33WmwB
+EzhgN4404NWkSd22pQSmO7slkO1FWuwsVS7GDQ0rJDTv3cJC+YGGHqKcc4ilXB0l
+bL1riTCsjTG+deOgGgNUVpjsz+L0TNj6pSebRWaepFZ7tJP8xXfb41OkXf9lGKXK
+TBo3fDgwoYNImTj0ry8gc49S1L5j3AXHS2IlhHvy8xzaN+swB5rJikcWdL9Vp7m6
+KCVx+BQ6n8HqVAo0Cf3AkbxOYUdZZMbzFdHXmlxhopR/gFnhi7Xv06VEaPwJjlpq
+qD9uWT914dBz059ZYfTVc4f4CJ0QYr2Y+JoeeR78VjjRbm/0TVDvJQGILTynInXc
+aJK12im/RXijXSH2M/zAzgOR3pAseolssSLo3FBzbx7XOWBwFGi3GYnfY478oDWZ
+r1tngP2yO6BG4Uhz9JB1nMxy24vjHXecfQgkXIUfN2wQPuJ8OxSm5v2Xhx6smENn
+bi3Cy2aP7x7f8GXhTH2tPQMjBY22SK3TRYRqHf/DQ0ydFVKx4dhRb2XgCL1QEN2z
+jJzcmvWjrJk=
+=BGgb
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261227/702b22b9/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Sun Dec 27 09:26:29 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Sun, 27 Dec 2026 09:26:29 +0000
+Subject: [R-pkg-team] Processing of
+ r-cran-rcppnumerical_0.7-0+dfsg2-1_amd64.changes
+Message-ID: <0a0fd1ecfab7067daed58d29ea011412@usper.debian.org>
+
+/r-cran-rcppnumerical_0.7-0+dfsg2-1_amd64.changes couldn't be processed for 48 hours and is now deleted
+All files it mentions are also removed:
+  r-cran-rcppnumerical_0.7-0+dfsg2-1.dsc, r-cran-rcppnumerical_0.7-0+dfsg2.orig.tar.xz, r-cran-rcppnumerical_0.7-0+dfsg2-1.debian.tar.xz, r-cran-rcppnumerical-dbgsym_0.7-0+dfsg2-1_amd64.deb, r-cran-rcppnumerical_0.7-0+dfsg2-1_amd64.buildinfo, r-cran-rcppnumerical_0.7-0+dfsg2-1_amd64.deb
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From noreply at release.debian.org  Mon Dec 28 04:39:18 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Mon, 28 Dec 2026 04:39:18 +0000
+Subject: [R-pkg-team] r-cran-minpack.lm 1.3-1-1 MIGRATED to testing
+Message-ID: <E1xi2Vy-0000000DMOW-24Lz@respighi.debian.org>
+
+FYI: The status of the r-cran-minpack.lm source package
+in Debian's testing distribution has changed.
+
+  Previous version: 1.2-4-2
+  Current version:  1.3-1-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From noreply at release.debian.org  Mon Dec 28 04:39:18 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Mon, 28 Dec 2026 04:39:18 +0000
+Subject: [R-pkg-team] r-cran-hardhat 1.4.4+dfsg-1 MIGRATED to testing
+Message-ID: <E1xi2Vy-0000000DMOH-1Uzc@respighi.debian.org>
+
+FYI: The status of the r-cran-hardhat source package
+in Debian's testing distribution has changed.
+
+  Previous version: 1.4.3+dfsg-1
+  Current version:  1.4.4+dfsg-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From noreply at release.debian.org  Mon Dec 28 04:39:18 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Mon, 28 Dec 2026 04:39:18 +0000
+Subject: [R-pkg-team] r-cran-flextable 0.10.5-1 MIGRATED to testing
+Message-ID: <E1xi2Vy-0000000DMOD-1JOF@respighi.debian.org>
+
+FYI: The status of the r-cran-flextable source package
+in Debian's testing distribution has changed.
+
+  Previous version: 0.10.1-1
+  Current version:  0.10.5-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From noreply at release.debian.org  Mon Dec 28 04:39:18 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Mon, 28 Dec 2026 04:39:18 +0000
+Subject: [R-pkg-team] r-cran-multicool 1.0.2-1 MIGRATED to testing
+Message-ID: <E1xi2Vy-0000000DMOe-2QKA@respighi.debian.org>
+
+FYI: The status of the r-cran-multicool source package
+in Debian's testing distribution has changed.
+
+  Previous version: 1.0.1-2
+  Current version:  1.0.2-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From noreply at release.debian.org  Mon Dec 28 04:39:18 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Mon, 28 Dec 2026 04:39:18 +0000
+Subject: [R-pkg-team] r-cran-mlr3misc 0.24.0-1 MIGRATED to testing
+Message-ID: <E1xi2Vy-0000000DMOa-2FKp@respighi.debian.org>
+
+FYI: The status of the r-cran-mlr3misc source package
+in Debian's testing distribution has changed.
+
+  Previous version: 0.22.0-1
+  Current version:  0.24.0-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From noreply at release.debian.org  Mon Dec 28 04:39:18 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Mon, 28 Dec 2026 04:39:18 +0000
+Subject: [R-pkg-team] r-cran-mi 1.3.3-1 MIGRATED to testing
+Message-ID: <E1xi2Vy-0000000DMOS-1suo@respighi.debian.org>
+
+FYI: The status of the r-cran-mi source package
+in Debian's testing distribution has changed.
+
+  Previous version: 1.3.1-1
+  Current version:  1.3.3-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
