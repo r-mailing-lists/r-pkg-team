@@ -42335,3 +42335,1393 @@ Greetings,
 	Your Debian queue daemon (running on host usper.debian.org)
 
 
+From ftpmaster at ftp-master.debian.org  Tue Dec 29 08:41:41 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 29 Dec 2026 08:41:41 +0000
+Subject: [R-pkg-team]
+ r-bioc-summarizedexperiment_1.44.1+dfsg-1_source.changes ACCEPTED into
+ unstable
+Message-ID: <179853370154.2922862.10459677197287601310@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 29 Dec 2026 08:49:58 +0100
+Source: r-bioc-summarizedexperiment
+Architecture: source
+Version: 1.44.1+dfsg-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-summarizedexperiment (1.44.1+dfsg-1) unstable; urgency=medium
+ .
+   * New upstream version
+   * Do not start synopsis with article
+Checksums-Sha1:
+ 9dcd242b0340c897f202762826f828fd1ffaff97 2536 r-bioc-summarizedexperiment_1.44.1+dfsg-1.dsc
+ 5fd9085db81a8b08dc9ff53c2fb4f6c959405b76 76788 r-bioc-summarizedexperiment_1.44.1+dfsg.orig.tar.xz
+ 04260715917562723166cdd1f37556209bd77e4e 5612 r-bioc-summarizedexperiment_1.44.1+dfsg-1.debian.tar.xz
+ 15e99ecca0e534da57488dd6e01bfacb97263010 11998 r-bioc-summarizedexperiment_1.44.1+dfsg-1_amd64.buildinfo
+Checksums-Sha256:
+ 7c7acd991e8978cbf1459914c395015178719393c9c1810163a096da0fbbbd38 2536 r-bioc-summarizedexperiment_1.44.1+dfsg-1.dsc
+ 7936a0538821157782d37f4861fd0f340772b795e2bda4094b9eec14abe10382 76788 r-bioc-summarizedexperiment_1.44.1+dfsg.orig.tar.xz
+ 3418709d475c4b5f8a98023348a3d9e518022f10db1c499f18994ce9ba0e6496 5612 r-bioc-summarizedexperiment_1.44.1+dfsg-1.debian.tar.xz
+ 9f67844da18c74cd965e91389e72b2461e41d7af45db7917f985c877baeff7d2 11998 r-bioc-summarizedexperiment_1.44.1+dfsg-1_amd64.buildinfo
+Files:
+ 2fac91945c7afb93fbe57fcb21768190 2536 gnu-r optional r-bioc-summarizedexperiment_1.44.1+dfsg-1.dsc
+ f43a23156dfbf9b0004bbf0d7e98e5cf 76788 gnu-r optional r-bioc-summarizedexperiment_1.44.1+dfsg.orig.tar.xz
+ f9ccc6d7839ad006b60693f0b5c236ea 5612 gnu-r optional r-bioc-summarizedexperiment_1.44.1+dfsg-1.debian.tar.xz
+ 6b374c9402b6c6935ddeba95b645b20b 11998 gnu-r optional r-bioc-summarizedexperiment_1.44.1+dfsg-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmszZuYRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtGF6g//WfRdslYnom5mNfDxIXzrYjSZhBIgZ5v1
+o7p8k+3PV5gjzsP7vbAk1gxoaJ1g5gm2RnhhcRIBI5ZS5F8+CJLjeqorxIkUyRWB
+xbEiE0346zTE2pFFpL1ct/m4rxaJ9OYyXT3lEqubrwEc/80L5ix//0bq7Jyr9zi4
+NElVb3UJahrDbssvBluqZwFsm8GxyVOTgFp8tjepe3EctgtN18wTTm9OpYbCBOTn
+xxXg0pWwvdzqeuJIJ7SYJvD1qR06Xq+ZeQI+Etk/gNe6KtrS+Dt7500pXp4nOjYx
+p6im93uKoAlkQzqIUi0AmL7NigF/n5zLx9byVzaA7tbqQPodCdaxQ8Pwps5l3SVe
+bKZrkTSwZOpaobpEW/fiArJ38RTVy6yDrp6WuS3Vrjs7GcvNxiEOFSLQumXBeoMY
+jQGvniEGGwOEFzR3lBqsXRbaerVRBdMSa6Pyjr0xLEQqeT2pRD40+kKZjKblvG4f
+xXZGK2m1g2gyJKwgFibOQwji7MHKobSWkymTiM55Sq8ydbJC3FXd4pNDyIjkR06K
+AEHUx0zxkphutXB1vq6J9blc9Jq7APMhHb+X/LluwljvvOYIqaZouQ90ob7OAqeA
+PVmzzgqOO9lwYmCMghpjccNF+aGAkMmOUhrmT0RiP9UBbzhqi2A2TFcMZUbCZbFf
+6sFxgYKH7eo=
+=Jq6n
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261229/e08221f9/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 29 08:41:48 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 29 Dec 2026 08:41:48 +0000
+Subject: [R-pkg-team] r-bioc-txdbmaker_1.10.2+dfsg-1_source.changes ACCEPTED
+ into unstable
+Message-ID: <179853370842.2922862.4441138553409615666@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 29 Dec 2026 08:50:56 +0100
+Source: r-bioc-txdbmaker
+Architecture: source
+Version: 1.10.2+dfsg-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-txdbmaker (1.10.2+dfsg-1) unstable; urgency=medium
+ .
+   * Team upload.
+   * New upstream version
+Checksums-Sha1:
+ e5b42da12c7d5e8ea3fb909513f865eb8290a76c 2525 r-bioc-txdbmaker_1.10.2+dfsg-1.dsc
+ 36b3aceff6d9f2f299b844f10623871e054071b7 436880 r-bioc-txdbmaker_1.10.2+dfsg.orig.tar.xz
+ 0686e764f83d733fe6ea66485c83ff7ae7da9d03 6108 r-bioc-txdbmaker_1.10.2+dfsg-1.debian.tar.xz
+ 4cd0376b93fd00f007b89cc50718e8219356b671 14036 r-bioc-txdbmaker_1.10.2+dfsg-1_amd64.buildinfo
+Checksums-Sha256:
+ e572444afa32951e2dbdfeceed39047ef54b59af98362e1932650de05291027a 2525 r-bioc-txdbmaker_1.10.2+dfsg-1.dsc
+ 2824c1e88d40929349b3d05d02741e8235608db421a6eebfb8c9e393bf8eea05 436880 r-bioc-txdbmaker_1.10.2+dfsg.orig.tar.xz
+ 723b8d5b5fd7c5997205afcf94a0dbf9dedc3d840b34d490014ac1475b50e3e5 6108 r-bioc-txdbmaker_1.10.2+dfsg-1.debian.tar.xz
+ cedad57ac042db26a4563c52d1ca32a1329ac986b48c29b1c88b4e05c434defa 14036 r-bioc-txdbmaker_1.10.2+dfsg-1_amd64.buildinfo
+Files:
+ 8d23c4546b69926a615dae488951af4c 2525 gnu-r optional r-bioc-txdbmaker_1.10.2+dfsg-1.dsc
+ 9a7a80f36d996a7bbe55075fa8372d63 436880 gnu-r optional r-bioc-txdbmaker_1.10.2+dfsg.orig.tar.xz
+ 13f697ba1d506669f5afc8789e8c1d3b 6108 gnu-r optional r-bioc-txdbmaker_1.10.2+dfsg-1.debian.tar.xz
+ 5376ebe8c180934daaca03382e0d6561 14036 gnu-r optional r-bioc-txdbmaker_1.10.2+dfsg-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmszZxsRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtHwSA/9Ghekpa5KmzsONMMQV8Z8cmxAFcVNbrD1
+g8y83OULIe/tRUlXJbwyesJJXKIcn2/dEMQSw6LwBzxo47IGFh6gXroTfPvPAb68
+WN/zP8Uo11j/Ybn9HO5e3YLZaw8qfFizlyyArK/ZQjvCRLDamkUSwJ4RkuvD2TUu
+cz69eC01edwNWdwxoSpHAl+g49o07y7Cnjs9292isv5oW3HBjERb9lnADPeCBAeW
+o77tRoJFvRWnBzPzCSrLECcHW7BKQUBK4dmtRSmWd6Q1RZYN/Btt8f/tky1Xta55
+Zn9grzm5TbLDrAtUOic+6zkRd3F1TyXSiEXkA8ZdQyPuoLLao1kcYsY+qsCEZOdA
+QUgAtijTwpvb24Ont7OTXNCA6H2m1LR3ny8tqWt7hP+CbCv4I3mpeZmnX25ntqn/
+muclz0Gav0TZ+FrFeES6mB+wCc2CrgVrTiU11FfxtOjBMkKmRGerv4781vS2EXQU
+W8QJz3BA99lgsLNwgGTXCOmgUNtLxDd1n2HrYcPsibltWCbUreXPHb4NW5JakC+D
+zrnML7thJxk95QR2Y3QrhYoAeG/dVckKTVSe67LSkeU9aoTMUVRu20u3oflLA0XI
+1zQnwfEALKaD6d51oR8bMAjhgPgGtHpWr6t6u5ydwZZsFDmcbSf2tVfQR+26v6Rz
+08LPSE5EcRk=
+=0u5u
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261229/65b00313/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 29 08:41:55 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 29 Dec 2026 08:41:55 +0000
+Subject: [R-pkg-team] r-cran-biocmanager_1.30.28+dfsg-1_source.changes
+ ACCEPTED into unstable
+Message-ID: <179853371519.2922862.14097716312636119392@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 29 Dec 2026 08:52:19 +0100
+Source: r-cran-biocmanager
+Architecture: source
+Version: 1.30.28+dfsg-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-cran-biocmanager (1.30.28+dfsg-1) unstable; urgency=medium
+ .
+   * Team upload.
+   * New upstream version
+   * Disable i386 build in debian/salsa-ci.yml (routine-update)
+   * Prevent autopkgtest on 32-bit and s390x architectures where test
+     dependencies are unavailable (routine-update)
+Checksums-Sha1:
+ de9cd0af2dd7f1cb3bbe5bc3ae7bddf1761987d8 2378 r-cran-biocmanager_1.30.28+dfsg-1.dsc
+ 126105a409af1369e6802bae82c7717a53080d84 345148 r-cran-biocmanager_1.30.28+dfsg.orig.tar.xz
+ b4ad4b0857e26a00a68ff64594b3dae36c2b7774 5960 r-cran-biocmanager_1.30.28+dfsg-1.debian.tar.xz
+ 475b80916d4aa192f06b4a679eb8b3127864e26e 11380 r-cran-biocmanager_1.30.28+dfsg-1_amd64.buildinfo
+Checksums-Sha256:
+ b66a0077a94d45ccc212d7d386bdf56c899824e9e5e25c37e69a16ad4027a5fd 2378 r-cran-biocmanager_1.30.28+dfsg-1.dsc
+ 19ae9b5230a39a12f463ec48ee3ecffb6ea799b76e5ad342f44bb4f103c31755 345148 r-cran-biocmanager_1.30.28+dfsg.orig.tar.xz
+ 93999523b7f42fc6cf7661a1039e131bffded6cfdaeb331e9c575b660fd3cc64 5960 r-cran-biocmanager_1.30.28+dfsg-1.debian.tar.xz
+ 2970531f4ae17359a5369a5556684d856330da144eaa1f1871aad5656d9d8c6d 11380 r-cran-biocmanager_1.30.28+dfsg-1_amd64.buildinfo
+Files:
+ 8ec4eb4610aa6e5e01db35ebc66fe8e4 2378 gnu-r optional r-cran-biocmanager_1.30.28+dfsg-1.dsc
+ cdb5017d64c40ae67476e41ef15dfb14 345148 gnu-r optional r-cran-biocmanager_1.30.28+dfsg.orig.tar.xz
+ 160c1f427788be8dfe5dbd04e57e052d 5960 gnu-r optional r-cran-biocmanager_1.30.28+dfsg-1.debian.tar.xz
+ 0a36b7df3f28ee9f431ee85a614b5358 11380 gnu-r optional r-cran-biocmanager_1.30.28+dfsg-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmszZzgRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtHJ5xAAgfMgfY6Pby412Bmq6+ozC4eM8CVY8oGX
+dGIL+H8gV0t3JWWMtDiu85QvAGHLgWCInAFEXr9SixkXUHQIJkZJkCr1KwCjFlwS
+RVWV0R3gcww6tOE8TmktkDwF90c7wggVMKdtZ1RdiqHrc5Pqw5WSjm+1kZOvqatA
+jXaxFMVjT4gqEC6RORysreF7wDro25Vr/rHzdYPyNSJnfS2wBzn5yMlOBul47b2R
+dVETIvzzNRod/JMb7jklwO1JdbcHZJOf6m4FGy1kRc65KgwK/ztH5mXxXaN7kLp6
+jabSH0puPyZaSiZgSAY37TWHi02qIrP9J30vi2y24ko8EOzS0bIGmvM+7xkuuL6S
+YLjRf5oJSAJtLwL5DZAo1iaJjdcGuMoSni5iZZsC80RFSSX4CJC9vjcwcOgajo6L
+dRxXy3jxa0N+wlt7bvZPoIL/+PcIH+pZugi8VYwOoUOaHiZ6SSRiy+lgsw7v1lcZ
+RGsRObbhi73TAbRFBK6vkwZBGNiefjTiao1NyTkpD8G3gaULrb41s7sepBjFXsXi
+yZcVUpdO3yef5YaA6lS1lyDBCcqw+XshsXRzN4Y+no2WHjHA6zhSMoZY0IjqamH6
+4s7yLxNTiYPpedAo3IDnajRu1rw3zpBnc1JJM7wKNwk2Ws/wCfkZHu9HIKHcMJy+
+vpSDtMmW12M=
+=5BLm
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261229/b84da5ff/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 29 09:37:42 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 29 Dec 2026 09:37:42 +0000
+Subject: [R-pkg-team] Processing of
+ r-bioc-biovizbase_1.62.3+dfsg-1_source.changes
+Message-ID: <2907bc076ac508c9cb23ec3dbb56f4c9@usper.debian.org>
+
+r-bioc-biovizbase_1.62.3+dfsg-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-biovizbase_1.62.3+dfsg-1.dsc
+  r-bioc-biovizbase_1.62.3+dfsg.orig.tar.xz
+  r-bioc-biovizbase_1.62.3+dfsg-1.debian.tar.xz
+  r-bioc-biovizbase_1.62.3+dfsg-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 29 09:42:45 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 29 Dec 2026 09:42:45 +0000
+Subject: [R-pkg-team] Processing of r-cran-otel_0.3.0-1_source.changes
+Message-ID: <56bdf22ab6a0ca19f5981eb5c62dcae3@usper.debian.org>
+
+r-cran-otel_0.3.0-1_source.changes uploaded successfully to localhost
+along with the files:
+  r-cran-otel_0.3.0-1.dsc
+  r-cran-otel_0.3.0.orig.tar.gz
+  r-cran-otel_0.3.0-1.debian.tar.xz
+  r-cran-otel_0.3.0-1_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 29 10:07:26 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 29 Dec 2026 10:07:26 +0000
+Subject: [R-pkg-team] r-bioc-biovizbase_1.62.3+dfsg-1_source.changes
+ ACCEPTED into unstable
+Message-ID: <179853884617.2968771.7455957280532626682@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 29 Dec 2026 10:18:58 +0100
+Source: r-bioc-biovizbase
+Architecture: source
+Version: 1.62.3+dfsg-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-biovizbase (1.62.3+dfsg-1) unstable; urgency=medium
+ .
+   * New upstream version
+   * Attach GenomicRanges before running the RUnit test suite
+Checksums-Sha1:
+ 2719e6c928541a29a62165e5dcbef8dee11309bd 2675 r-bioc-biovizbase_1.62.3+dfsg-1.dsc
+ a8c730fd456b319341b768bae55e29a003a3d06a 2461268 r-bioc-biovizbase_1.62.3+dfsg.orig.tar.xz
+ 1d5f5d0f756550baa4e8720eed8ddde886c6e882 7044 r-bioc-biovizbase_1.62.3+dfsg-1.debian.tar.xz
+ bca60e06130ccee84f9584dd7ade6425d007fbde 17635 r-bioc-biovizbase_1.62.3+dfsg-1_amd64.buildinfo
+Checksums-Sha256:
+ f0419c84f21a0c9e70f5ae574bff5c7c61e3a6418a7530d4e57215522a8b2bf8 2675 r-bioc-biovizbase_1.62.3+dfsg-1.dsc
+ a9cb0a03d03a6b6e05a04d1cdaa14688b63dc3425a125d5fbfdbb58e302c460e 2461268 r-bioc-biovizbase_1.62.3+dfsg.orig.tar.xz
+ aab3d234ef3155b8d083d09a04a5ecc731e989c781763ee7634050c65daacbdd 7044 r-bioc-biovizbase_1.62.3+dfsg-1.debian.tar.xz
+ 8aed6e76c63b71fe8c7dd1e59df2c77f154b54d8dd62d5e1635522b9adcbc943 17635 r-bioc-biovizbase_1.62.3+dfsg-1_amd64.buildinfo
+Files:
+ cbfc97330c153b70bf424cd6c1685282 2675 gnu-r optional r-bioc-biovizbase_1.62.3+dfsg-1.dsc
+ e31815056490b06345d38bd0c3877e39 2461268 gnu-r optional r-bioc-biovizbase_1.62.3+dfsg.orig.tar.xz
+ a30abfeb9155faa367849bd520c01a1f 7044 gnu-r optional r-bioc-biovizbase_1.62.3+dfsg-1.debian.tar.xz
+ 2b0373f5fe8469697811126f83f48aff 17635 gnu-r optional r-bioc-biovizbase_1.62.3+dfsg-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmszfTYRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtH6fA/+Jeg7qq117t6ZbeOQxqYkg+7M7atQxvmX
+4Vp+gdn3+ygX6F2gL4FSvNc297rQc7S0yIgG+H+TCWTVIloUjKz3+yHz4mN/DFtb
+rcAQ2BJm3rYPStJLYi2X+2vhQnHGx1/r83jDveIrFpqljtLfk9tHe9f584feRz66
+S4O02JUx33vrRaS1cNGKzDa65XvOvjYoxjC/x1UDmoWavzlZGGPQkcKIXERqh0v6
+xbsR42N+/4xNtElUR3OjePp9IxDhUxO5fSUfQtDd81317kS6GItNVzgNOYWXIavP
+FDSs6pA2BIbZwDsvNzlPZtslrpQxK6RncGZnSWzxEtJ2v3fUAz6v02rb6i+s78Wc
+31kWISJsmQ9xeYm2RlL4uROr4F/odSxOLK+gn+Xc4WwJV1wQ6VlTpEoOaTjdFvkH
+0tZy/MC+Dnxoe1Me79yKzInqnbSchvdfEVZh6il1TivtsowJVUbiCzzJVa/0tWWH
+HDKWqmus7yOmYthHcMD01l6jWzGCPLEGztWoxdj98qa4E4o+Hd36QTya9AM+1slO
+Ua1a4qra9t9vaxsWt6urQkQNMYIicK25fvHkB1smmFpiY6iusZJP0OAMbVYWbn53
+hupO4Ljp17T9I5GtzIMqGhpdT7+k/NFOmf24/ws3UEWbzPPqub9cEWSCcUmCS49q
+XJ4tC6SiIHA=
+=YVvg
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261229/529e7ec4/attachment.sig>
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 29 10:07:32 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 29 Dec 2026 10:07:32 +0000
+Subject: [R-pkg-team] r-cran-otel_0.3.0-1_source.changes ACCEPTED into
+ unstable
+Message-ID: <179853885234.2968771.6599772467230553469@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 29 Dec 2026 10:29:52 +0100
+Source: r-cran-otel
+Architecture: source
+Version: 0.3.0-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-cran-otel (0.3.0-1) unstable; urgency=medium
+ .
+   * Team upload.
+   * Use uscan v5 $template template. (routine-update)
+   * New upstream version
+   * Prevent autopkgtest on 32-bit and s390x architectures where test
+     dependencies are unavailable (routine-update)
+   * Drop 'Rules-Requires-Root: no' from d/control (routine-update)
+   * Trim trailing whitespace.
+   * Set upstream metadata fields: Archive, Bug-Database, Bug-Submit, Repository,
+     Repository-Browse.
+Checksums-Sha1:
+ fbf3e5718ee19d2d4089cd503ce5ee0892282dc4 2183 r-cran-otel_0.3.0-1.dsc
+ 80c37e483d2a0c7553b52fe6dc987235324ef371 81535 r-cran-otel_0.3.0.orig.tar.gz
+ 6558dff5eb903b808894ee6092ebea57d07adf65 2768 r-cran-otel_0.3.0-1.debian.tar.xz
+ 111a46e292a6f1f1949a4af404ccae3987131df4 11217 r-cran-otel_0.3.0-1_amd64.buildinfo
+Checksums-Sha256:
+ 7dc50b788aa213aa79233c6701b194b3c5020998a4982d7ceb216c87ab1f8dcd 2183 r-cran-otel_0.3.0-1.dsc
+ 3fcfca6f950dadeb9448bcf17ba51d21a0f891130d5196e469085e6cc78c9a31 81535 r-cran-otel_0.3.0.orig.tar.gz
+ e89dfbe85dd48deb5355bc09dead0992a0fad2e1232ba3d6e4483a7685f7a696 2768 r-cran-otel_0.3.0-1.debian.tar.xz
+ 1a9b8bccea1e96eb6569a35323e186d4f6c7410a1571fd5965734d1a1ed17129 11217 r-cran-otel_0.3.0-1_amd64.buildinfo
+Files:
+ 896bcaaf3d1d29e53a6f4a4070da3b9c 2183 gnu-r optional r-cran-otel_0.3.0-1.dsc
+ b9c41923305ec69ba71e80b63e86ec02 81535 gnu-r optional r-cran-otel_0.3.0.orig.tar.gz
+ 41f6f5bb8bb48024716ae1379a9af976 2768 gnu-r optional r-cran-otel_0.3.0-1.debian.tar.xz
+ d1bc5f9cf77340bfa5114fbe7b269ad7 11217 gnu-r optional r-cran-otel_0.3.0-1_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAmszfp0RHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtEN/A//QkZrXf+aCwMDeLFODUnj9IWDuHHtjvJu
+HjeKtPDZmPM9XTlXdW4+TXV8Qb1gsLs62/eiEfxgTYED+sed0n0Dd5clFV3d0nGh
+HGJII6TenXzXMCA41YOJvCeivgSgx4sm5afXUKQCdlkKsiWZgJRi8Tg6dCNkAmJm
+PQSov/TIoNBjDDHjJ2/1DuWknt1PtMKRvfh54+tRWpznAPdPUQ+elv4WdYixiCo5
+9MZSBcM1tBECWrJ3m/0rU16HwH7begJjPL7M0/bc0QYeKhf1/GRMUHY4K6wEl7gn
+46g8BN4Zd0O8vNrrDyTkKu43jeHcV0xRz0mBQZ8aDZ3dYbA/folDuH2y93BiDc2C
+AF3EouuLKRzBsmFJM+C+yK4lbd0ysJbpmek/an8GOP8QHRcbJzDXJUnrk+EICWLI
+pgCFdkCY8CQf92n5Uv/A28rK4bqKEKH3gIPTD7lGSfAh0ccExNoBrQ58DMNj6416
+nvt04tngLf8BWbHvB3yd5au1g63zF7vbda1wQldf8+aiJpadXcpB9B2PayeUk/Mf
+NBJ2HePTj7a5+t0m5ojllfhBb8DDPL4C+kbWcdKUcOEVvoYFULCni81gA9CRdtAh
+2TKJl+8ZJrVJHtrEBCzAfHAXmiW7/DJW3dW8fM40WMzDYcGn4V0+EUARXOibFcGI
+JdGqrn0FEyk=
+=sDbQ
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261229/f56fb8c6/attachment.sig>
+
+From owner at bugs.debian.org  Tue Dec 29 12:19:04 2026
+From: owner at bugs.debian.org (Debian Bug Tracking System)
+Date: Tue, 29 Dec 2026 12:19:04 +0000
+Subject: [R-pkg-team] Processed: Closed by upload just in Debian
+References: <azOk9Q2gfOYDfteM@an3as.eu> <E1xhad3-006dJ9-1j@paradis.debian.org>
+Message-ID: <handler.s.B1159326.179854668220368.transcript@bugs.debian.org>
+
+Processing control commands:
+
+> close -1 2.23.3+dfsg-1
+Bug #1159326 [src:r-cran-openmx] r-cran-openmx: FTBFS: error: ISO C++ forbids declaration of 'EIGEN_EMPTY_STRUCT_CTOR' with no type [-Wtemplate-body]
+Marked as fixed in versions r-cran-openmx/2.23.3+dfsg-1.
+Bug #1159326 [src:r-cran-openmx] r-cran-openmx: FTBFS: error: ISO C++ forbids declaration of 'EIGEN_EMPTY_STRUCT_CTOR' with no type [-Wtemplate-body]
+Marked Bug as done
+
+-- 
+1159326: https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1159326
+Debian Bug Tracking System
+Contact owner at bugs.debian.org with problems
+
+
+From andreas at an3as.eu  Tue Dec 29 12:17:57 2026
+From: andreas at an3as.eu (Andreas Tille)
+Date: Tue, 29 Dec 2026 13:17:57 +0100
+Subject: [R-pkg-team] Bug#1159326: Closed by upload just in Debian
+References: <E1xhad3-006dJ9-1j@paradis.debian.org>
+Message-ID: <azOk9Q2gfOYDfteM@an3as.eu>
+
+Control: close -1 2.23.3+dfsg-1
+Thanks
+
+Hi Santiago,
+
+my upload of 2.23.3+dfsg-1 seems to have crossed with your bug report
+more or less - in any case I was just doing an upload of latest version
+without noticing there is this bug report.
+
+You asked me in another bug report to close with version. While this
+was to close a bug is deprecated according to[1] I try to follow your
+suggestion.
+
+Hope this helps
+   Andreas.
+
+
+[1] https://www.debian.org/Bugs/server-control
+
+-- 
+https://fam-tille.de
+
+
+From sanvila at debian.org  Tue Dec 29 12:43:54 2026
+From: sanvila at debian.org (Santiago Vila)
+Date: Tue, 29 Dec 2026 13:43:54 +0100
+Subject: [R-pkg-team] Bug#1159326: Closed by upload just in Debian
+In-Reply-To: <azOk9Q2gfOYDfteM@an3as.eu>
+References: <azOk9Q2gfOYDfteM@an3as.eu> <E1xhad3-006dJ9-1j@paradis.debian.org>
+Message-ID: <azOrCrpBOOfSmVmT@nuc>
+
+On Tue, Dec 29, 2026 at 01:17:57PM +0100, Andreas Tille wrote:
+> my upload of 2.23.3+dfsg-1 seems to have crossed with your bug report
+> more or less - in any case I was just doing an upload of latest version
+> without noticing there is this bug report.
+> 
+> You asked me in another bug report to close with version. While this
+> was to close a bug is deprecated according to[1] I try to follow your
+> suggestion.
+
+Ok, just to clarify, by "closing with version" I really meant "any of
+the available methods in which the BTS knows the version which closed
+the bug", and I was thinking about these two:
+
+- Sending "close number version" to control at b.d.o
+- Sending "Version: version" to nnn-done at bugs.debian.org
+
+I didn't know the first form was deprecated, but as a bug reporter I
+don't mind at all if I receive less notifications, so feel free to
+choose any of them.
+
+(Using control at b.d.o is still very useful when one needs to send
+several commands to control@, like reassign + affects + found + close,
+so it's certainly not deprecated for me :-)
+
+(In either case, I already learned from Lucas not to care too much
+about this, because if the bug is closed on error and the package
+keeps failing to build, it will appear in my radar again anyway).
+
+Thanks.
+
+
+From locutusofborg at debian.org  Tue Dec 29 19:31:25 2026
+From: locutusofborg at debian.org (Gianfranco Costamagna)
+Date: Tue, 29 Dec 2026 19:31:25 +0000 (UTC)
+Subject: [R-pkg-team] Bug#1159655:
+Message-ID: <1880696074.6013450.1798572685359@mail.yahoo.com>
+
+Source: r-cran-rmarkdown
+Version: 2.32+dfsg-1
+Severity: serious
+
+Hello, looks like new pandoc made the autopkgtest regress on sid.
+
+
+607s Type 'contributors()' for more information and
+
+607s 'citation()' on how to cite R or R packages in publications.
+
+607s 
+
+607s Type 'demo()' for some demos, 'help()' for on-line help, or
+
+607s 'help.start()' for an HTML browser interface to help.
+
+607s Type 'q()' to quit R.
+
+607s 
+
+607s > # only run this test on CI platforms
+
+607s > if (.Platform$OS.type == 'unix' && isTRUE(as.logical(Sys.getenv("CI"))) && rmarkdown::pandoc_available()) {
+
+607s + 
+
+607s + # test if Word documents can be rendered with a specified intermediate dir
+
+607s + # (https://github.com/rstudio/rmarkdown/issues/1431)
+
+607s + system2(rmarkdown::pandoc_exec(), '--print-default-data-file reference.docx', stdout = 'rmd/template.docx')
+
+607s + rmarkdown::render('rmd/word.Rmd', intermediates_dir = 'tmp')
+
+607s + 
+
+607s + # bib files should be copied to the intermediates dir:
+
+607s + # https://github.com/rstudio/rmarkdown/issues/1358
+
+607s + rmarkdown::render('rmd/two-bibs.Rmd', intermediates_dir = tempdir())
+
+607s + 
+
+607s + # use an absolute output_dir should not trigger a file.rename() warning
+
+607s + # (https://github.com/rstudio/rmarkdown/issues/1224)
+
+607s + withCallingHandlers(
+
+607s + rmarkdown::render(
+
+607s + 'rmd/output_dir.Rmd', output_dir = file.path(tempdir(), 'output'),
+
+607s + intermediates_dir = file.path(tempdir(), 'tmp')
+
+607s + ), warning = function(e) {
+
+607s + if (identical(deparse(e$call), 'file.rename(from, to)') || grepl('cannot rename file', e$message)) {
+
+607s + stop(e)
+
+607s + }
+
+607s + }
+
+607s + )
+
+607s + 
+
+607s + # the default LaTeX template should work with multiple authors:
+
+607s + # https://github.com/rstudio/rmarkdown/issues/1716
+
+607s + rmarkdown::render('rmd/two-authors.Rmd')
+
+607s + 
+
+607s + # R code in YAML should be evaluated before YAML is passed to Pandoc:
+
+607s + # https://github.com/rstudio/rmarkdown/issues/1709
+
+607s + rmarkdown::render('rmd/yaml-r-code.Rmd')
+
+607s + 
+
+607s + # raw blocks in header-includes should work:
+
+607s + # https://github.com/rstudio/rmarkdown/issues/1729
+
+607s + rmarkdown::render('rmd/raw-header.Rmd')
+
+607s + 
+
+607s + # anchor_sections should work without Lua error
+
+607s + # https://github.com/rstudio/rmarkdown/pull/1964
+
+607s + rmarkdown::render("rmd/anchor-sections.Rmd")
+
+607s + 
+
+607s + # Finding resource in custom formats
+
+607s + # https://github.com/rstudio/rmarkdown/issues/2493
+
+607s + rmarkdown::render("rmd/clean-format.Rmd")
+
+607s + 
+
+607s + # base64 encoded images should work for PDF output
+
+607s + # https://github.com/rstudio/rmarkdown/issues/2604
+
+607s + rmarkdown::render("rmd/base64-pdf.Rmd")
+
+607s + 
+
+607s + }
+
+607s > 
+
+607s BEGIN TEST testthat.R
+
+607s 
+
+607s R version 4.6.2 (2026-10-29) -- "Diversified Portfolio"
+
+607s Copyright (C) 2026 The R Foundation for Statistical Computing
+
+607s Platform: powerpc64le-unknown-linux-gnu
+
+607s 
+
+607s R is free software and comes with ABSOLUTELY NO WARRANTY.
+
+607s You are welcome to redistribute it under certain conditions.
+
+607s Type 'license()' or 'licence()' for distribution details.
+
+607s 
+
+607s R is a collaborative project with many contributors.
+
+607s Type 'contributors()' for more information and
+
+607s 'citation()' on how to cite R or R packages in publications.
+
+607s 
+
+607s Type 'demo()' for some demos, 'help()' for on-line help, or
+
+607s 'help.start()' for an HTML browser interface to help.
+
+607s Type 'q()' to quit R.
+
+607s 
+
+608s > library(testthat)
+
+608s > if (identical(Sys.getenv("NOT_CRAN"), "true")) test_check("rmarkdown")
+
+608s Loading required package: rmarkdown
+
+610s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+611s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+612s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+613s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+615s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+624s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+626s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+626s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+627s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+629s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+629s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+630s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+632s [WARNING] Deprecated: --webtex. Use --math-method=webtex[:URL] instead.
+
+633s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+634s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+634s a
+
+634s 1 10
+
+635s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+635s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+636s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+637s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+638s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+639s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+639s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+640s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+644s [WARNING] Deprecated: markdown_github. Use gfm instead.
+
+644s [WARNING] Deprecated: markdown_github. Use gfm instead.
+
+645s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+647s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+653s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+656s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+663s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+663s [WARNING] file11d110f1e827 is not UTF-8 encoded: falling back to latin1.
+
+667s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+668s Error parsing YAML metadata at "file11d13367430a.md" (line 1, column 1):
+
+668s file11d13367430a.md:12:5: ']' is indented too little to end the flow sequence
+
+668s |
+
+668s 12 | ]
+
+668s | ^
+
+669s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+678s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+681s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+684s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+684s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+688s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+696s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+709s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+712s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+712s 
+
+712s 
+
+712s processing file: file-exists.Rmd
+
+712s output file: /var/tmp/autopkgtest_tmp.3c9bd47015/testthat/file-exists.knit.md
+
+712s 
+
+712s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+713s 
+
+713s Output created: file-exists.html
+
+713s 
+
+713s 
+
+713s processing file: file-exists.Rmd
+
+713s output file: file-exists.knit.md
+
+713s 
+
+713s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+713s 
+
+713s Output created: file-exists.html
+
+714s 
+
+714s 
+
+714s processing file: file-exists.Rmd
+
+714s output file: file-exists.knit.md
+
+714s 
+
+714s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+714s 
+
+714s Output created: file-exists.html
+
+715s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+715s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+716s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+716s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+717s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+718s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+731s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+732s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+733s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+733s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+734s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+735s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+736s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+736s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+738s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+740s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+741s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+744s 
+
+744s Rendering: /tmp/RtmpcfRuWR/file11d16b9291b8/PageA.Rmd
+
+744s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+744s 
+
+744s Rendering: /tmp/RtmpcfRuWR/file11d16b9291b8/PageB.rmd
+
+745s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+745s 
+
+745s Rendering: /tmp/RtmpcfRuWR/file11d16b9291b8/PageC.md
+
+745s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+745s 
+
+745s Rendering: /tmp/RtmpcfRuWR/file11d16b9291b8/index.Rmd
+
+746s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+746s 
+
+746s Rendering: /tmp/RtmpcfRuWR/file11d16b9291b8/PageD.R
+
+747s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+747s 
+
+747s Output created: _site/index.html
+
+748s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+748s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+749s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+750s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+752s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+754s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+756s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+758s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+759s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+760s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+760s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+761s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+762s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+762s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+763s [WARNING] Deprecated: --mathjax. Use --math-method=mathjax[:URL] instead.
+
+764s [ FAIL 1 | WARN 9 | SKIP 6 | PASS 452 ]
+
+764s 
+
+764s ?? Skipped tests (6) ???????????????????????????????????????????????????????????
+
+764s ? empty test (2): 'test-formats.R:68:1', 'test-resources.R:184:1'
+
+764s ? packageVersion("htmltools") >= "0.5.1" is TRUE (1): 'test-notebook.R:112:3'
+
+764s ? Version of Pandoc is greater than 2.0.5. (1):
+
+764s 'test-powerpoint_presentation.R:3:3'
+
+764s ? Version of Pandoc is greater than 2.10.1. (1): 'test-github_document.R:78:3'
+
+764s ? Version of Pandoc is greater than 2.13. (1): 'test-md_document.R:25:3'
+
+764s 
+
+764s ?? Warnings ????????????????????????????????????????????????????????????????????
+
+765s ?? Warning ('test-encode-decode.R:1:1'): (code run outside of `test_that()`) ???
+
+765s `context()` was deprecated in the 3rd edition.
+
+765s Backtrace:
+
+765s ?
+
+765s 1. ??testthat::context("encoding") at test-encode-decode.R:1:1
+
+765s 2. ??testthat:::edition_deprecate(3, "context()")
+
+765s 3. ??cli::cli_warn(...)
+
+765s ?? Warning ('test-htmlparse.R:1:1'): (code run outside of `test_that()`) ???????
+
+765s `context()` was deprecated in the 3rd edition.
+
+765s Backtrace:
+
+765s ?
+
+765s 1. ??testthat::context("HTML parsing") at test-htmlparse.R:1:1
+
+765s 2. ??testthat:::edition_deprecate(3, "context()")
+
+765s 3. ??cli::cli_warn(...)
+
+765s ?? Warning ('test-notebook.R:1:1'): (code run outside of `test_that()`) ????????
+
+765s `context()` was deprecated in the 3rd edition.
+
+765s Backtrace:
+
+765s ?
+
+765s 1. ??testthat::context("notebook") at test-notebook.R:1:1
+
+765s 2. ??testthat:::edition_deprecate(3, "context()")
+
+765s 3. ??cli::cli_warn(...)
+
+765s ?? Warning ('test-params.R:1:1'): (code run outside of `test_that()`) ??????????
+
+765s `context()` was deprecated in the 3rd edition.
+
+765s Backtrace:
+
+765s ?
+
+765s 1. ??testthat::context("params") at test-params.R:1:1
+
+765s 2. ??testthat:::edition_deprecate(3, "context()")
+
+765s 3. ??cli::cli_warn(...)
+
+765s ?? Warning ('test-resources.R:1:1'): (code run outside of `test_that()`) ???????
+
+765s `context()` was deprecated in the 3rd edition.
+
+765s Backtrace:
+
+765s ?
+
+765s 1. ??testthat::context("resource discovery") at test-resources.R:1:1
+
+765s 2. ??testthat:::edition_deprecate(3, "context()")
+
+765s 3. ??cli::cli_warn(...)
+
+765s ?? Warning ('test-spin.R:1:1'): (code run outside of `test_that()`) ????????????
+
+765s `context()` was deprecated in the 3rd edition.
+
+765s Backtrace:
+
+765s ?
+
+765s 1. ??testthat::context("spin") at test-spin.R:1:1
+
+765s 2. ??testthat:::edition_deprecate(3, "context()")
+
+765s 3. ??cli::cli_warn(...)
+
+765s ?? Warning ('test-utils.R:1:1'): (code run outside of `test_that()`) ???????????
+
+765s `context()` was deprecated in the 3rd edition.
+
+765s Backtrace:
+
+765s ?
+
+765s 1. ??testthat::context("utility functions") at test-utils.R:1:1
+
+765s 2. ??testthat:::edition_deprecate(3, "context()")
+
+765s 3. ??cli::cli_warn(...)
+
+765s ?? Warning ('test-vignette.R:1:1'): (code run outside of `test_that()`) ????????
+
+765s `context()` was deprecated in the 3rd edition.
+
+765s Backtrace:
+
+765s ?
+
+765s 1. ??testthat::context("html_vignette format") at test-vignette.R:1:1
+
+765s 2. ??testthat:::edition_deprecate(3, "context()")
+
+765s 3. ??cli::cli_warn(...)
+
+765s ?? Warning ('test-yml-parsing.R:1:1'): (code run outside of `test_that()`) ?????
+
+765s `context()` was deprecated in the 3rd edition.
+
+765s Backtrace:
+
+765s ?
+
+765s 1. ??testthat::context("yaml front matter") at test-yml-parsing.R:1:1
+
+765s 2. ??testthat:::edition_deprecate(3, "context()")
+
+765s 3. ??cli::cli_warn(...)
+
+765s 
+
+765s ?? Failed tests ????????????????????????????????????????????????????????????????
+
+765s ?? Error ('test-resources.R:13:3'): R Markdown resource discovery finds expected resources ??
+
+765s Error: pandoc document conversion failed with error 64
+
+765s Backtrace:
+
+765s ?
+
+765s 1. ??rmarkdown::find_external_resources(test_path("resources/rmarkdown.Rmd")) at test-resources.R:13:3
+
+765s 2. ??rmarkdown:::discover_rmd_resources(input_file, discover_single_resource)
+
+765s 3. ??rmarkdown::render(...)
+
+765s 4. ??rmarkdown (local) convert(output_file, run_citeproc)
+
+765s 5. ??rmarkdown (local) convert_it(output)
+
+765s 6. ??rmarkdown (local) convert_fun(...)
+
+765s 7. ??rmarkdown:::stop2(...)
+
+765s 
+
+765s [ FAIL 1 | WARN 9 | SKIP 6 | PASS 452 ]
+
+765s Error:
+
+765s ! Test failures.
+
+765s Execution halted
+
+766s autopkgtest [19:16:19]: test run-unit-test: -----------------------]
+
+? test run-unit-test: test results
+? test pkg-r-autopkgtest: preparing testbed
+? test pkg-r-autopkgtest: test run
+880s autopkgtest [19:18:14]: test pkg-r-autopkgtest: [-----------------------
+
+881s Test: Try to load the R library rmarkdown
+
+881s 
+
+881s R version 4.6.2 (2026-10-29) -- "Diversified Portfolio"
+
+881s Copyright (C) 2026 The R Foundation for Statistical Computing
+
+881s Platform: powerpc64le-unknown-linux-gnu
+
+881s 
+
+881s R is free software and comes with ABSOLUTELY NO WARRANTY.
+
+881s You are welcome to redistribute it under certain conditions.
+
+881s Type 'license()' or 'licence()' for distribution details.
+
+881s 
+
+881s R is a collaborative project with many contributors.
+
+881s Type 'contributors()' for more information and
+
+881s 'citation()' on how to cite R or R packages in publications.
+
+881s 
+
+881s Type 'demo()' for some demos, 'help()' for on-line help, or
+
+881s 'help.start()' for an HTML browser interface to help.
+
+881s Type 'q()' to quit R.
+
+881s 
+
+881s > library('rmarkdown')
+
+882s > 
+
+882s autopkgtest [19:18:16]: test pkg-r-autopkgtest: -----------------------]
+
+? test pkg-r-autopkgtest: test results
+? Closing: summary
+
+G.
+
+
+From owner at bugs.debian.org  Tue Dec 29 19:37:02 2026
+From: owner at bugs.debian.org (Debian Bug Tracking System)
+Date: Tue, 29 Dec 2026 19:37:02 +0000
+Subject: [R-pkg-team] Processed: your mail
+References: <716540417.6014521.1798572950839@mail.yahoo.com>
+Message-ID: <handler.s.C.1798572956346605.transcript@bugs.debian.org>
+
+Processing commands for control at bugs.debian.org:
+
+> retitle 1159655 "r-cran-markdown" autopkgtest failures with new pandoc
+Bug #1159655 [src:r-cran-rmarkdown] (no subject)
+Set Bug title to '"r-cran-markdown" autopkgtest failures with new pandoc'.
+> thanks
+Stopping processing here.
+
+Please contact me if you need assistance.
+-- 
+1159655: https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1159655
+Debian Bug Tracking System
+Contact owner at bugs.debian.org with problems
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 29 22:00:47 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 29 Dec 2026 22:00:47 +0000
+Subject: [R-pkg-team] Processing of
+ r-bioc-rhdf5lib_2.2.0+dfsg-3_source.changes
+Message-ID: <fe8c9f4390d5e3000e484b20e47ec1b4@usper.debian.org>
+
+r-bioc-rhdf5lib_2.2.0+dfsg-3_source.changes uploaded successfully to localhost
+along with the files:
+  r-bioc-rhdf5lib_2.2.0+dfsg-3.dsc
+  r-bioc-rhdf5lib_2.2.0+dfsg-3.debian.tar.xz
+  r-bioc-rhdf5lib_2.2.0+dfsg-3_amd64.buildinfo
+
+Greetings,
+
+	Your Debian queue daemon (running on host usper.debian.org)
+
+
+From ftpmaster at ftp-master.debian.org  Tue Dec 29 22:07:06 2026
+From: ftpmaster at ftp-master.debian.org (Debian FTP Masters)
+Date: Tue, 29 Dec 2026 22:07:06 +0000
+Subject: [R-pkg-team] r-bioc-rhdf5lib_2.2.0+dfsg-3_source.changes ACCEPTED
+ into unstable
+Message-ID: <179858202685.3466055.7976898180178672737@fasolo.debian.org>
+
+Thank you for your contribution to Debian.
+
+
+
+Accepted:
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Format: 1.8
+Date: Tue, 29 Dec 2026 22:50:31 +0100
+Source: r-bioc-rhdf5lib
+Architecture: source
+Version: 2.2.0+dfsg-3
+Distribution: unstable
+Urgency: medium
+Maintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>
+Changed-By: Andreas Tille <tille at debian.org>
+Changes:
+ r-bioc-rhdf5lib (2.2.0+dfsg-3) unstable; urgency=medium
+ .
+   * Make the build reproducible on arm64: keep the build host's kernel
+     release out of the vendored HDF5 build settings.
+Checksums-Sha1:
+ 9d7fe1df5f2deeb3aad82b4e15701b8589c736f0 2181 r-bioc-rhdf5lib_2.2.0+dfsg-3.dsc
+ 1dd3bdc30938adc99705a8f15bd05e61da8d8ac9 5612 r-bioc-rhdf5lib_2.2.0+dfsg-3.debian.tar.xz
+ b3a16da2473ef145a19d30d1fade8d03db20a91f 12671 r-bioc-rhdf5lib_2.2.0+dfsg-3_amd64.buildinfo
+Checksums-Sha256:
+ 57009de73a3e5289611191b672bdcbd91d18b6407fe4c6d6ee61248fd2ede566 2181 r-bioc-rhdf5lib_2.2.0+dfsg-3.dsc
+ 0b0e0bcd733d73f242af51e722decd588d2ca991f67e8bc3804123f573007722 5612 r-bioc-rhdf5lib_2.2.0+dfsg-3.debian.tar.xz
+ 59860f98c48f496d6a54e50c77830875008ea20adacb8f5ed75281f8a909ad26 12671 r-bioc-rhdf5lib_2.2.0+dfsg-3_amd64.buildinfo
+Files:
+ 0720dd14cc34bf5b3140b44ea0585cd6 2181 gnu-r optional r-bioc-rhdf5lib_2.2.0+dfsg-3.dsc
+ 9de3a122be8b8004c20b19aba08226a3 5612 gnu-r optional r-bioc-rhdf5lib_2.2.0+dfsg-3.debian.tar.xz
+ 3bda1be92879b93cbf90a6b6f1962f0b 12671 gnu-r optional r-bioc-rhdf5lib_2.2.0+dfsg-3_amd64.buildinfo
+
+-----BEGIN PGP SIGNATURE-----
+
+iQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAms0LCYRHHRpbGxlQGRl
+Ymlhbi5vcmcACgkQV4oElNHGRtHxWQ/5Ac34Epd6ZZR6mrtEeBmFs3Asf8nVV2Ub
+wnQqFsOq0RRR9L+JlwjdPKz1H6Pw4bStTfC88isa9rA2Ns+9COewE5N5JNSqvbJr
+aBOEdnogVkjqOEo+lQNHW1GQJ+BqPPazfDD/2ARMQg4EBlaMRfg4faRWTIyVbve4
+t36OQGwXcOJOvXjqHHcWUgSfUMdW+2HlivVirERTr2k8YlKMDXhnfgwRac7x76J9
+DNTLk75wXPNUWdEEV3kh17LIkZpmfmSINu16ZEL6pXlW3X5vWt38vdfQa1vsUun/
+7qmjoxE+m7qTs0HtpAfTsHdNuYPNhiKyR31Pb7uYFUnHtdG6159FrMcDczYt98Jf
+pgjtd1MpIwJ13X4dtS/cF5rnNNVdKBgKO6BNiLK8cCf9BVAbZFukyJEjBE0s8kP1
+9ZVx4a/3CPI/RVhac1DoXRT2Qlmru6+c+lkrN7k0sDnALd05LHvtUBM2yOCHw3yW
+pGpIEFsZhKHYO9w4CSUM2gRg4Z20NhXHkuOI8eNxFMUx+vvv0Ejvwam9lpHEcA8j
+hmjdiyxbYWne3fCTQswSH/I0FOHvFdfflopRQ9g9lGYtF8USl/JUF0WccjUT/s/W
+JXnITeLlDSzB+WVQYUM6RVxzp84ifBxymvKWXMbicE5ZsJz2mBtAnoSOXw5YHiUy
+kQpnaQuQQBk=
+=wCnb
+-----END PGP SIGNATURE-----
+
+-------------- next part --------------
+A non-text attachment was scrubbed...
+Name: not available
+Type: application/pgp-signature
+Size: 228 bytes
+Desc: not available
+URL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261229/65f93d40/attachment.sig>
+
+From noreply at release.debian.org  Wed Dec 30 04:39:13 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Wed, 30 Dec 2026 04:39:13 +0000
+Subject: [R-pkg-team] r-cran-jpeg 0.1-12-1 MIGRATED to testing
+Message-ID: <E1xilSz-0000000Fvv7-0xto@respighi.debian.org>
+
+FYI: The status of the r-cran-jpeg source package
+in Debian's testing distribution has changed.
+
+  Previous version: 0.1-11-2
+  Current version:  0.1-12-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From noreply at release.debian.org  Wed Dec 30 04:39:13 2026
+From: noreply at release.debian.org (Debian testing watch)
+Date: Wed, 30 Dec 2026 04:39:13 +0000
+Subject: [R-pkg-team] r-cran-listenv 1.2.0+dfsg-1 MIGRATED to testing
+Message-ID: <E1xilSz-0000000FvvC-1DGn@respighi.debian.org>
+
+FYI: The status of the r-cran-listenv source package
+in Debian's testing distribution has changed.
+
+  Previous version: 1.1.0+dfsg-1
+  Current version:  1.2.0+dfsg-1
+
+-- 
+This email is automatically generated once a day.  As the installation of
+new packages into testing happens multiple times a day you will receive
+later changes on the next day.
+See https://release.debian.org/testing-watch/ for more information.
+
+
+From locutusofborg at debian.org  Wed Dec 30 07:44:29 2026
+From: locutusofborg at debian.org (Gianfranco Costamagna)
+Date: Wed, 30 Dec 2026 07:44:29 +0000 (UTC)
+Subject: [R-pkg-team] Bug#1159655:
+References: <451608371.6087319.1798616669418.ref@mail.yahoo.com>
+ <1880696074.6013450.1798572685359@mail.yahoo.com>
+Message-ID: <451608371.6087319.1798616669418@mail.yahoo.com>
+
+control: tags -1 patch fixed-upstream
+
+Hello, the new upstream release 2.33 looks fixed, but also cherry-picking the 4 lines change works
+
+diff -Nru r-cran-rmarkdown-2.32+dfsg/debian/changelog r-cran-rmarkdown-2.32+dfsg/debian/changelog
+--- r-cran-rmarkdown-2.32+dfsg/debian/changelog 2026-10-28 16:47:01.000000000 +0000
++++ r-cran-rmarkdown-2.32+dfsg/debian/changelog 2026-12-29 23:48:25.000000000 +0000
+@@ -1,3 +1,9 @@
++r-cran-rmarkdown (2.32+dfsg-1.1) UNRELEASED; urgency=medium
++
++ * Cherry-pick upstream fix for newer pandoc (Closes: #1159655)
++
++ -- Gianfranco Costamagna <locutusofborg at debian.org> Wed, 30 Dec 2026 00:48:25 +0100
++
+r-cran-rmarkdown (2.32+dfsg-1) unstable; urgency=medium
+
+* New upstream version
+diff -Nru r-cran-rmarkdown-2.32+dfsg/debian/patches/ee8a8d53d85bacef1ed3413deeff63d460559e20.patch r-cran-rmarkdown-2.32+dfsg/debian/patches/ee8a8d53d85bacef1ed3413deeff63d460559e20.patch
+--- r-cran-rmarkdown-2.32+dfsg/debian/patches/ee8a8d53d85bacef1ed3413deeff63d460559e20.patch 1970-01-01 00:00:00.000000000 +0000
++++ r-cran-rmarkdown-2.32+dfsg/debian/patches/ee8a8d53d85bacef1ed3413deeff63d460559e20.patch 2026-12-29 23:46:58.000000000 +0000
+@@ -0,0 +1,31 @@
++From ee8a8d53d85bacef1ed3413deeff63d460559e20 Mon Sep 17 00:00:00 2001
++From: Yihui Xie <xie at yihui.name>
++Date: Fri, 16 Oct 2026 18:48:52 -0400
++Subject: [PATCH] Use inline flow sequence for pandoc_args in test fixture
++
++Pandoc nightly tightened its YAML parser and now rejects a flow
++sequence whose closing `]` is indented no more than its mapping key,
++breaking the resource-discovery test (test-resources.R) with a
++PandocParseError (exit 64). Collapse pandoc_args onto one line so the
++YAML stays valid under the stricter parser.
++
++Co-Authored-By: Claude Opus 4.8 <noreply at anthropic.com>
++---
++ tests/testthat/resources/rmarkdown.Rmd | 4 +---
++ 1 file changed, 1 insertion(+), 3 deletions(-)
++
++diff --git a/tests/testthat/resources/rmarkdown.Rmd b/tests/testthat/resources/rmarkdown.Rmd
++index 6852eace22..33db11d988 100644
++--- a/tests/testthat/resources/rmarkdown.Rmd
+++++ b/tests/testthat/resources/rmarkdown.Rmd
++@@ -7,9 +7,7 @@ output:
++ css: empty.css
++ includes:
++ before_body: empty.md
++- pandoc_args: [
++- "--title-prefix", "empty.png"
++- ]
+++ pandoc_args: ["--title-prefix", "empty.png"]
++ resource_files:
++ - empty.tsv
++ ---
+diff -Nru r-cran-rmarkdown-2.32+dfsg/debian/patches/series r-cran-rmarkdown-2.32+dfsg/debian/patches/series
+--- r-cran-rmarkdown-2.32+dfsg/debian/patches/series 2026-10-28 16:47:01.000000000 +0000
++++ r-cran-rmarkdown-2.32+dfsg/debian/patches/series 2026-12-29 23:48:20.000000000 +0000
+@@ -1 +1,2 @@
+skip-a-few-tests.patch
++ee8a8d53d85bacef1ed3413deeff63d460559e20.patch
+
+
+https://launchpadlibrarian.net/892198457/r-cran-rmarkdown_2.32+dfsg-1_2.32+dfsg-1ubuntu1.diff.gz
+
+G.
+
+
+From owner at bugs.debian.org  Wed Dec 30 07:47:02 2026
+From: owner at bugs.debian.org (Debian Bug Tracking System)
+Date: Wed, 30 Dec 2026 07:47:02 +0000
+Subject: [R-pkg-team] Processed:
+References: <451608371.6087319.1798616669418@mail.yahoo.com>
+ <1880696074.6013450.1798572685359@mail.yahoo.com>
+Message-ID: <handler.s.B1159655.17986166751092911.transcript@bugs.debian.org>
+
+Processing control commands:
+
+> tags -1 patch fixed-upstream
+Bug #1159655 [src:r-cran-rmarkdown] "r-cran-markdown" autopkgtest failures with new pandoc
+Added tag(s) patch and fixed-upstream.
+
+-- 
+1159655: https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1159655
+Debian Bug Tracking System
+Contact owner at bugs.debian.org with problems
+
+
