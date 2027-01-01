@@ -18326,6 +18326,38 @@
       "thread_id": "thread-0062033c113c",
       "thread_depth": 0,
       "month": "2026-12"
+    },
+    {
+      "id": "msg-8da03eb1cafb",
+      "message_id": "<75c607e6723e9e1baf899cfaa471f642@usper.debian.org>",
+      "from_name": "Debian FTP Masters",
+      "from_email_hash": "0aa57d4ccb965fdaec87288efe8a1b920f90abe49463addcaf3770ac56938312",
+      "date": "2026-12-31T08:06:28Z",
+      "subject": "[R-pkg-team] Processing of r-bioc-txdbmaker_1.10.2+dfsg-2_source.changes",
+      "subject_clean": "[R-pkg-team] Processing of r-bioc-txdbmaker_1.10.2+dfsg-2_source.changes",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "r-bioc-txdbmaker_1.10.2+dfsg-2_source.changes uploaded successfully to localhost\nalong with the files:\n  r-bioc-txdbmaker_1.10.2+dfsg-2.dsc\n  r-bioc-txdbmaker_1.10.2+dfsg-2.debian.tar.xz\n  r-bioc-txdbmaker_1.10.2+dfsg-2_amd64.buildinfo\n\nGreetings,\n\n\tYour Debian queue daemon (running on host usper.debian.org)",
+      "body_snippet": "r-bioc-txdbmaker_1.10.2+dfsg-2_source.changes uploaded successfully to localhost\nalong with the files:\n  r-bioc-txdbmaker_1.10.2+dfsg-2.dsc\n  r-bioc-txdbmaker_1.10.2+dfsg-2.debian.tar.xz\n  r-bioc-txdb",
+      "thread_id": "thread-8da03eb1cafb",
+      "thread_depth": 0,
+      "month": "2026-12"
+    },
+    {
+      "id": "msg-6139cdae590d",
+      "message_id": "<179870546962.679799.15048774981301412304@fasolo.debian.org>",
+      "from_name": "Debian FTP Masters",
+      "from_email_hash": "0aa57d4ccb965fdaec87288efe8a1b920f90abe49463addcaf3770ac56938312",
+      "date": "2026-12-31T08:24:29Z",
+      "subject": "[R-pkg-team] r-bioc-txdbmaker_1.10.2+dfsg-2_source.changes ACCEPTED into unstable",
+      "subject_clean": "[R-pkg-team] r-bioc-txdbmaker_1.10.2+dfsg-2_source.changes ACCEPTED into unstable",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Thank you for your contribution to Debian.\n\n\n\nAccepted:\n\n-----BEGIN PGP SIGNED MESSAGE-----\nHash: SHA512\n\nFormat: 1.8\nDate: Thu, 31 Dec 2026 08:49:03 +0100\nSource: r-bioc-txdbmaker\nArchitecture: source\nVersion: 1.10.2+dfsg-2\nDistribution: unstable\nUrgency: medium\nMaintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>\nChanged-By: Andreas Tille <tille at debian.org>\nChanges:\n r-bioc-txdbmaker (1.10.2+dfsg-2) unstable; urgency=medium\n .\n   * Team upload.\n   * Skip the UCSC unit test in autopkgtest, which requires network access\n     (debian/tests/autopkgtest-pkg-r.hook, rw-build-tree restriction)\nChecksums-Sha1:\n c69e0e67a346f7ce028c24fabd69609a688a6b2d 2525 r-bioc-txdbmaker_1.10.2+dfsg-2.dsc\n 1e7c7680a5f24f74ae16b6f5bf429dbd65264e75 6496 r-bioc-txdbmaker_1.10.2+dfsg-2.debian.tar.xz\n 6214bb3a8ecc3311e2b7eece44484b567ea8287e 14090 r-bioc-txdbmaker_1.10.2+dfsg-2_amd64.buildinfo\nChecksums-Sha256:\n bb774973f04ce3ecd3d290cad0b8dcd7dcc76280e4ef2742f836862228dd88c6 2525 r-bioc-txdbmaker_1.10.2+dfsg-2.dsc\n 987f5d0d9c3b95a255f6cd5951a5483436aa0200e85de30dfe646aa601e5332b 6496 r-bioc-txdbmaker_1.10.2+dfsg-2.debian.tar.xz\n cd26aa70ab42580b08435ee21b79ef604acabf91f0ce73363656df4a5d135e46 14090 r-bioc-txdbmaker_1.10.2+dfsg-2_amd64.buildinfo\nFiles:\n ff78cce3f2ce5c3c8e0161a36ce115a1 2525 gnu-r optional r-bioc-txdbmaker_1.10.2+dfsg-2.dsc\n 4a775b74da0e17afcf7f9b114dcbabd4 6496 gnu-r optional r-bioc-txdbmaker_1.10.2+dfsg-2.debian.tar.xz\n 718968d277494b17eff44de49aa11697 14090 gnu-r optional r-bioc-txdbmaker_1.10.2+dfsg-2_amd64.buildinfo\n\n-----BEGIN PGP SIGNATURE-----\n\niQJFBAEBCgAvFiEE8fAHMgoDVUHwpmPKV4oElNHGRtEFAms2CvQRHHRpbGxlQGRl\nYmlhbi5vcmcACgkQV4oElNHGRtEKaw//ZBNSHtvREc8lCqn2vQ1wzuLB3TKxiBWG\naXjnZsvNjDzePC5y6JFLrLJCIHYMYtnlQS53yLUuYR3A6eOpW0Wd14b+Ew1j9jPg\nO/hYC11gc45pOz+28wGIIHgFBCdFOnYwWAzhkwq4UJkEwc/S1uL4TwyC7fH+MMtr\nyr/ACkPcRUkEZEIuTd9GxuIPY6ErDe2wjuJTHCdjZhZPxRCqqNnZL/zL3gf3MBzq\nLhVj9hAxCfpCzI1eyXQVjQRP6FQODveatAbILV8Ju13oyX7sR8jUpmUKdatkuUDH\nTdwO7+G1pes/iyrLa0f5a3SYfuu+2jyKO+Vsd2kpc4A5TTbuUpqVMtta5yrGlOm4\njpuJ8Z2/53bRx4AeOtUplEbGGF7Y85UnkT0oKmXsEwudgxX3KD5xpk0Hae4Ceflc\nabs2hiOni7pvookkgZEbCtzwwLgzId78QfSFUzsufVMBFdq27hKbemFIlEdc8iYm\nBc0h/e1xhBwBNhRzOVT12IUrdXUxpt8CoaUxAQW9kM/LSD+69g/i0yLNtpoYf0bV\n9xzYe67pms+HdFJj7cE+EGZy3wsMuw7IsDAyQkVTI7R/oOQnpmrPl9v+NRw7S9Hb\n/m35SLSHayiPgGu7Dqhjny6iX3kzm/ln4BbuW54Z5NV0Vo5dUtcmjl1ZMhtb68Sy\n+uHAteP0E5I=\n=WnW8\n-----END PGP SIGNATURE-----\n\n-------------- next part --------------\nA non-text attachment was scrubbed...\nName: not available\nType: application/pgp-signature\nSize: 228 bytes\nDesc: not available\nURL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20261231/4cf3774a/attachment.sig>",
+      "body_snippet": "Thank you for your contribution to Debian.\n\n\n\nAccepted:\n\n-----BEGIN PGP SIGNED MESSAGE-----\nHash: SHA512\n\nFormat: 1.8\nDate: Thu, 31 Dec 2026 08:49:03 +0100\nSource: r-bioc-txdbmaker\nArchitecture: sourc",
+      "thread_id": "thread-6139cdae590d",
+      "thread_depth": 0,
+      "month": "2026-12"
     }
   ],
   "threads": [
@@ -30667,6 +30699,28 @@
       "started": "2026-12-31T06:34:24Z",
       "last_reply": "2026-12-31T06:34:24Z",
       "root_message_id": "msg-0062033c113c"
+    },
+    {
+      "id": "thread-8da03eb1cafb",
+      "subject": "[R-pkg-team] Processing of r-bioc-txdbmaker_1.10.2+dfsg-2_source.changes",
+      "message_count": 1,
+      "participants": [
+        "Debian FTP Masters"
+      ],
+      "started": "2026-12-31T08:06:28Z",
+      "last_reply": "2026-12-31T08:06:28Z",
+      "root_message_id": "msg-8da03eb1cafb"
+    },
+    {
+      "id": "thread-6139cdae590d",
+      "subject": "[R-pkg-team] r-bioc-txdbmaker_1.10.2+dfsg-2_source.changes ACCEPTED into unstable",
+      "message_count": 1,
+      "participants": [
+        "Debian FTP Masters"
+      ],
+      "started": "2026-12-31T08:24:29Z",
+      "last_reply": "2026-12-31T08:24:29Z",
+      "root_message_id": "msg-6139cdae590d"
     }
   ]
 }
