@@ -50,6 +50,198 @@
       "thread_id": "thread-e70c662fa177",
       "thread_depth": 0,
       "month": "2027-01"
+    },
+    {
+      "id": "msg-56fc0779333d",
+      "message_id": "<55007e07c97720a0d3cf8c113c18717d@usper.debian.org>",
+      "from_name": "Debian FTP Masters",
+      "from_email_hash": "0aa57d4ccb965fdaec87288efe8a1b920f90abe49463addcaf3770ac56938312",
+      "date": "2027-01-02T02:05:20Z",
+      "subject": "[R-pkg-team] Processing of r-cran-r.devices_2.18.0+ds-1_source.changes",
+      "subject_clean": "[R-pkg-team] Processing of r-cran-r.devices_2.18.0+ds-1_source.changes",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "r-cran-r.devices_2.18.0+ds-1_source.changes uploaded successfully to localhost\nalong with the files:\n  r-cran-r.devices_2.18.0+ds-1.dsc\n  r-cran-r.devices_2.18.0+ds.orig.tar.xz\n  r-cran-r.devices_2.18.0+ds-1.debian.tar.xz\n  r-cran-r.devices_2.18.0+ds-1_source.buildinfo\n\nGreetings,\n\n\tYour Debian queue daemon (running on host usper.debian.org)",
+      "body_snippet": "r-cran-r.devices_2.18.0+ds-1_source.changes uploaded successfully to localhost\nalong with the files:\n  r-cran-r.devices_2.18.0+ds-1.dsc\n  r-cran-r.devices_2.18.0+ds.orig.tar.xz\n  r-cran-r.devices_2.18",
+      "thread_id": "thread-56fc0779333d",
+      "thread_depth": 0,
+      "month": "2027-01"
+    },
+    {
+      "id": "msg-3648e3d50d65",
+      "message_id": "<179885734802.2368082.7618490834171987157@fasolo.debian.org>",
+      "from_name": "Debian FTP Masters",
+      "from_email_hash": "0aa57d4ccb965fdaec87288efe8a1b920f90abe49463addcaf3770ac56938312",
+      "date": "2027-01-02T02:35:48Z",
+      "subject": "[R-pkg-team] r-cran-r.devices_2.18.0+ds-1_source.changes ACCEPTED into unstable",
+      "subject_clean": "[R-pkg-team] r-cran-r.devices_2.18.0+ds-1_source.changes ACCEPTED into unstable",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Thank you for your contribution to Debian.\n\n\n\nAccepted:\n\n-----BEGIN PGP SIGNED MESSAGE-----\nHash: SHA512\n\nFormat: 1.8\nDate: Fri, 01 Jan 2027 20:56:32 -0500\nSource: r-cran-r.devices\nBuilt-For-Profiles: noudeb\nArchitecture: source\nVersion: 2.18.0+ds-1\nDistribution: unstable\nUrgency: medium\nMaintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>\nChanged-By: Doug Torrance <dtorrance at debian.org>\nChanges:\n r-cran-r.devices (2.18.0+ds-1) unstable; urgency=medium\n .\n   * New upstream release.\n   * debian/clean\n     - Stop cleaning up compiled R-graphics-engine binary; no longer used.\n   * debian/control\n     - Restore vignette build dependencies.\n   * debian/copyright\n     - Update my copyright years.\n   * debian/generate-exdata.R\n     - Get engine version from the captured plot rather than the command\n       line.\n     - Drop curly braces to quiet linting warning.\n   * debian/R-graphics-engine.c\n     - Remove file; no longer used.\n   * debian/rules\n     - Simplify generation of exdata; we no longer compile a binary to get\n       the graphics engine version.\nChecksums-Sha1:\n ec418cbe8dcdc6003ec220965cb5fd01ae2e2e38 2388 r-cran-r.devices_2.18.0+ds-1.dsc\n 45bb543a76526768a3dfdc9a194fd664b2e9ebfb 54684 r-cran-r.devices_2.18.0+ds.orig.tar.xz\n 99c5867521f2fa2c0346a30cbc4b2391566af4b2 4072 r-cran-r.devices_2.18.0+ds-1.debian.tar.xz\n fcc754c87b002332426f5b800c53bb7b71dcaa0c 18005 r-cran-r.devices_2.18.0+ds-1_source.buildinfo\nChecksums-Sha256:\n b1b677a09b5914736ac86cec3f87c853c782eaea589ec0b098173466b589c2c4 2388 r-cran-r.devices_2.18.0+ds-1.dsc\n 3c0207ae7178071fc372c8baa6e4d804cd8394dbc2d9a60c11012997a5e0a8d5 54684 r-cran-r.devices_2.18.0+ds.orig.tar.xz\n 42a2085232be2ed43a0134391817b1e49e93c226cea508d6cbcccf063e1fd79f 4072 r-cran-r.devices_2.18.0+ds-1.debian.tar.xz\n 66528c14cae3794ec91e473c06f17868051daae9aee1414c21b3541d7ff1648f 18005 r-cran-r.devices_2.18.0+ds-1_source.buildinfo\nFiles:\n 3e3715b8aede4929391a6e3d4443ac7b 2388 gnu-r - r-cran-r.devices_2.18.0+ds-1.dsc\n 60aae982d2b01b7b0c3ae375d90bbddc 54684 gnu-r - r-cran-r.devices_2.18.0+ds.orig.tar.xz\n 66a29377d4559e32a9a44df557f19dce 4072 gnu-r - r-cran-r.devices_2.18.0+ds-1.debian.tar.xz\n b710d9eeec1794b9523d478adac724d3 18005 gnu-r - r-cran-r.devices_2.18.0+ds-1_source.buildinfo\n\n-----BEGIN PGP SIGNATURE-----\n\niQJJBAEBCgAzFiEEewOa7Ermd89P6sIRzrGIZ6EVCQwFAms4WXUVHGR0b3JyYW5j\nZUBkZWJpYW4ub3JnAAoJEM6xiGehFQkMWNEP/0diJqvYLZr1PBdHYfBolRpxgKs/\nSDwXMmFDD0sipzGCnJ2HJnf7p/NI+JOvqm4rmhT1csALiUM7HgsIi7Ojsc3+woGR\n7HQAnLionWeyHlxSaI9dGd+vvyJasOwXBCcdCakXdVkRXmhYi3FCtw2kIK7fIfo2\n7Trf1el7anPfrvlmEQxoOk75gpubErl7snynSpHm1y6uxkBm7E+yLcf2o0HtlGlB\nPnVlNo7/BN4Pc7m1TQzXYlSSZ3f0alwx7V2s1Fa0uZ+ZjMsjxv2RsSDKtb/A6m2e\nd5kIZYO5UwplhW2HAG69gxbs49mJDE8twwPy7KF83BYU2EArFLi3k5KYKxxiFPN8\nJSjbX/4ppj8vsoVEoxDUZlWOMGQlbyyRctLpkr/9XLe8z8G/WMAONx+cQUNSfwWL\nj0uBjehq1f1tHXU32T+DgZGI//q4qxXH3cZBaf7WnVCXrT2H2tIuMetgFrVPIt5v\nRvIHdn8pQ9+bqGgbSoJza2KijxL7obAJmhxUXzTGJjCmHXu0gPhA3nrw5Jy1FKLN\nswdYVsj0sJZLwE0/lZxDk82FGga2AfYNaE+UJqMQyU6n5ZMAFDVAJsoeOumO+oce\nemwP+hC8v/FK2dinwokglpLv5gxzPAxO11T27hbFg+FR3O95YUwXzpUZ3scCXTIc\nedqlSNmZXiwfjL7v\n=LHFy\n-----END PGP SIGNATURE-----\n\n-------------- next part --------------\nA non-text attachment was scrubbed...\nName: not available\nType: application/pgp-signature\nSize: 228 bytes\nDesc: not available\nURL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20270102/6b410c57/attachment.sig>",
+      "body_snippet": "Thank you for your contribution to Debian.\n\n\n\nAccepted:\n\n-----BEGIN PGP SIGNED MESSAGE-----\nHash: SHA512\n\nFormat: 1.8\nDate: Fri, 01 Jan 2027 20:56:32 -0500\nSource: r-cran-r.devices\nBuilt-For-Profiles:",
+      "thread_id": "thread-3648e3d50d65",
+      "thread_depth": 0,
+      "month": "2027-01"
+    },
+    {
+      "id": "msg-be4c4d4ff0ff",
+      "message_id": "<611a7e8c15f042dff77a1be08ca1b2d9@usper.debian.org>",
+      "from_name": "Debian FTP Masters",
+      "from_email_hash": "0aa57d4ccb965fdaec87288efe8a1b920f90abe49463addcaf3770ac56938312",
+      "date": "2027-01-02T03:15:30Z",
+      "subject": "[R-pkg-team] Processing of r-cran-r.devices_2.18.0+ds-2_source.changes",
+      "subject_clean": "[R-pkg-team] Processing of r-cran-r.devices_2.18.0+ds-2_source.changes",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "r-cran-r.devices_2.18.0+ds-2_source.changes uploaded successfully to localhost\nalong with the files:\n  r-cran-r.devices_2.18.0+ds-2.dsc\n  r-cran-r.devices_2.18.0+ds-2.debian.tar.xz\n  r-cran-r.devices_2.18.0+ds-2_source.buildinfo\n\nGreetings,\n\n\tYour Debian queue daemon (running on host usper.debian.org)",
+      "body_snippet": "r-cran-r.devices_2.18.0+ds-2_source.changes uploaded successfully to localhost\nalong with the files:\n  r-cran-r.devices_2.18.0+ds-2.dsc\n  r-cran-r.devices_2.18.0+ds-2.debian.tar.xz\n  r-cran-r.devices_",
+      "thread_id": "thread-be4c4d4ff0ff",
+      "thread_depth": 0,
+      "month": "2027-01"
+    },
+    {
+      "id": "msg-adcdbaa363fd",
+      "message_id": "<179885993868.2392402.3187525161195518916@fasolo.debian.org>",
+      "from_name": "Debian FTP Masters",
+      "from_email_hash": "0aa57d4ccb965fdaec87288efe8a1b920f90abe49463addcaf3770ac56938312",
+      "date": "2027-01-02T03:18:58Z",
+      "subject": "[R-pkg-team] r-cran-r.devices_2.18.0+ds-2_source.changes ACCEPTED into unstable",
+      "subject_clean": "[R-pkg-team] r-cran-r.devices_2.18.0+ds-2_source.changes ACCEPTED into unstable",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "Thank you for your contribution to Debian.\n\n\n\nAccepted:\n\n-----BEGIN PGP SIGNED MESSAGE-----\nHash: SHA512\n\nFormat: 1.8\nDate: Fri, 01 Jan 2027 22:06:19 -0500\nSource: r-cran-r.devices\nBuilt-For-Profiles: noudeb\nArchitecture: source\nVersion: 2.18.0+ds-2\nDistribution: unstable\nUrgency: medium\nMaintainer: Debian R Packages Maintainers <r-pkg-team at alioth-lists.debian.net>\nChanged-By: Doug Torrance <dtorrance at debian.org>\nChanges:\n r-cran-r.devices (2.18.0+ds-2) unstable; urgency=medium\n .\n   * debian/generate-exdata.R\n     - Set pid of captured plot to 0 for reproducibility.\n   * debian/salsa-ci.yml\n     - Disable \"build i386\" since we no longer support 32-bit builds.\n   * debian/salsa-ci.yml\n     - Stop allowing failure for reprotest; it had been renamed to\n       debrebuild, and we're now reproducible anyway.\nChecksums-Sha1:\n 6f89918a2546f9edf5a7c4e3f5d54dcc5f603553 2388 r-cran-r.devices_2.18.0+ds-2.dsc\n 6a9befd03d1fed103e4f99cd502766014663ba8b 4136 r-cran-r.devices_2.18.0+ds-2.debian.tar.xz\n 3fbbfdd34af54821db081765663c1355a1cf4412 18005 r-cran-r.devices_2.18.0+ds-2_source.buildinfo\nChecksums-Sha256:\n 771a1964e43fb8acb59bd4eac8c4d2deeebedf721330bf749cf0891bcde5fac8 2388 r-cran-r.devices_2.18.0+ds-2.dsc\n 2c530bb0f8add7e61709ea563acbc3d4939a84895c5cae1e199c8c28fd92e7a1 4136 r-cran-r.devices_2.18.0+ds-2.debian.tar.xz\n 0c07a93160dbd39b0fdd7b7e24649357aa8fb6306583b1ae3b91c32207356600 18005 r-cran-r.devices_2.18.0+ds-2_source.buildinfo\nFiles:\n 74154f4f3dd7630a82ec3385ee561328 2388 gnu-r - r-cran-r.devices_2.18.0+ds-2.dsc\n 0b18a0ff58417536e8598ef29c41cfc0 4136 gnu-r - r-cran-r.devices_2.18.0+ds-2.debian.tar.xz\n 01ba48719f7de2322238097f4d15cebe 18005 gnu-r - r-cran-r.devices_2.18.0+ds-2_source.buildinfo\n\n-----BEGIN PGP SIGNATURE-----\n\niQJJBAEBCgAzFiEEewOa7Ermd89P6sIRzrGIZ6EVCQwFAms4afMVHGR0b3JyYW5j\nZUBkZWJpYW4ub3JnAAoJEM6xiGehFQkMJyAQAI0LqSJINxycxuS+XFBjYhEqcm8O\nK2IFCqo+/AqJd+wKRu59gHxc7EPY2mvnuU4jUfM3JFZLbRZKwDo8zA21bSi4VJM+\nTMYoZdDlkXYvZaQTZqS21mTykfI0A+cZ54o0yAr3P3bxPWb0w+/Jhho3EAgWr6zv\nduvNtr3MZjJusnKf1KL1P80EjNQEmwSA1SyxtFdSjOIv7zhB8HTeRdX2jlDmpjhv\nY8aqtDXZ4Qo8U2kB/hMjmMUCICMz2vpW5Ao5e1E6w2MfZgpVyCpqGopvWzaodMV3\nJ9lSjgxAXnOFGd7eLSRW4sWPBHnDFyZTZRMNFf6zfPQwtSCzOTm72751cw/wnSe4\nP2fGWg62YIr40OuWzDAGHRQA1/1pnEiEgZ7fJUkauk6hKYyZ9pK1VBHB8MSPtZQs\nyGnawf8hwqCRC+ZyFe6FSZdXZA//t/rvMV7oKy+S/8UKIsXt43JQo1kMzKtlEsrT\nPnE9pdGxz9olkJJ+NCNhPponDNXdwEgDMzphQS8STr7YgfXfno3BWok/mUD0H0mD\nuj4XOFaCE1M86XpRBx+oGYewhQU/svrmticZZr1cFazUYFDKJSPXHH5suLQ2g9Gc\n5dRWvkZCV+rmsVZW6diuc/tBeg4Umitjope6ouV8euhFBEGlOc2iC1c9EfAt8mah\nGs9hc+4sKLpP5tL7\n=R+et\n-----END PGP SIGNATURE-----\n\n-------------- next part --------------\nA non-text attachment was scrubbed...\nName: not available\nType: application/pgp-signature\nSize: 228 bytes\nDesc: not available\nURL: <http://alioth-lists.debian.net/pipermail/r-pkg-team/attachments/20270102/11f0de0a/attachment.sig>",
+      "body_snippet": "Thank you for your contribution to Debian.\n\n\n\nAccepted:\n\n-----BEGIN PGP SIGNED MESSAGE-----\nHash: SHA512\n\nFormat: 1.8\nDate: Fri, 01 Jan 2027 22:06:19 -0500\nSource: r-cran-r.devices\nBuilt-For-Profiles:",
+      "thread_id": "thread-adcdbaa363fd",
+      "thread_depth": 0,
+      "month": "2027-01"
+    },
+    {
+      "id": "msg-5357c7c199f5",
+      "message_id": "<E1xjqtn-00000000m1P-3RHJ@respighi.debian.org>",
+      "from_name": "Debian testing watch",
+      "from_email_hash": "dbef4eb05dec82265dd5753ab46d3c521eb2f576c0696d92c74fb073765b3e77",
+      "date": "2027-01-02T04:39:23Z",
+      "subject": "[R-pkg-team] r-bioc-biocstyle 2.42.2+dfsg-1 MIGRATED to testing",
+      "subject_clean": "[R-pkg-team] r-bioc-biocstyle 2.42.2+dfsg-1 MIGRATED to testing",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "FYI: The status of the r-bioc-biocstyle source package\nin Debian's testing distribution has changed.\n\n  Previous version: 2.42.0+dfsg-1\n  Current version:  2.42.2+dfsg-1\n\n-- \nThis email is automatically generated once a day.  As the installation of\nnew packages into testing happens multiple times a day you will receive\nlater changes on the next day.\nSee https://release.debian.org/testing-watch/ for more information.",
+      "body_snippet": "FYI: The status of the r-bioc-biocstyle source package\nin Debian's testing distribution has changed.\n\n  Previous version: 2.42.0+dfsg-1\n  Current version:  2.42.2+dfsg-1\n\n-- \nThis email is automatical",
+      "thread_id": "thread-5357c7c199f5",
+      "thread_depth": 0,
+      "month": "2027-01"
+    },
+    {
+      "id": "msg-96894cdad5c6",
+      "message_id": "<E1xjqtn-00000000m1U-3cT8@respighi.debian.org>",
+      "from_name": "Debian testing watch",
+      "from_email_hash": "dbef4eb05dec82265dd5753ab46d3c521eb2f576c0696d92c74fb073765b3e77",
+      "date": "2027-01-02T04:39:23Z",
+      "subject": "[R-pkg-team] r-bioc-limma 4.0.1+dfsg-1 MIGRATED to testing",
+      "subject_clean": "[R-pkg-team] r-bioc-limma 4.0.1+dfsg-1 MIGRATED to testing",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "FYI: The status of the r-bioc-limma source package\nin Debian's testing distribution has changed.\n\n  Previous version: 4.0.0+dfsg-1\n  Current version:  4.0.1+dfsg-1\n\n-- \nThis email is automatically generated once a day.  As the installation of\nnew packages into testing happens multiple times a day you will receive\nlater changes on the next day.\nSee https://release.debian.org/testing-watch/ for more information.",
+      "body_snippet": "FYI: The status of the r-bioc-limma source package\nin Debian's testing distribution has changed.\n\n  Previous version: 4.0.0+dfsg-1\n  Current version:  4.0.1+dfsg-1\n\n-- \nThis email is automatically gen",
+      "thread_id": "thread-96894cdad5c6",
+      "thread_depth": 0,
+      "month": "2027-01"
+    },
+    {
+      "id": "msg-c43aee91a647",
+      "message_id": "<E1xjqtn-00000000m1h-4AiY@respighi.debian.org>",
+      "from_name": "Debian testing watch",
+      "from_email_hash": "dbef4eb05dec82265dd5753ab46d3c521eb2f576c0696d92c74fb073765b3e77",
+      "date": "2027-01-02T04:39:23Z",
+      "subject": "[R-pkg-team] r-cran-ordinal 2026.7-26-1 MIGRATED to testing",
+      "subject_clean": "[R-pkg-team] r-cran-ordinal 2026.7-26-1 MIGRATED to testing",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "FYI: The status of the r-cran-ordinal source package\nin Debian's testing distribution has changed.\n\n  Previous version: 2025.12-29-1\n  Current version:  2026.7-26-1\n\n-- \nThis email is automatically generated once a day.  As the installation of\nnew packages into testing happens multiple times a day you will receive\nlater changes on the next day.\nSee https://release.debian.org/testing-watch/ for more information.",
+      "body_snippet": "FYI: The status of the r-cran-ordinal source package\nin Debian's testing distribution has changed.\n\n  Previous version: 2025.12-29-1\n  Current version:  2026.7-26-1\n\n-- \nThis email is automatically ge",
+      "thread_id": "thread-c43aee91a647",
+      "thread_depth": 0,
+      "month": "2027-01"
+    },
+    {
+      "id": "msg-f56c771c22a5",
+      "message_id": "<E1xjqtn-00000000m1Y-3ohg@respighi.debian.org>",
+      "from_name": "Debian testing watch",
+      "from_email_hash": "dbef4eb05dec82265dd5753ab46d3c521eb2f576c0696d92c74fb073765b3e77",
+      "date": "2027-01-02T04:39:23Z",
+      "subject": "[R-pkg-team] r-cran-mlbench 2.1-12-1 MIGRATED to testing",
+      "subject_clean": "[R-pkg-team] r-cran-mlbench 2.1-12-1 MIGRATED to testing",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "FYI: The status of the r-cran-mlbench source package\nin Debian's testing distribution has changed.\n\n  Previous version: 2.1-11-1\n  Current version:  2.1-12-1\n\n-- \nThis email is automatically generated once a day.  As the installation of\nnew packages into testing happens multiple times a day you will receive\nlater changes on the next day.\nSee https://release.debian.org/testing-watch/ for more information.",
+      "body_snippet": "FYI: The status of the r-cran-mlbench source package\nin Debian's testing distribution has changed.\n\n  Previous version: 2.1-11-1\n  Current version:  2.1-12-1\n\n-- \nThis email is automatically generated",
+      "thread_id": "thread-f56c771c22a5",
+      "thread_depth": 0,
+      "month": "2027-01"
+    },
+    {
+      "id": "msg-fcadad809825",
+      "message_id": "<E1xjqtn-00000000m1c-3zlD@respighi.debian.org>",
+      "from_name": "Debian testing watch",
+      "from_email_hash": "dbef4eb05dec82265dd5753ab46d3c521eb2f576c0696d92c74fb073765b3e77",
+      "date": "2027-01-02T04:39:23Z",
+      "subject": "[R-pkg-team] r-cran-openmx 2.23.3+dfsg-1 MIGRATED to testing",
+      "subject_clean": "[R-pkg-team] r-cran-openmx 2.23.3+dfsg-1 MIGRATED to testing",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "FYI: The status of the r-cran-openmx source package\nin Debian's testing distribution has changed.\n\n  Previous version: 2.22.11+dfsg-1\n  Current version:  2.23.3+dfsg-1\n\n-- \nThis email is automatically generated once a day.  As the installation of\nnew packages into testing happens multiple times a day you will receive\nlater changes on the next day.\nSee https://release.debian.org/testing-watch/ for more information.",
+      "body_snippet": "FYI: The status of the r-cran-openmx source package\nin Debian's testing distribution has changed.\n\n  Previous version: 2.22.11+dfsg-1\n  Current version:  2.23.3+dfsg-1\n\n-- \nThis email is automatically",
+      "thread_id": "thread-fcadad809825",
+      "thread_depth": 0,
+      "month": "2027-01"
+    },
+    {
+      "id": "msg-74ff65408b43",
+      "message_id": "<E1xjqto-00000000m1n-0KRP@respighi.debian.org>",
+      "from_name": "Debian testing watch",
+      "from_email_hash": "dbef4eb05dec82265dd5753ab46d3c521eb2f576c0696d92c74fb073765b3e77",
+      "date": "2027-01-02T04:39:24Z",
+      "subject": "[R-pkg-team] r-cran-parameters 0.32.0-1 MIGRATED to testing",
+      "subject_clean": "[R-pkg-team] r-cran-parameters 0.32.0-1 MIGRATED to testing",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "FYI: The status of the r-cran-parameters source package\nin Debian's testing distribution has changed.\n\n  Previous version: 0.29.3-1\n  Current version:  0.32.0-1\n\n-- \nThis email is automatically generated once a day.  As the installation of\nnew packages into testing happens multiple times a day you will receive\nlater changes on the next day.\nSee https://release.debian.org/testing-watch/ for more information.",
+      "body_snippet": "FYI: The status of the r-cran-parameters source package\nin Debian's testing distribution has changed.\n\n  Previous version: 0.29.3-1\n  Current version:  0.32.0-1\n\n-- \nThis email is automatically genera",
+      "thread_id": "thread-74ff65408b43",
+      "thread_depth": 0,
+      "month": "2027-01"
+    },
+    {
+      "id": "msg-90be39888f4b",
+      "message_id": "<E1xjqto-00000000m1q-0WFe@respighi.debian.org>",
+      "from_name": "Debian testing watch",
+      "from_email_hash": "dbef4eb05dec82265dd5753ab46d3c521eb2f576c0696d92c74fb073765b3e77",
+      "date": "2027-01-02T04:39:24Z",
+      "subject": "[R-pkg-team] r-cran-textshaping 1.1.0-1 MIGRATED to testing",
+      "subject_clean": "[R-pkg-team] r-cran-textshaping 1.1.0-1 MIGRATED to testing",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "FYI: The status of the r-cran-textshaping source package\nin Debian's testing distribution has changed.\n\n  Previous version: 1.0.5-2\n  Current version:  1.1.0-1\n\n-- \nThis email is automatically generated once a day.  As the installation of\nnew packages into testing happens multiple times a day you will receive\nlater changes on the next day.\nSee https://release.debian.org/testing-watch/ for more information.",
+      "body_snippet": "FYI: The status of the r-cran-textshaping source package\nin Debian's testing distribution has changed.\n\n  Previous version: 1.0.5-2\n  Current version:  1.1.0-1\n\n-- \nThis email is automatically generat",
+      "thread_id": "thread-90be39888f4b",
+      "thread_depth": 0,
+      "month": "2027-01"
+    },
+    {
+      "id": "msg-b97383ce8221",
+      "message_id": "<E1xjqto-00000000m1k-09ky@respighi.debian.org>",
+      "from_name": "Debian testing watch",
+      "from_email_hash": "dbef4eb05dec82265dd5753ab46d3c521eb2f576c0696d92c74fb073765b3e77",
+      "date": "2027-01-02T04:39:24Z",
+      "subject": "[R-pkg-team] r-cran-pammtools 0.8.1-1 MIGRATED to testing",
+      "subject_clean": "[R-pkg-team] r-cran-pammtools 0.8.1-1 MIGRATED to testing",
+      "in_reply_to": null,
+      "references": [],
+      "body_plain": "FYI: The status of the r-cran-pammtools source package\nin Debian's testing distribution has changed.\n\n  Previous version: 0.7.4-1\n  Current version:  0.8.1-1\n\n-- \nThis email is automatically generated once a day.  As the installation of\nnew packages into testing happens multiple times a day you will receive\nlater changes on the next day.\nSee https://release.debian.org/testing-watch/ for more information.",
+      "body_snippet": "FYI: The status of the r-cran-pammtools source package\nin Debian's testing distribution has changed.\n\n  Previous version: 0.7.4-1\n  Current version:  0.8.1-1\n\n-- \nThis email is automatically generated",
+      "thread_id": "thread-b97383ce8221",
+      "thread_depth": 0,
+      "month": "2027-01"
     }
   ],
   "threads": [
@@ -85,6 +277,138 @@
       "started": "2027-01-01T04:39:18Z",
       "last_reply": "2027-01-01T04:39:18Z",
       "root_message_id": "msg-e70c662fa177"
+    },
+    {
+      "id": "thread-56fc0779333d",
+      "subject": "[R-pkg-team] Processing of r-cran-r.devices_2.18.0+ds-1_source.changes",
+      "message_count": 1,
+      "participants": [
+        "Debian FTP Masters"
+      ],
+      "started": "2027-01-02T02:05:20Z",
+      "last_reply": "2027-01-02T02:05:20Z",
+      "root_message_id": "msg-56fc0779333d"
+    },
+    {
+      "id": "thread-3648e3d50d65",
+      "subject": "[R-pkg-team] r-cran-r.devices_2.18.0+ds-1_source.changes ACCEPTED into unstable",
+      "message_count": 1,
+      "participants": [
+        "Debian FTP Masters"
+      ],
+      "started": "2027-01-02T02:35:48Z",
+      "last_reply": "2027-01-02T02:35:48Z",
+      "root_message_id": "msg-3648e3d50d65"
+    },
+    {
+      "id": "thread-be4c4d4ff0ff",
+      "subject": "[R-pkg-team] Processing of r-cran-r.devices_2.18.0+ds-2_source.changes",
+      "message_count": 1,
+      "participants": [
+        "Debian FTP Masters"
+      ],
+      "started": "2027-01-02T03:15:30Z",
+      "last_reply": "2027-01-02T03:15:30Z",
+      "root_message_id": "msg-be4c4d4ff0ff"
+    },
+    {
+      "id": "thread-adcdbaa363fd",
+      "subject": "[R-pkg-team] r-cran-r.devices_2.18.0+ds-2_source.changes ACCEPTED into unstable",
+      "message_count": 1,
+      "participants": [
+        "Debian FTP Masters"
+      ],
+      "started": "2027-01-02T03:18:58Z",
+      "last_reply": "2027-01-02T03:18:58Z",
+      "root_message_id": "msg-adcdbaa363fd"
+    },
+    {
+      "id": "thread-5357c7c199f5",
+      "subject": "[R-pkg-team] r-bioc-biocstyle 2.42.2+dfsg-1 MIGRATED to testing",
+      "message_count": 1,
+      "participants": [
+        "Debian testing watch"
+      ],
+      "started": "2027-01-02T04:39:23Z",
+      "last_reply": "2027-01-02T04:39:23Z",
+      "root_message_id": "msg-5357c7c199f5"
+    },
+    {
+      "id": "thread-96894cdad5c6",
+      "subject": "[R-pkg-team] r-bioc-limma 4.0.1+dfsg-1 MIGRATED to testing",
+      "message_count": 1,
+      "participants": [
+        "Debian testing watch"
+      ],
+      "started": "2027-01-02T04:39:23Z",
+      "last_reply": "2027-01-02T04:39:23Z",
+      "root_message_id": "msg-96894cdad5c6"
+    },
+    {
+      "id": "thread-c43aee91a647",
+      "subject": "[R-pkg-team] r-cran-ordinal 2026.7-26-1 MIGRATED to testing",
+      "message_count": 1,
+      "participants": [
+        "Debian testing watch"
+      ],
+      "started": "2027-01-02T04:39:23Z",
+      "last_reply": "2027-01-02T04:39:23Z",
+      "root_message_id": "msg-c43aee91a647"
+    },
+    {
+      "id": "thread-f56c771c22a5",
+      "subject": "[R-pkg-team] r-cran-mlbench 2.1-12-1 MIGRATED to testing",
+      "message_count": 1,
+      "participants": [
+        "Debian testing watch"
+      ],
+      "started": "2027-01-02T04:39:23Z",
+      "last_reply": "2027-01-02T04:39:23Z",
+      "root_message_id": "msg-f56c771c22a5"
+    },
+    {
+      "id": "thread-fcadad809825",
+      "subject": "[R-pkg-team] r-cran-openmx 2.23.3+dfsg-1 MIGRATED to testing",
+      "message_count": 1,
+      "participants": [
+        "Debian testing watch"
+      ],
+      "started": "2027-01-02T04:39:23Z",
+      "last_reply": "2027-01-02T04:39:23Z",
+      "root_message_id": "msg-fcadad809825"
+    },
+    {
+      "id": "thread-74ff65408b43",
+      "subject": "[R-pkg-team] r-cran-parameters 0.32.0-1 MIGRATED to testing",
+      "message_count": 1,
+      "participants": [
+        "Debian testing watch"
+      ],
+      "started": "2027-01-02T04:39:24Z",
+      "last_reply": "2027-01-02T04:39:24Z",
+      "root_message_id": "msg-74ff65408b43"
+    },
+    {
+      "id": "thread-90be39888f4b",
+      "subject": "[R-pkg-team] r-cran-textshaping 1.1.0-1 MIGRATED to testing",
+      "message_count": 1,
+      "participants": [
+        "Debian testing watch"
+      ],
+      "started": "2027-01-02T04:39:24Z",
+      "last_reply": "2027-01-02T04:39:24Z",
+      "root_message_id": "msg-90be39888f4b"
+    },
+    {
+      "id": "thread-b97383ce8221",
+      "subject": "[R-pkg-team] r-cran-pammtools 0.8.1-1 MIGRATED to testing",
+      "message_count": 1,
+      "participants": [
+        "Debian testing watch"
+      ],
+      "started": "2027-01-02T04:39:24Z",
+      "last_reply": "2027-01-02T04:39:24Z",
+      "root_message_id": "msg-b97383ce8221"
     }
   ]
 }
